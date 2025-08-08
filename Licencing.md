@@ -16,7 +16,3 @@ It’s recommended that publishers have an agreement with the Scorpion Engine pr
 More details are available on the publishing text on the Github repository.
 
 (https://github.com/earok/scorpion-editor-demos/blob/master/publishing.txt)
-
-Please consider supporting us on patreon. Your support helps Scorpion Engine to grow, becoming faster and more feature rich every day.
-
-(https://www.patreon.com/scorpionengine)
