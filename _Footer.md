@@ -2,4 +2,4 @@ Please consider supporting us on [patreon](https://www.patreon.com/scorpionengin
 
 Joining the [discord](https://discord.gg/VpWBCd8TGg) server for [PixelGlass](https://pixelglass.org) is a great way to get support and meet the developer community.
 
-Follow the [Facebook page]((https://www.facebook.com/scorpionengine) for news and updates.
+Follow the [Facebook page](https://www.facebook.com/scorpionengine) for news and updates.
