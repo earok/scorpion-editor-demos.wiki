@@ -23,7 +23,7 @@ Tiled is a world class map editor and the one we’ve adopted for use in Scorpio
 
 As there’s no native runtime for Scorpion Engine games (yet), an emulator is a must have for testing games as they’re developed.
 
-See the emulator section for more details.
+See the [Targets](./targets) page to find an emulator for your target machine.
 
 ## Download a graphics editor (optional)
 
@@ -39,10 +39,12 @@ Even if you’re planning to simply download all of your samples from public sou
 
 While we also do not have an official sound editor, I do personally use Audacity for all of my audio editing.
 
+See the [Targets](./targets) page to find a music editor for your target machine.
+
 ## Download a music editor (optional)
 
-The supported platforms have many different sound drivers between them, and although they all support samples in common formats, all of them expect music files in distinct formats. Refer to the audio driver section for more details.
+The supported platforms have many different sound drivers between them, and although they all support samples in common formats, all of them expect music files in distinct formats.
 
 ## Download the unofficial demos pack (optional)
 
-While Scorpion Engine itself comes with a wide variety of demos, there's also a pack of demos created by the (https://github.com/earok/unofficial-scorpion-demos/archive/refs/heads/master.zip)[community] that is also worth looking into.
+While Scorpion Engine itself comes with a wide variety of demos, there's also a pack of demos created by the [community](https://github.com/earok/unofficial-scorpion-demos/archive/refs/heads/master.zip) that is also worth looking into.
