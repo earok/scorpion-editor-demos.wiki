@@ -11,4 +11,4 @@ The English Amiga Board, in particular their Amiga Games Factory sub board, has 
 Also, please consider supporting the Patreon. Patreon backers keep Scorpion Engine alive and growing.
 (https://www.patreon.com/scorpionengine)
 
-Are you ready to (./Getting-Started)[get started?]
+Are you ready to [get started?](./Getting-Started)
