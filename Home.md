@@ -1,4 +1,4 @@
-# Getting started:
+# Getting started
 
 Choose a version of the Scorpion Engine to meet your needs.
 
