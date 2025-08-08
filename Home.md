@@ -8,7 +8,4 @@ The PixelGlass Discord server for general Scorpion Engine development: (https://
 
 The English Amiga Board, in particular their Amiga Games Factory sub board, has a strong Scorpion Engine community. (https://eab.abime.net/forumdisplay.php?f=69)
 
-Also, please consider supporting the Patreon. Patreon backers keep Scorpion Engine alive and growing.
-(https://www.patreon.com/scorpionengine)
-
 Are you ready to [get started?](./Getting-Started)
