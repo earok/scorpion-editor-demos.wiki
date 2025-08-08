@@ -28,7 +28,7 @@ Especially as the Scorpion editor relies on Windows specific .NET libraries such
 Having said the above, some Scorpion Engine developers have found success developing their games on virtualisation systems, like Parallels for Mac and Wine for Linux. I have made minor changes to the Scorpion Engine in order to better accommodate those systems, and I would definitely consider further such tweaks if anything specific is requested.
 
 # Why doesn’t the engine support [really important missing feature].
-Everything is ultimately a matter of time and priority - I absolutely intend to support close to 100% of the features that the platforms support, 
+Everything is ultimately a matter of time and priority - I absolutely intend to support close to 100% of the features that the platforms support.
 
 Having said that - if you have a game under development and that feature is essential to make any further progress, please do let me know - I would definitely consider rearranging my priorities to support a promising looking game that’s stalled because of this particular feature is currently missing.
 

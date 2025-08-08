@@ -17,7 +17,7 @@ One of the two major drawbacks with the Amiga platform as a gaming machine is th
 
 The other major drawback is the need to load files from floppy, hard disk or CD. While the latter two are relatively fast (the CD32 notably features a 2X CD drive, unlike its counterparts the Neo Geo CD and Mega CD), floppy disks are very slow, and all options are considerably slower than streaming data from cartridges.
 
-## Supported Amiga Hardware
+## Supported Hardware
 * Any 68000 Amiga with at least 512kb of Chipram and 512kb of any other type of RAM
 * CDTV and CD32 consoles
 * CD audio (CD32 only currently)
@@ -26,6 +26,29 @@ The other major drawback is the need to load files from floppy, hard disk or CD.
 * Load from Floppy, Hard drive and CD media
 * Save to floppy, Hard drive or NVRAM
 * WHDLoad based systems such as the A500 mini
+
+## Supported Emulators
+
+### [FS-UAE](https://fs-uae.net/)
+FS-UAE is a gaming focused, streamlined and cross platform Amiga emulator. FS-UAE is used as a wrapper when exporting Scorpion games for play on Windows or Mac.
+
+### [WinUAE](https://www.winuae.net/)
+WinUAE is the most powerful and flexible Amiga emulator on the planet. As such, it’s the recommended emulator for developing and testing Scorpion Engine games on Amiga. 
+
+Custom WinUAE configurations can be used to save your preferred setup of joysticks, resolution and so on. I recommend following these steps:
+
+* Run the game in WinUAE without a custom configuration set. This will configure WinUAE with all of the hard drive mappings you’ll need.
+* Make all of the configuration settings you need.
+* Save the configuration back into the project folder.
+* Done!
+
+## Supported Audio Drivers
+
+### [PTPlayer](https://aminet.net/package/mus/play/ptplayer)
+PTPlayer is unique amongst Amiga sound drivers in that it can dynamically play sound effects on any of the four channels, even if the channel is currently reserved for Music - the driver will intelligently slot any triggered sound effects into a gap in the music.
+
+The expected format is the venerable .MOD (ProTracker) format supported by many games and Amiga music players. ProTracker on Amiga itself is the traditional way to compose MOD files, but you can also use OpenMPT - https://openmpt.org/ - if you wish to use a windows environment.
+
 
 # Mega Drive / Genesis
 ![The original Japanese Mega Drive console](./media/megadrive.jpg)
@@ -36,7 +59,7 @@ While the amount of memory is substantially reduced compared to the Amiga (64KiB
 
 While up to 64 colors can be displayed (compared to the base Amiga’s 32), all sprites and tiles are restricted to a single 16 color section of that palette. It also has relatively low color depth at 3 bits per channel.
 
-## Supported Mega Drive hardware
+## Supported Hardware
 * Any Mega Drive or Genesis
 * 32X (limited, experimental)
 * Pico (limited, experimental)
@@ -44,6 +67,38 @@ While up to 64 colors can be displayed (compared to the base Amiga’s 32), all 
 * Sega and EA Multitaps (automatically detected and used in four player mode)
 
 The Mega/Sega CD is not supported currently.
+
+## Supported Emulators
+
+### [Blast Em!](https://www.retrodev.com/blastem/)
+Blast Em! Is a streamlined emulator that focuses on extreme accuracy above everything else. As such, it is the recommended Mega Drive emulator for Scorpion Engine development, as bugs that appear on real hardware but not on Blast Em! are exceedingly rare.
+
+Blast Em! does not support 32X projects.
+
+### [GENS](https://segaretro.org/Gens_KMod)
+GENS is an older but highly popular Mega Drive emulator that is also supported by the Scorpion Engine. We recommend the KMod version in particular, which offers excellent debugging tools.
+
+GENS KMod does support 32X projects.
+
+### [Kega Fusion](https://segaretro.org/Kega_Fusion)
+KEGA fusion is another highly popular Mega Drive emulator that provides an easier interface than Blast Em! and with a higher focus on accuracy than GENS.
+
+KEGA Fusion does support 32X projects.
+
+### [PicoDrive](https://segaretro.org/PicoDrive_(Windows))
+
+PicoDrive is only used by Scorpion for Sega Pico projects.
+
+## Supported Audio Drivers
+
+### [MDSDRV](https://github.com/superctr/MDSDRV)
+Both music and sound effects on MDSDRV are in MML format, which is a music format that can be programmed in a simple text file. In addition, a single button press in the editor can generate MML “wrappers” for all sound effects.
+
+One particular advantage of this driver is that it runs very well on DMA heavy games - sound effect quality will usually stay constant even if the framerate is being overwhelmed by massive sprites.
+
+### [XGM](https://github.com/Stephane-D/SGDK/blob/master/bin/xgm.txt)
+The XGM driver offers support for the widely used VGM format, which allows for chip music to be played back in the exact way it was recorded. As such, there’s a massive amount of VGM music out there, including music ripped from existing titles.
+
 
 # NeoGeo
 ![The original Japanese Mega Drive console](./media/neogeo.png)
@@ -54,11 +109,34 @@ The Neo Geo remarkably features no tilemap support (other than for a static disp
 
 And while it has similar restrictions to the Mega Drive in that each sprite can only use one 16 color section of the palette, it can support up to 256 such sections for a total of 4096 colors. In addition, color depth is 5 bits per channel, with an extra “dark bit” shared between all three channels.
 
-## Supported NeoGeo Hardware
+## Supported Hardware
+
 * NeoGeo AES
 * NeoGeo CD
 * NeoGeo MVS (limited, no support for coin collection yet)
 * Standard controllers with four buttons, start and select buttons
+
+## Supported Emulators
+
+### [MAME](https://www.mamedev.org/)
+
+The Multi-Arcade-Machine-Emulator supports a massive number of arcade machines.
+
+Scorpion only uses it for NeoGeo AES and MVS.
+
+### [Raine](https://raine.1emulation.com/download/neoraine.html)
+
+Raine is a powerful, capable and reliable NeoGeo CD emulator.
+
+## Supported Audio Drivers
+
+### [Mezz Estate](https://github.com/neogeo-mzs/Mezz-Estate-NeoGeo-Audio-Driver)
+
+Mezz Estate is a powerful audio driver for all NeoGeo systems.
+
+Note that the custom MML format used by the engine is not currently supported, but Scorpion Engine does provide ADPCM-B support.
+
+On NeoGeo CD, CD Audio is used in place of ADPCM-B.
 
 # Platform Comparison
 
