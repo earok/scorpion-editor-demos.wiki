@@ -1,1 +1,1 @@
-Please consider supporting us on (https://www.patreon.com/scorpionengine)[patreon]. Your support helps Scorpion Engine to grow, becoming faster and more powerful every day.
+Please consider supporting us on [patreon](https://www.patreon.com/scorpionengine). Your support helps Scorpion Engine to grow, becoming faster and more powerful every day.
