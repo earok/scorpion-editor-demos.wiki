@@ -28,6 +28,47 @@ An animation is a sequence of images (frames) used to display an actor on screen
 
 Each frame can also have a number of events attached, for synchronizing sound effects, firing bullets, striking enemies and so on.
 
+# Block
+A block is a kind of dynamic tile that can be swapped out for any other block at run time, as well as trigger collision events. They’re far more performant than actors, and although they’re not as flexible, they can be used to simulate games like Snake, Tetris or Conway’s Game of Life.
+
+In essence, they bridge the gap between actors and tiles, by being much more performant than the former and much more flexible than the latter.
+
+## Block animations
+In order to simulate animations, blocks can be set to turn into other blocks on a constant set timer. They can form a chain, for example if you use blocks to represent a spinning coin, you may want to configure something like the following:
+
+Coin1 -> Coin2 -> Coin3 -> Coin4 -> Coin1
+
+## Block slopes
+A slope is a special kind of block. This is useful for creating hills in platformers that resemble games like Sega’s Sonic the Hedgehog, but it can also be useful for creating staircases. The shape of the slope is made out of the shape of the block itself.
+
+
+# Recycling
+In order to prevent a level with a lot of actors from overwhelming the CPU, actors can be “recycled” back into a frozen state once they’re too far from the camera to be rendered. These actors can be restored once the camera returns to their part of the level.
+
+## Recycling Types
+* Always: This is the default for regular actors and the recommended option.
+* Never: Actor is never recycled and is always active even if far from the camera. This is the default for players.
+* Trash: Instead of being recycled, the actor is simply deleted when off screen. This is the default for projectiles.
+* Default: Scorpion will pick one of the above based on other settings.
+
+## Recycling Options
+* Recycle after destroy: A recycle operation will be triggered if an actor is destroyed on screen.
+* Recycle to original position: Instead of being frozen in place, the actor will be recycled back to there it originally came from.
+* Onspawn after recycle: The actor will run the “onspawn” event once again after being recycled, as though it was freshly spawned into the level.
+
+
+# Tile
+A tile is the building block of levels. They’re static, 16x16 pixels in size and do not visually change - although they can be visually animated, and their properties can be replaced through code blocks or by simply placing a block on the top of them.
+
+Tiles can be placed on a foreground layer in order to obscure actors behind them.
+
+# Tilesets
+A tileset contains a link to an image with multiple tiles, as well as the configuration of each of the individual tiles.
+
+Two special tilesets are automatically created and linked to every map in a Scorpion Engine project. One allows you to position the actors on the map, the other allows you to link the blocks on the map.
+
+Typically, a tileset is the first thing created in a Scorpion Engine project - creating a map without a tileset is not possible.
+
 # Yield
 A “[yield](https://en.wikipedia.org/wiki/Yield_(multithreading))” means a non-interrupting wait. For example, you might want something to happen to an actor (for it to be destroyed or change animation for example) ten frames in the future, without freezing the rest of the game for ten frames.
 
