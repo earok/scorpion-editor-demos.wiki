@@ -39,11 +39,11 @@ Even if you’re planning to simply download all of your samples from public sou
 
 While we also do not have an official sound editor, I do personally use Audacity for all of my audio editing.
 
-See the [Targets](./targets) page to find a music editor for your target machine.
-
 ## Download a music editor (optional)
 
 The supported platforms have many different sound drivers between them, and although they all support samples in common formats, all of them expect music files in distinct formats.
+
+See the [Targets](./targets) page to find a music editor for your target machine.
 
 ## Download the unofficial demos pack (optional)
 
