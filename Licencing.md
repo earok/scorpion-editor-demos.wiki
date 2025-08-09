@@ -1,4 +1,4 @@
-Scorpion Engine offers a free edition that only has one restriction - the free edition licence key must be used.
+Scorpion Engine offers a free edition that only has one restriction - the free edition splash screen must be displayed.
 
 Additional options are available on the patreon.
 
