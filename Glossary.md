@@ -26,7 +26,11 @@ While the flag is absolutely necessary for player bullets, using it on enemy bul
 # Animation
 An animation is a sequence of images (frames) used to display an actor on screen.
 
+## Animation Events
 Each frame can also have a number of events attached, for synchronizing sound effects, firing bullets, striking enemies and so on.
+
+### Melee attack animation event
+A melee attack allows for simulating one actor punching or kicking another, as well as being able to destroy blocks. The "hurt box" variant allows for custom areas where the actor can be attacked.
 
 # Block
 A block is a kind of dynamic tile that can be swapped out for any other block at run time, as well as trigger collision events. They’re far more performant than actors, and although they’re not as flexible, they can be used to simulate games like Snake, Tetris or Conway’s Game of Life.
@@ -41,6 +45,66 @@ Coin1 -> Coin2 -> Coin3 -> Coin4 -> Coin1
 ## Block slopes
 A slope is a special kind of block. This is useful for creating hills in platformers that resemble games like Sega’s Sonic the Hedgehog, but it can also be useful for creating staircases. The shape of the slope is made out of the shape of the block itself.
 
+## Codeblock
+A codeblock is a sequence of commands that are executed in linear order, in a similar fashion to traditional code. All Scorpion Engine games require at least one codeblock to be executed on startup.
+
+The codeblocks that are listed in italics are ones bundled with the actual engine. Editing these is generally not recommended as it could change the behaviour of the engine itself.
+
+# Map (level)
+A map (also known as a level) is a gameplay area constructed out of 16x16 pixel tiles.
+
+While they’re typically used to make the actual gameplay, since they’re a lot more flexible than panels they can be used to create animated and dynamic menu systems and title screens.
+
+## Map Event
+A map event is a rectangular area that can be used to trigger codeblocks when the player either:
+* Enters the area
+* Interacts with the area (pressing the fire button)
+* Stays within the area
+* Leaves the area
+
+Or any combination of the above.
+
+Map Event rectangles can also be flagged as “teleporters” so a player can teleport from one area to another. Teleporting from one level to another is also supported.
+
+## Map Layer
+Maps are made out of overlapping layers. Events, Paths and Templates are always placed on an Object Layer, actors (excluding templates) blocks and tiles are always played on a Tile Layer.
+
+Tile layers can be configured to be “foreground”, a foreground layer will typically render over top of actors. Layers can also be included or excluded on a platform-by-platform basis if you wish to include some layers only on certain systems, and different layers on other systems.
+
+All tile layers are “flattened” at compile time down to a single 2D tile layer (with some special tricks for handling foreground tiles). This means that no matter how many layers you have, the time to render each tile remains constant.
+
+## Map Path
+A map path is used by a CPU Path actor to move around a predetermined path.
+
+Select an object layer, and use the polygon tool to draw the path on the map. Make sure the start of the path is on the same tile that your actor is placed in.
+
+## Map Template
+While actors and blocks are typically added to a Scorpion Engine game through the actor and block tilesets, actors can also be added through the “template” system.
+
+This offers a few advantages, including:
+* Being able to position an actor on an exact X/Y pixel coordinate rather than being constrained to multiples of 16 pixels.
+* Being able to set the “actor_var” variables.
+* Being able to override the actor’s default codeblock events for OnSpawn and OnTimer.
+
+If you’ve opened the automatically generated tiled project file in the Scorpion Engine project folder, you should be able to open the template view on any map in the project. Make sure to have the template layer selected when adding objects.
+
+# Panel
+A “[panel](https://en.wikipedia.org/wiki/Panel_(computer_software))” is typically used to represent a static image, such as a title screen or a game over screen. This also extends to interactive panels, such as menu or shop screens, HUDs that are above or below the main game display, dialogue displays and so on. In some cases, they can even be used for parallax displays or Amiga copper rainbows.
+
+## Panel Elements
+An element on a panel is a dynamic display of some information, such as lives or score. There’s several types of elements, which include:
+Bar - a bar indicator that fills up left to right
+Counter - display a variable value with tokens
+Digits - raw display of numbers
+Text - raw display of a text string
+
+## Panel Options
+Certain panels can be used as options menus. As such, the position of each option can be defined in the panel, as well as how the options link together (if I press right on the current option, which option should be selected next for example).
+
+## Panel Talkpad
+A “talkpad” can be added to some kinds of panels. This is a rectangular area where text can be printed character-by-character.
+
+A codeblock event can be added to the talkpad for every character typed, this is typically used for events such as simulating the key strokes of a typewriter.
 
 # Recycling
 In order to prevent a level with a lot of actors from overwhelming the CPU, actors can be “recycled” back into a frozen state once they’re too far from the camera to be rendered. These actors can be restored once the camera returns to their part of the level.
