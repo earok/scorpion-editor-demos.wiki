@@ -120,6 +120,8 @@ In order to prevent a level with a lot of actors from overwhelming the CPU, acto
 * Recycle to original position: Instead of being frozen in place, the actor will be recycled back to there it originally came from.
 * Onspawn after recycle: The actor will run the “onspawn” event once again after being recycled, as though it was freshly spawned into the level.
 
+# Tag
+A tag is a way to logically organize actors, animations and blocks into categories. These can only have one tag each, and their tags can be accessed in codeblocks to simplify logic.
 
 # Tile
 A tile is the building block of levels. They’re static, 16x16 pixels in size and do not visually change - although they can be visually animated, and their properties can be replaced through code blocks or by simply placing a block on the top of them.
