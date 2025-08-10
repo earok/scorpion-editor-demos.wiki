@@ -22,7 +22,7 @@ The other major drawback is the need to load files from floppy, hard disk or CD.
 * CDTV and CD32 consoles
 * CD audio (CD32 only currently)
 * 1 button joysticks, 2 button pads, CD32 pads
-* Mice
+* Keyboard and Mouse
 * Load from Floppy, Hard drive and CD media
 * Save to floppy, Hard drive or NVRAM
 * WHDLoad based systems such as the A500 mini
