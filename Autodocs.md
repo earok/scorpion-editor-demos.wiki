@@ -206,8 +206,215 @@ LookUpTable|Array that reads from a text file with one constant per line. Read o
 String|A set of ASCII characters. Value field contains the initial value (length cannot be changed)
 Variable|A changeable number. Value field contains the default value.
 
-# Internal Variables
+# Internal Constants
 
+## vm constants
+|Constant|Description|Value|
+|--------|-----------|-----|
+|AGARequired|Is AGA Required for this project?|false|
+|Button_Down|Constant for button is being held (eg, if control1_fire = button_down)|-1|
+|Button_Hit|Constant for button has just been pressed (eg, if control1_fire = button_hit)|1|
+|Button_None|Constant for button is not being pressed (eg, if control1_fire = button_none)|0|
+|DisplayDirty_DMA|Waiting for a DMA operation|4|
+|DisplayDirty_Flip|Waiting for a buffer flip|1|
+|DisplayDirty_Regenerate|Waiting for the screen to regenerate|2|
+|Down|Constant for camera down|8|
+|False|Constant for false|0|
+|Frame_Adjust|Output Speed / Logic Speed|1|
+|IsOnPlatform_False|Not on any kind of platform|0|
+|IsOnPlatform_Flat|On a flat tile or block (not a slope)|-1|
+|IsOnPlatform_PlatformActor|On a platform actor|2|
+|IsOnPlatform_Slope|On a slope|1|
+|IsTestingLevel|Are we running in test level mode?|0|
+|jump_movement|Constant for jumping directly up|-2|
+|KS_1_2||33|
+|KS_1_3||34|
+|KS_2_0||36|
+|KS_3_0||39|
+|LastLevel|Constant for the last level in the game|0|
+|Left|Constant for camera left|1|
+|Logic_Speed|The logical speed of the project|0|
+|look_atplayer|Constant for look actor at player|32|
+|Look_Center|Constant for look center. Should not be used.|4|
+|Look_Down|Constant for look down|7|
+|Look_DownLeft|Constant for look down left|6|
+|Look_DownRight|Constant for look down right|8|
+|Look_Left|Constant for look left|3|
+|Look_Right|Constant for look right|5|
+|Look_Up|Constant for look up|1|
+|Look_UpLeft|Constant for look up left|0|
+|Look_UpRight|Constant for look up right|2|
+|LookMask_Down|Used for bit-testing that actor is facing any down direction|448|
+|LookMask_Left|Used for bit-testing that actor is facing any left direction|73|
+|LookMask_Right|Used for bit-testing that actor is facing any right direction|292|
+|LookMask_Up|Used for bit-testing that actor is facing any up direction|7|
+|M68000|Is a base 68000 equipped?|0|
+|M68010|Is an 010 equipped?|1|
+|M68020|Is an 020 equipped?|2|
+|M68030|Is an 030 equipped?|3|
+|M68040|Is an 040 equipped?|4|
+|M68060|Is an 060 equipped?|5|
+|M68080|Is an 080 (Vampire) equipped?|6|
+|move_atplayer|Constant for move actor at player|48|
+|Move_Center|Constant for move center (should not be used)|20|
+|Move_Down|Constant for move down|23|
+|Move_DownLeft|Constant for move down left|22|
+|Move_DownRight|Constant for move down right|24|
+|Move_Left|Constant for move left|19|
+|Move_Right|Constant for move right|21|
+|Move_Up|Constant for move up|17|
+|Move_UpLeft|Constant for move up left|16|
+|Move_UpRight|Constant for move up right|18|
+|None|Constant for none. Can be used for unloading levels etc|0|
+|RenderMode_Blink|Rendering is blinking|2|
+|RenderMode_BlinkAlternative|Rendering is alternative blinking|10|
+|RenderMode_Default|The default rendering mode|0|
+|RenderMode_Flash|Rendering is flashing|4|
+|RenderMode_Highlight|Rendering is higlighted|3|
+|RenderMode_Invert|Rendering is inverted|7|
+|RenderMode_InvertFlash|Rendering is inverted and flashing|8|
+|RenderMode_Off|Rendering is disabled|1|
+|RenderMode_PaletteLine1|Palette line increased by 1|3|
+|RenderMode_PaletteLine1Flash|Palette line increased by 1 and flashed|4|
+|RenderMode_PaletteLine2|Palette line increased by 2|5|
+|RenderMode_PaletteLine2Flash|Palette line increased by 2 and flashed|6|
+|RenderMode_PaletteLine3|Palette line increased by 3|7|
+|RenderMode_PaletteLine3Flash|Palette line increased by 3 and flashed|8|
+|RenderMode_Shadow|Rendering is shadowed|5|
+|RenderMode_ShadowFlash|Rendering is shadowed and flashing|6|
+|reset_movement|Constant for reset movement (as though actor was just spawned)|-1|
+|resume_moving|Constant for resume moving (if stopped)|31|
+|Right|Constant for camera right|2|
+|Speed_Adjust|Logic Speed / Output Speed|1|
+|stop_moving|Constant for stop moving|-3|
+|Strafe_Center|Constant for strafe center. Should not be used.|84|
+|Strafe_Down|Constant for strafe down|87|
+|Strafe_DownLeft|Constant for strafe down left|86|
+|Strafe_DownRight|Constant for strafe down right|88|
+|Strafe_Left|Constant for strafe left|83|
+|Strafe_Right|Constant for strafe right|85|
+|Strafe_Up|Constant for strafe up|81|
+|Strafe_UpLeft|Constant for strafe up left|80|
+|Strafe_UpRight|Constant for strafe up right|82|
+|Target_Speed|The output speed (framerate) of the project|0|
+|TileMask|Use an AND operation to round to tile coordinates (eg actor_x & tilemask)|0xFFF0|
+|Trigger_AttackAnimation|Set animation to this to trigger the attack anim|-1|
+|Trigger_AttackSound|Set sound to this to trigger the actor's attack sound|-10|
+|Trigger_CancelAnimation|Cancel the current animation|-2|
+|Trigger_CancelSound0|Cancel priority 0 sfx (Mega Drive only)|0|
+|Trigger_CancelSound1|Cancel priority 1 sfx (Mega Drive only)|-1|
+|Trigger_CancelSound2|Cancel priority 2 sfx (Mega Drive only)|-2|
+|Trigger_JumpSound|Set sound to this to trigger the actor's jump sound|-20|
+|True|Constant for true|-1|
+|Up|Constant for camera up|4|
+|XRes|Width of the screen|256|
+|YResMax|The maximum y resolution of the main game screen|256|
+## vm constants animationflags
+|Constant|Description|Value|
+|--------|-----------|-----|
+|AnimFlag_AutoFlipLeft||4|
+|AnimFlag_AutoFlipRight||5|
+|AnimFlag_HideChildren||2|
+|AnimFlag_PreventAttack||3|
+|AnimFlag_PreventCollision||1|
+|AnimFlag_PreventMovement||0|
+## vm constants audiodriver
+|Constant|Description|Value|
+|--------|-----------|-----|
+|audiodriver|The audio driver for this build|0|
+|audiodriver_mdsdrv|Mega Drive MDSDRV audio driver|2|
+|audiodriver_na|No audio driver|0|
+|audiodriver_ptplayer|PTPlayer Amiga audio driver|1|
+|audiodriver_xgm|Mega Drive XGM audio driver|3|
+## vm constants controlbits
+|Constant|Description|Value|
+|--------|-----------|-----|
+|Amiga_Fire1||4|
+|Amiga_Fire2||5|
+|CD32_Blue||5|
+|CD32_Forward||9|
+|CD32_Green||10|
+|CD32_Play||7|
+|CD32_Red||4|
+|CD32_Reverse||8|
+|CD32_Yellow||11|
+|Flag_AutoFire||15|
+|Flag_LockMovement||14|
+|Joy_Down||1|
+|Joy_Left||2|
+|Joy_Right||3|
+|Joy_Up||0|
+|Mask_TrueButtons|Bit mask for actual buttons (not directions)|0x0ff0|
+|MegaDrive_A||6|
+|MegaDrive_B||4|
+|MegaDrive_C||5|
+|MegaDrive_Mode||11|
+|MegaDrive_Start||7|
+|MegaDrive_X||10|
+|MegaDrive_Y||9|
+|MegaDrive_Z||8|
+|NeoGeo_A||4|
+|NeoGeo_B||5|
+|NeoGeo_C||6|
+|NeoGeo_D||7|
+|NeoGeo_Select||9|
+|NeoGeo_Start||8|
+|Pico_Pen||7|
+|Pico_Red||4|
+## vm constants notes
+|Constant|Description|Value|
+|--------|-----------|-----|
+|Note_A#1|Period for A#1|480|
+|Note_A#2|Period for A#2|240|
+|Note_A#3|Period for A#3|120|
+|Note_A1|Period for A1|508|
+|Note_A2|Period for A2|254|
+|Note_A3|Period for A3|127|
+|Note_B1|Period for B1|453|
+|Note_B2|Period for B2|226|
+|Note_B3|Period for B3|113|
+|Note_C#1|Period for C#1|808|
+|Note_C#2|Period for C#2|404|
+|Note_C#3|Period for C#3|202|
+|Note_C1|Period for C1|856|
+|Note_C2|Period for C2|428|
+|Note_C3|Period for C3|214|
+|Note_D#1|Period for D#1|720|
+|Note_D#2|Period for D#2|360|
+|Note_D#3|Period for D#3|180|
+|Note_D1|Period for D1|762|
+|Note_D2|Period for D2|381|
+|Note_D3|Period for D3|190|
+|Note_E1|Period for E1|678|
+|Note_E2|Period for E2|339|
+|Note_E3|Period for E3|170|
+|Note_F#1|Period for F#1|604|
+|Note_F#2|Period for F#2|302|
+|Note_F#3|Period for F#3|151|
+|Note_F1|Period for F1|640|
+|Note_F2|Period for F2|320|
+|Note_F3|Period for F3|160|
+|Note_G#1|Period for G#1|538|
+|Note_G#2|Period for G#2|269|
+|Note_G#3|Period for G#3|135|
+|Note_G1|Period for G1|570|
+|Note_G2|Period for G2|285|
+|Note_G3|Period for G3|143|
+## vm constants tile properties
+|Constant|Description|Value|
+|--------|-----------|-----|
+|TileBit_AIBlock|Does this tile have the "AI Block" flag set?|2|
+|TileBit_HasAnimation|Does this tile have an animation?|4|
+|TileBit_HasBlock|Does this tile have a block?|7|
+|TileBit_HasForeground|Does this tile have a foreground?|5|
+|TileBit_IsPlatform|Is this tile a platform?|1|
+|TileBit_IsSolid|Is this tile solid?|0|
+|TileBit_Spare|Does this tile have the spare bit set?|3|
+|TileBit_Spare2|Does this tile have a block with a slope?|6|
+|TileMask_Occupied|Mask for the tile having a block/solid/platform|0x83|
+# Internal Variables
+## Actor Variables
+Also valid for player_, projectile_ and new_
 |Variable|Description|
 |--------|-----------|
 |actor_animation|Current animation|
@@ -229,7 +436,6 @@ Variable|A changeable number. Value field contains the default value.
 |actor_controlmousey|Mouse Screen Y|
 |actor_controlx|Control X Direction|
 |actor_controly|Control Y Direction|
-|actor_count|The number of active actors|
 |actor_defaultvar1|Default var 1|
 |actor_defaultvar2|Default var 2|
 |actor_defaultvar3|Default var 3|
@@ -272,347 +478,165 @@ Variable|A changeable number. Value field contains the default value.
 |actor_yfacing|-1=Up 0=Middle 1=Down|
 |actor_yspeed|Y speed|
 |actor_z|Z-Order|
-|agafmode|The current AGA Fetchmode of the game|
-|ami_beamcon0|For ECS, beam control|
-|ami_clxdat|Collision data for Amiga|
-|ami_color00|Amiga color 00|
-|autofademusic|Set automatic fading of music on screen fade in / fade out|
-|autonum|Used to generate unique ids for each spawned actor.|
-|background|GET or SET the currently loaded level background|
-|backgroundz|Any (non Mega Drive) sprites with a Z value lower than this will be drawn before all tiles|
-|blinktime|How frequently to toggle blink/flash states|
-|block_collision|Set to true or false to force either a block collision or not|
-|block_tag|Get the tag of the block underneath Block_X and Block_Y (read only)|
-|block_type|GET or SET the value of the block type underneath Block_X and Block_Y|
-|block_x|GET or SET the block pointer on the X tile coordinate|
-|block_y|GET or SET the block pointer on the Y tile coordinate|
-|blocktime|How frequently to refresh animated blocks|
-|blue|The palette blue value|
-|bplcon3|ADVANCED set BPLCon3 settings|
-|breakpoint|If breakpoint enabled. Does nothing if not in debug mode.|
-|brightness|Used for fading in/fading out|
-|camera_boxdown|The bottom of the camera box. The larger this is, the further the player can move without causing a scroll|
-|camera_boxleft|The left of the camera box. The larger this is, the further the player can move without causing a scroll|
-|camera_boxright|The right of the camera box. The larger this is, the further the player can move without causing a scroll|
-|camera_boxup|The top of the camera box. The larger this is, the further the player can move without causing a scroll|
-|camera_follow|GET or SET the camera follow state|
-|camera_x|GET or SET the current X position of the camera|
-|camera_xmax|GET the maximum X position of the camera. Defaults to level width|
-|camera_xmin|GET the minimum X position of the camera. Defaults to 0|
-|camera_y|GET or SET the current Y position of the camera|
-|camera_ymax|GET the maximum Y position of the camera. Defaults to level height|
-|camera_ymin|GET the minimum Y position of the camera. Defaults to 0|
-|cameratargetx|The target X offset of the camera.|
-|cameratargety|The target Y offset of the camera.|
-|cdtracks|Number of tracks detected if running from CDTV or CD32|
-|chipram|ChipRam in bytes (all platforms)|
-|control1_buttons|Button state (including extended buttons)|
-|control1_hitbuttons|Button hit state (including extended buttons)|
-|control1_mousex|Mouse Position X (for mouse in joystick port)|
-|control1_mousey|Mouse Position Y (for mouse in joystick port)|
-|control1_x|Player 1's X-Axis control (joy port)|
-|control1_y|Player 1's Y-Axis control (joy port)|
-|control1attackcontrols|Attack configuration for player 1|
-|control1boostdown|Boost down amount|
-|control1boostleft|Boost left amount|
-|control1boostright|Boost right amount|
-|control1boostup|Boost up amount|
-|control1fire|Button state for player 1's fire (joy port)|
-|control1jump|Button state for player 1's jump (joy port)|
-|control1jumpcontrols|Jump configuration for player 1|
-|control2_buttons|Button state (including extended buttons)|
-|control2_hitbuttons|Button hit state (including extended buttons)|
-|control2_mousex|Mouse Position X (for mouse in usual port)|
-|control2_mousey|Mouse Position Y (for mouse in usual port)|
-|control2_x|Player 2's X-Axis control (mouse port)|
-|control2_y|Player 2's Y-Axis control (mouse port)|
-|control2attackcontrols|Attack configuration for player 2|
-|control2boostdown|Boost down amount|
-|control2boostleft|Boost left amount|
-|control2boostright|Boost right amount|
-|control2boostup|Boost up amount|
-|control2fire|Button state for player 2's fire (mouse port)|
-|control2jump|Button state for player 2's jump (mouse port)|
-|control2jumpcontrols|Jump configuration for player 2|
-|control3_buttons|Button state (including extended buttons)|
-|control3_hitbuttons|Button hit state (including extended buttons)|
-|control3_mousex|Mouse Position X (for mouse in joystick port)|
-|control3_mousey|Mouse Position Y (for mouse in joystick port)|
-|control3_x|Player 3's X-Axis control|
-|control3_y|Player 3's Y-Axis control|
-|control3attackcontrols|Attack configuration for player 3|
-|control3boostdown|Boost down amount|
-|control3boostleft|Boost left amount|
-|control3boostright|Boost right amount|
-|control3boostup|Boost up amount|
-|control3fire|Button state for player 3's fire|
-|control3jump|Button state for player 3's jump. Note that two button joysticks are NOT supported on 3/4|
-|control3jumpcontrols|Jump configuration for player 3|
-|control4_buttons|Button state (including extended buttons)|
-|control4_hitbuttons|Button hit state (including extended buttons)|
-|control4_mousex|Mouse Position X (for mouse in joystick port)|
-|control4_mousey|Mouse Position Y (for mouse in joystick port)|
-|control4_x|Player 4's X-Axis control|
-|control4_y|Player 4's Y-Axis control|
-|control4attackcontrols|Attack configuration for player 4|
-|control4boostdown|Boost down amount|
-|control4boostleft|Boost left amount|
-|control4boostright|Boost right amount|
-|control4boostup|Boost up amount|
-|control4fire|Button state for player 4's fire|
-|control4jump|Button state for player 4's jump. Note that two button joysticks are NOT supported on 3/4|
-|control4jumpcontrols|Jump configuration for player 4|
-|controlmode|The ControlMode Setting|
-|dice|SET to make a random number between 1 and VALUE. GET to get the value of the last roll.|
-|displaydirty|A Vblank operation such as flipping the display buffers is due|
-|drawclipbottom|Increase this value to 'fake' a foreground clipping the bottom of the level.|
-|e8trigger|What's the value of the E8 Trigger?|
-|eventtag|The tag of the most recently triggered event action|
-|fadetime|How many frames does it take to fully fade in/out the screen|
-|forcefadeout|SET to force the game to fade out or fade in|
-|foregroundz|Anything with a Z value lower than this will be drawn behind foreground tiles.|
-|frame_countdown|This value is subtracted 50/60 times a second regardless of processor speed etc|
-|frame_wait|GET or SET the number of frames to skip each frame. Higher values = lower frame rate.|
-|green|The palette green value|
-|highcolor|24 Bit on AGA Amiga. Highlight/Shadow on Mega Drive.|
-|hurttag|The tag of the most recently triggered hurt box|
-|isaga|Is this game running on an AGA machine? May be useful for conditionals allowing access to AGA exclusive content|
-|isfloppy|Compiled for trackdisk|
-|isntsc|Is this game running on an NTSC machine?|
-|keyboardrawcode|The raw keycode of a key press (AMIGA)|
-|level|GET or SET the currently loaded level|
-|lookahead_down|Lookahead speed down|
-|lookahead_left|Lookahead speed left|
-|lookahead_right|Lookahead speed right|
-|lookahead_up|Lookahead speed up|
-|mapheight|The height of the currently loaded level in pixels|
-|mapheighttiles|The height of the currently loaded level|
-|mapwidth|The width of the currently loaded level in pixels|
-|mapwidthtiles|The width of the currently loaded level|
-|math_x|Reserved for Math functions|
-|math_x2|Reserved for Math functions|
-|math_y|Reserved for Math functions|
-|math_y2|Reserved for Math functions|
-|maxcamerafollow|The maximum amount of pixels that the camera can travel per frame|
-|maxslopestep|The maximum number of pixels a slope actor can step down without falling|
-|md_vdp_control|Mega Drive VDP Control Port|
-|md_vdp_data|Mega Drive VDP Data Port|
-|music|GET or SET the currently playing music|
-|musicchannels|The number of channels reserved for music|
-|musicmask|The mask reserved for music|
-|musicpos|SET to skip to a specific pattern in a song|
-|musicvol|GET the music volume level (0-256)|
-|new_animation|Current animation|
-|new_animationflags|Flags for current animation|
-|new_animationtag|Tag in current animation|
-|new_attackdelay|Delay until can attack again|
-|new_controlattackcontrols|Control Attack Setup|
-|new_controlboostdown|Control Boost Down|
-|new_controlboostleft|Control Boost Left|
-|new_controlboostright|Control Boost Right|
-|new_controlboostup|Control Boost Up|
-|new_controlbuttons|Button state (including extended buttons)|
-|new_controlfire|Control Fire State|
-|new_controlhitbuttons|Button hit state (including extended buttons)|
-|new_controljump|Control Jump State|
-|new_controljumpcontrols|Control Jump Setup|
-|new_controller|The current controller|
-|new_controlmousex|Mouse Screen X|
-|new_controlmousey|Mouse Screen Y|
-|new_controlx|Control X Direction|
-|new_controly|Control Y Direction|
-|new_defaultvar1|Default var 1|
-|new_defaultvar2|Default var 2|
-|new_defaultvar3|Default var 3|
-|new_defaultvar4|Default var 4|
-|new_defaultvar5|Default var 5|
-|new_defaultvar6|Default var 6|
-|new_frame|The current animation frame|
-|new_framedelay|Delay until the next animation frame|
-|new_ismoving|Is currently moving?|
-|new_isonplatform|Is currently on a platform?|
-|new_lookdir|Current look direction|
-|new_node|The current node path node (or pattern frame)|
-|new_origin_x|The origin x position|
-|new_origin_y|The origin y position|
-|new_rendermode|The actor's render mode|
-|new_rotation|Actor rotation (0-359 degrees)|
-|new_shrink_x|The amount of X (width) shrink|
-|new_shrink_y|The amount of Y (height) shirnk|
-|new_spawnerid|The Unique ID of the Actor's spawner/parent|
-|new_tag|Category tag|
-|new_timer|Number of frames until ontimer or yield expires|
-|new_type|Current type|
-|new_uniqueid|The Unique ID of the Actor|
-|new_var1|Generic variable|
-|new_var12f|Fractional actor variable (uses vars 1-2)|
-|new_var12l|Long actor variable (uses vars 1-2)|
-|new_var2|Generic variable|
-|new_var3|Generic variable|
-|new_var34f|Fractional actor variable (uses vars 3-4)|
-|new_var34l|Long actor variable (uses vars 3-4)|
-|new_var4|Generic variable|
-|new_var5|Generic variable|
-|new_var56f|Fractional actor variable (uses vars 5-6)|
-|new_var56l|Long actor variable (uses vars 5-6)|
-|new_var6|Generic variable|
-|new_x|X position|
-|new_xfacing|-1=Left 0=Middle 1=Right|
-|new_xspeed|X speed|
-|new_y|Y position|
-|new_yfacing|-1=Up 0=Middle 1=Down|
-|new_yspeed|Y speed|
-|new_z|Z-Order|
-|newvalue|Special data register|
-|option|The currently selected option in a menu panel|
-|optionmovecooldown|Number of frames before the selected option will change if joystick is held down.|
-|otherram|OtherRam in bytes (Amiga only)|
-|panel|GET or SET the currently loaded full screen panel|
-|panel_bottom|GET or SET the currently loaded bottom panel|
-|panel_special|GET or SET the currently loaded special panel|
-|panel_talkpad|GET or SET the currently loaded talkpad panel|
-|panel_top|GET or SET the currently loaded top panel|
-|player_animation|Current animation|
-|player_animationflags|Flags for current animation|
-|player_animationtag|Tag in current animation|
-|player_attackdelay|Delay until can attack again|
-|player_controlattackcontrols|Control Attack Setup|
-|player_controlboostdown|Control Boost Down|
-|player_controlboostleft|Control Boost Left|
-|player_controlboostright|Control Boost Right|
-|player_controlboostup|Control Boost Up|
-|player_controlbuttons|Button state (including extended buttons)|
-|player_controlfire|Control Fire State|
-|player_controlhitbuttons|Button hit state (including extended buttons)|
-|player_controljump|Control Jump State|
-|player_controljumpcontrols|Control Jump Setup|
-|player_controller|The current controller|
-|player_controlmousex|Mouse Screen X|
-|player_controlmousey|Mouse Screen Y|
-|player_controlx|Control X Direction|
-|player_controly|Control Y Direction|
-|player_defaultvar1|Default var 1|
-|player_defaultvar2|Default var 2|
-|player_defaultvar3|Default var 3|
-|player_defaultvar4|Default var 4|
-|player_defaultvar5|Default var 5|
-|player_defaultvar6|Default var 6|
-|player_frame|The current animation frame|
-|player_framedelay|Delay until the next animation frame|
-|player_ismoving|Is currently moving?|
-|player_isonplatform|Is currently on a platform?|
-|player_lookdir|Current look direction|
-|player_node|The current node path node (or pattern frame)|
-|player_origin_x|The origin x position|
-|player_origin_y|The origin y position|
-|player_rendermode|The actor's render mode|
-|player_rotation|Actor rotation (0-359 degrees)|
-|player_shrink_x|The amount of X (width) shrink|
-|player_shrink_y|The amount of Y (height) shirnk|
-|player_spawnerid|The Unique ID of the Actor's spawner/parent|
-|player_tag|Category tag|
-|player_timer|Number of frames until ontimer or yield expires|
-|player_type|Current type|
-|player_uniqueid|The Unique ID of the Actor|
-|player_var1|Generic variable|
-|player_var12f|Fractional actor variable (uses vars 1-2)|
-|player_var12l|Long actor variable (uses vars 1-2)|
-|player_var2|Generic variable|
-|player_var3|Generic variable|
-|player_var34f|Fractional actor variable (uses vars 3-4)|
-|player_var34l|Long actor variable (uses vars 3-4)|
-|player_var4|Generic variable|
-|player_var5|Generic variable|
-|player_var56f|Fractional actor variable (uses vars 5-6)|
-|player_var56l|Long actor variable (uses vars 5-6)|
-|player_var6|Generic variable|
-|player_x|X position|
-|player_xfacing|-1=Left 0=Middle 1=Right|
-|player_xspeed|X speed|
-|player_y|Y position|
-|player_yfacing|-1=Up 0=Middle 1=Down|
-|player_yspeed|Y speed|
-|player_z|Z-Order|
-|processor|Which Processor is attached?|
-|projectile_animation|Current animation|
-|projectile_animationflags|Flags for current animation|
-|projectile_animationtag|Tag in current animation|
-|projectile_attackdelay|Delay until can attack again|
-|projectile_controlattackcontrols|Control Attack Setup|
-|projectile_controlboostdown|Control Boost Down|
-|projectile_controlboostleft|Control Boost Left|
-|projectile_controlboostright|Control Boost Right|
-|projectile_controlboostup|Control Boost Up|
-|projectile_controlbuttons|Button state (including extended buttons)|
-|projectile_controlfire|Control Fire State|
-|projectile_controlhitbuttons|Button hit state (including extended buttons)|
-|projectile_controljump|Control Jump State|
-|projectile_controljumpcontrols|Control Jump Setup|
-|projectile_controller|The current controller|
-|projectile_controlmousex|Mouse Screen X|
-|projectile_controlmousey|Mouse Screen Y|
-|projectile_controlx|Control X Direction|
-|projectile_controly|Control Y Direction|
-|projectile_defaultvar1|Default var 1|
-|projectile_defaultvar2|Default var 2|
-|projectile_defaultvar3|Default var 3|
-|projectile_defaultvar4|Default var 4|
-|projectile_defaultvar5|Default var 5|
-|projectile_defaultvar6|Default var 6|
-|projectile_frame|The current animation frame|
-|projectile_framedelay|Delay until the next animation frame|
-|projectile_ismoving|Is currently moving?|
-|projectile_isonplatform|Is currently on a platform?|
-|projectile_lookdir|Current look direction|
-|projectile_node|The current node path node (or pattern frame)|
-|projectile_origin_x|The origin x position|
-|projectile_origin_y|The origin y position|
-|projectile_rendermode|The actor's render mode|
-|projectile_rotation|Actor rotation (0-359 degrees)|
-|projectile_shrink_x|The amount of X (width) shrink|
-|projectile_shrink_y|The amount of Y (height) shirnk|
-|projectile_spawnerid|The Unique ID of the Actor's spawner/parent|
-|projectile_tag|Category tag|
-|projectile_timer|Number of frames until ontimer or yield expires|
-|projectile_type|Current type|
-|projectile_uniqueid|The Unique ID of the Actor|
-|projectile_var1|Generic variable|
-|projectile_var12f|Fractional actor variable (uses vars 1-2)|
-|projectile_var12l|Long actor variable (uses vars 1-2)|
-|projectile_var2|Generic variable|
-|projectile_var3|Generic variable|
-|projectile_var34f|Fractional actor variable (uses vars 3-4)|
-|projectile_var34l|Long actor variable (uses vars 3-4)|
-|projectile_var4|Generic variable|
-|projectile_var5|Generic variable|
-|projectile_var56f|Fractional actor variable (uses vars 5-6)|
-|projectile_var56l|Long actor variable (uses vars 5-6)|
-|projectile_var6|Generic variable|
-|projectile_x|X position|
-|projectile_xfacing|-1=Left 0=Middle 1=Right|
-|projectile_xspeed|X speed|
-|projectile_y|Y position|
-|projectile_yfacing|-1=Up 0=Middle 1=Down|
-|projectile_yspeed|Y speed|
-|projectile_z|Z-Order|
-|recycledistance|How far away from the spawn area do actors begin to be recycled?|
-|red|The palette red value|
-|rom|Which ROM do we have?|
-|screentop|Top of the main game screen or panel. Increase this to reserve empty space above the game area.|
-|seed1|The random seed, part 1|
-|seed2|The random seed, part 2|
-|seed3|The random seed, part 3|
-|seed4|The random seed, part 4|
-|showtalkpad|Show or hide the talkpad|
-|soundvol|For setting sound volume (0-64)|
-|spawnarea_height|Bottom of spawn area|
-|spawnarea_width|Right of spawn area|
-|spawnarea_x|Left side of spawn area|
-|spawnarea_y|Top of spawn area|
-|stringlength|Reserved for memory talkpad strings|
-|success|Did the last save/load operation succeed?.|
-|talkpad_textdelay|GET or SET the number of frames|
-|teleport|SET to a named teleport in a level to teleport there. Will work across multiple levels|
-|tile_properties|GET the tile properties underneath Block_X and Block_Y|
-|wait|SET to make Scorpion pause for VALUE number of frames|
-|yres|GET or SET the Y Resolution of the main game area. 256 is max|
+## General Variables
+|Variable|Description|
+|--------|-----------|
+|Actor_Count|The number of active actors|
+|AGAFMode|The current AGA Fetchmode of the game|
+|AutoFadeMusic|Set automatic fading of music on screen fade in / fade out|
+|Autonum|Used to generate unique ids for each spawned actor.|
+|Background|GET or SET the currently loaded level background|
+|BackgroundZ|Any (non Mega Drive) sprites with a Z value lower than this will be drawn before all tiles|
+|BlinkTime|How frequently to toggle blink/flash states|
+|Block_Collision|Set to true or false to force either a block collision or not|
+|Block_Tag|Get the tag of the block underneath Block_X and Block_Y (read only)|
+|Block_Type|GET or SET the value of the block type underneath Block_X and Block_Y|
+|Block_X|GET or SET the block pointer on the X tile coordinate|
+|Block_Y|GET or SET the block pointer on the Y tile coordinate|
+|BlockTime|How frequently to refresh animated blocks|
+|Blue|The palette blue value|
+|BPLCon3|ADVANCED set BPLCon3 settings|
+|Breakpoint|If breakpoint enabled. Does nothing if not in debug mode.|
+|Brightness|Used for fading in/fading out|
+|Camera_BoxDown|The bottom of the camera box. The larger this is, the further the player can move without causing a scroll|
+|Camera_BoxLeft|The left of the camera box. The larger this is, the further the player can move without causing a scroll|
+|Camera_BoxRight|The right of the camera box. The larger this is, the further the player can move without causing a scroll|
+|Camera_BoxUp|The top of the camera box. The larger this is, the further the player can move without causing a scroll|
+|Camera_Follow|GET or SET the camera follow state|
+|Camera_X|GET or SET the current X position of the camera|
+|Camera_XMax|GET the maximum X position of the camera. Defaults to level width|
+|Camera_XMin|GET the minimum X position of the camera. Defaults to 0|
+|Camera_Y|GET or SET the current Y position of the camera|
+|Camera_YMax|GET the maximum Y position of the camera. Defaults to level height|
+|Camera_YMin|GET the minimum Y position of the camera. Defaults to 0|
+|CameraTargetX|The target X offset of the camera.|
+|CameraTargetY|The target Y offset of the camera.|
+|CDTracks|Number of tracks detected if running from CDTV or CD32|
+|ChipRam|ChipRam in bytes (all platforms)|
+|Control1_Buttons|Button state (including extended buttons)|
+|Control1_HitButtons|Button hit state (including extended buttons)|
+|Control1_MouseX|Mouse Position X (for mouse in joystick port)|
+|Control1_MouseY|Mouse Position Y (for mouse in joystick port)|
+|Control1_X|Player 1's X-Axis control (joy port)|
+|Control1_Y|Player 1's Y-Axis control (joy port)|
+|Control1AttackControls|Attack configuration for player 1|
+|Control1BoostDown|Boost down amount|
+|Control1BoostLeft|Boost left amount|
+|Control1BoostRight|Boost right amount|
+|Control1BoostUp|Boost up amount|
+|Control1Fire|Button state for player 1's fire (joy port)|
+|Control1Jump|Button state for player 1's jump (joy port)|
+|Control1JumpControls|Jump configuration for player 1|
+|Control2_Buttons|Button state (including extended buttons)|
+|Control2_HitButtons|Button hit state (including extended buttons)|
+|Control2_MouseX|Mouse Position X (for mouse in usual port)|
+|Control2_MouseY|Mouse Position Y (for mouse in usual port)|
+|Control2_X|Player 2's X-Axis control (mouse port)|
+|Control2_Y|Player 2's Y-Axis control (mouse port)|
+|Control2AttackControls|Attack configuration for player 2|
+|Control2BoostDown|Boost down amount|
+|Control2BoostLeft|Boost left amount|
+|Control2BoostRight|Boost right amount|
+|Control2BoostUp|Boost up amount|
+|Control2Fire|Button state for player 2's fire (mouse port)|
+|Control2Jump|Button state for player 2's jump (mouse port)|
+|Control2JumpControls|Jump configuration for player 2|
+|Control3_Buttons|Button state (including extended buttons)|
+|Control3_HitButtons|Button hit state (including extended buttons)|
+|Control3_MouseX|Mouse Position X (for mouse in joystick port)|
+|Control3_MouseY|Mouse Position Y (for mouse in joystick port)|
+|Control3_X|Player 3's X-Axis control|
+|Control3_Y|Player 3's Y-Axis control|
+|Control3AttackControls|Attack configuration for player 3|
+|Control3BoostDown|Boost down amount|
+|Control3BoostLeft|Boost left amount|
+|Control3BoostRight|Boost right amount|
+|Control3BoostUp|Boost up amount|
+|Control3Fire|Button state for player 3's fire|
+|Control3Jump|Button state for player 3's jump. Note that two button joysticks are NOT supported on 3/4|
+|Control3JumpControls|Jump configuration for player 3|
+|Control4_Buttons|Button state (including extended buttons)|
+|Control4_HitButtons|Button hit state (including extended buttons)|
+|Control4_MouseX|Mouse Position X (for mouse in joystick port)|
+|Control4_MouseY|Mouse Position Y (for mouse in joystick port)|
+|Control4_X|Player 4's X-Axis control|
+|Control4_Y|Player 4's Y-Axis control|
+|Control4AttackControls|Attack configuration for player 4|
+|Control4BoostDown|Boost down amount|
+|Control4BoostLeft|Boost left amount|
+|Control4BoostRight|Boost right amount|
+|Control4BoostUp|Boost up amount|
+|Control4Fire|Button state for player 4's fire|
+|Control4Jump|Button state for player 4's jump. Note that two button joysticks are NOT supported on 3/4|
+|Control4JumpControls|Jump configuration for player 4|
+|ControlMode|The ControlMode Setting|
+|Dice|SET to make a random number between 1 and VALUE. GET to get the value of the last roll.|
+|DisplayDirty|A Vblank operation such as flipping the display buffers is due|
+|DrawClipBottom|Increase this value to 'fake' a foreground clipping the bottom of the level.|
+|E8Trigger|What's the value of the E8 Trigger?|
+|EventTag|The tag of the most recently triggered event action|
+|FadeTime|How many frames does it take to fully fade in/out the screen|
+|ForceFadeOut|SET to force the game to fade out or fade in|
+|ForegroundZ|Anything with a Z value lower than this will be drawn behind foreground tiles.|
+|Frame_CountDown|This value is subtracted 50/60 times a second regardless of processor speed etc|
+|Frame_Wait|GET or SET the number of frames to skip each frame. Higher values = lower frame rate.|
+|Green|The palette green value|
+|HighColor|24 Bit on AGA Amiga. Highlight/Shadow on Mega Drive.|
+|HurtTag|The tag of the most recently triggered hurt box|
+|IsAGA|Is this game running on an AGA machine? May be useful for conditionals allowing access to AGA exclusive content|
+|IsFloppy|Compiled for trackdisk|
+|IsNTSC|Is this game running on an NTSC machine?|
+|KeyboardRawCode|The raw keycode of a key press (AMIGA)|
+|Level|GET or SET the currently loaded level|
+|Lookahead_Down|Lookahead speed down|
+|Lookahead_Left|Lookahead speed left|
+|Lookahead_Right|Lookahead speed right|
+|Lookahead_Up|Lookahead speed up|
+|MapHeight|The height of the currently loaded level in pixels|
+|MapHeightTiles|The height of the currently loaded level|
+|MapWidth|The width of the currently loaded level in pixels|
+|MapWidthTiles|The width of the currently loaded level|
+|Math_X|Reserved for Math functions|
+|Math_X2|Reserved for Math functions|
+|Math_Y|Reserved for Math functions|
+|Math_Y2|Reserved for Math functions|
+|MaxCameraFollow|The maximum amount of pixels that the camera can travel per frame|
+|MaxSlopeStep|The maximum number of pixels a slope actor can step down without falling|
+|Music|GET or SET the currently playing music|
+|MusicChannels|The number of channels reserved for music|
+|MusicMask|The mask reserved for music|
+|MusicPos|SET to skip to a specific pattern in a song|
+|MusicVol|GET the music volume level (0-256)|
+|NewValue|Special data register|
+|Option|The currently selected option in a menu panel|
+|OptionMoveCooldown|Number of frames before the selected option will change if joystick is held down.|
+|OtherRam|OtherRam in bytes (Amiga only)|
+|Panel|GET or SET the currently loaded full screen panel|
+|Panel_Bottom|GET or SET the currently loaded bottom panel|
+|Panel_Special|GET or SET the currently loaded special panel|
+|Panel_Talkpad|GET or SET the currently loaded talkpad panel|
+|Panel_Top|GET or SET the currently loaded top panel|
+|Processor|Which Processor is attached?|
+|RecycleDistance|How far away from the spawn area do actors begin to be recycled?|
+|Red|The palette red value|
+|ROM|Which ROM do we have?|
+|ScreenTop|Top of the main game screen or panel. Increase this to reserve empty space above the game area.|
+|Scroll_Speed_X||
+|Scroll_Speed_Y||
+|Seed1|The random seed, part 1|
+|Seed2|The random seed, part 2|
+|Seed3|The random seed, part 3|
+|Seed4|The random seed, part 4|
+|ShowTalkpad|Show or hide the talkpad|
+|SoundVol|For setting sound volume (0-64)|
+|SpawnArea_Height|Bottom of spawn area|
+|SpawnArea_Width|Right of spawn area|
+|SpawnArea_X|Left side of spawn area|
+|SpawnArea_Y|Top of spawn area|
+|StringLength|Reserved for memory talkpad strings|
+|Success|Did the last save/load operation succeed?.|
+|Talkpad_TextDelay|GET or SET the number of frames|
+|Teleport|SET to a named teleport in a level to teleport there. Will work across multiple levels|
+|Tile_Properties|GET the tile properties underneath Block_X and Block_Y|
+|Wait|SET to make Scorpion pause for VALUE number of frames|
+|YRes|GET or SET the Y Resolution of the main game area. 256 is max|
