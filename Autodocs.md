@@ -8,29 +8,29 @@ Identical commands available for Projectile, Player and New.
 
 |Command|Description|
 |-------|-----------|
+Animation|Trigger an animation on the entity
 Camera Follow|Force the camera to follow this specific actor
+Child Spawn|Spawn a child of this actor (use Level category for spawning a new actor)
+Direction|Set the look or movement direction of this entity
 Freeze|Freeze or Unfreeze the actor, preventing movement, collision and animations
 Look At Point|Look towards a specific point on the level
 Melee|Do a manually programmed melee box attack
-Render Clearing|Enable or disable clearing of an actor's render
-Push|Push this entity a certain amount over a number of frames
-Render Mode|Set the rendering mode of this entity
-Schedule Event|Trigger a codeblock on this entity after a number of frames
-Set as Player|Change PLAYER to the one with a specific controller
-Separate|If overlapping, separate from another actor so they no longer overlap
-Animation|Trigger an animation on the entity
-Set as NEW|Set this actor, or the actor's parent, to NEW
-Set Controller|Override the joystick controller for the actor
-Direction|Set the look or movement direction of this entity
 Origin|Change the entity relative position (parent locked)
 Position|Change the entity position
+Push|Push this entity a certain amount over a number of frames
+Render Clearing|Enable or disable clearing of an actor's render
+Render Mode|Set the rendering mode of this entity
+Schedule Event|Trigger a codeblock on this entity after a number of frames
+Separate|If overlapping, separate from another actor so they no longer overlap
+Set as NEW|Set this actor, or the actor's parent, to NEW
+Set as Player|Change PLAYER to the one with a specific controller
+Set Controller|Override the joystick controller for the actor
+Shoot Projectile|Fire a projectile
+Spawn Actor|Shortcut to Level->Spawn Actor
 Speed|Set the exact speed of this entity
 Type|Change the entity type
-Z Order|Change the rendering 'Z' position of the actor
-Shoot Projectile|Fire a projectile
-Child Spawn|Spawn a child of this actor (use Level category for spawning a new actor)
-Spawn Actor|Shortcut to Level->Spawn Actor
 Yield|Trigger the following code after a number of frames
+Z Order|Change the rendering 'Z' position of the actor
 
 ## Audio
 
@@ -40,14 +40,14 @@ Commands that affect sound and music
 |-------|-----------|
 Auto Fade Music|Set whether music fades with screen
 Music Pause|Pause music playback
-Play CD Music|Play or stop CD music (or ADPCM-B on NeoGeo)
-Music|Load and play a song
-Sound|Trigger a sound
-Music Resume|Resume the music from wherever it left off
-Set Music Channels|Reserve Channels specifically for music
 Music Position|Set the pattern position of a song
+Music Resume|Resume the music from wherever it left off
 Music Volume|Set the volume of music (0-256)
+Music|Load and play a song
+Play CD Music|Play or stop CD music (or ADPCM-B on NeoGeo)
+Set Music Channels|Reserve Channels specifically for music
 Sound Volume|Set the volume of sound effects (0-256)
+Sound|Trigger a sound
 
 ## Base
 
@@ -79,11 +79,11 @@ Commands for branching conditions and loops
 |Command|Description|
 |-------|-----------|
 Condition|A standard IF statement
-Else|If the previous IF statement was false, do this instead
 Else If|An IF statmement that only runs if the previous IF was false
+Else|If the previous IF statement was false, do this instead
 End Condition|Close the last open condition
-For|Execute a variable loop
 For Each Actor|Execute a codeblock on each actor of type (or all actors)
+For|Execute a variable loop
 While|Loop this condition while the IF statement is true
 
 ## Controls
@@ -103,10 +103,10 @@ Commands that affect data, such as loading and saving
 
 |Command|Description|
 |-------|-----------|
-String Clear|Clear an entire string
 Data Load|Load variables from disk. Check Success variable for result
-String Replace|Replace an entire string with another string
 Data Save|Save variables to disk. Check Success variable for result
+String Clear|Clear an entire string
+String Replace|Replace an entire string with another string
 String Set Character|Change any of the characters on a string (using ASCII codes)
 
 ## Dialogue
@@ -127,19 +127,19 @@ Commands that affect the resolution, screen and panels
 |Command|Description|
 |-------|-----------|
 Blink Time|Set the Blinking Time for RenderMode_Blink etc
-Camera Follow|Change how the camera follows the player
-Column Scroll|ADVANCED Mega Drive only. Requires Set Screen command to enable
-Configure Screen|Set Y Resolution, refresh rate, screen wrap mode etc
-Parallax Pointer|Set the variable that controls parallax (default is Camera_X)
-Parallax Scroll|Manually set the offset of a slice of a parallax setup
 Camera Bounds|Change Left/Right/Up/Down bounds of the camera
 Camera Box|Change the distance of the player from the camera center
+Camera Follow|Change how the camera follows the player
 Camera Position|Change where the camera is
-Panel|Change the panel on the main display
+Camera Scroll|Set how fast the camera auto scrolls in X and Y
+Column Scroll|ADVANCED Mega Drive only. Requires Set Screen command to enable
+Configure Screen|Set Y Resolution, refresh rate, screen wrap mode etc
 Panel Bottom|Change the panel on bottom
 Panel Special|Change the 32X panel OR Amiga Sprite Panel
 Panel Top|Change the panel on top
-Camera Scroll|Set how fast the camera auto scrolls in X and Y
+Panel|Change the panel on the main display
+Parallax Pointer|Set the variable that controls parallax (default is Camera_X)
+Parallax Scroll|Manually set the offset of a slice of a parallax setup
 Talkpad|Set the talkpad, needed for Say command
 
 ## Level
@@ -149,18 +149,18 @@ Commands for loading or affecting the current level
 |Command|Description|
 |-------|-----------|
 Asset Bundle|Load or unload an asset bundle (ADVANCED)
+Background|Replace the current background with another one
 Block Count|Count the number of blocks of a type in the level
 Block Find|Find the next block of a type, updating block_x/block_y if any matches
-Block Get|Get the block on tile coordinates location
 Block Get by Pixel|Get the block on pixel coordinates location
-Tile Properties Get|Get the tile properties on tile coordinates location
-Background|Replace the current background with another one
-Level|Load and run a new level
+Block Get|Get the block on tile coordinates location
 Block Set|Change the block in a specific location
-Tile Properties Set|Set the property of a tile
-Spawn Actor|Spawn an actor in the level
 Block Spawn|Spawn an actor on a block
+Level|Load and run a new level
+Spawn Actor|Spawn an actor in the level
 Teleport to|Teleport to a specific teleporter configured in any map
+Tile Properties Get|Get the tile properties on tile coordinates location
+Tile Properties Set|Set the property of a tile
 
 ## Maths
 
@@ -181,16 +181,16 @@ Commands that allow for fades and palette manipulation
 
 |Command|Description|
 |-------|-----------|
+Color Read|Load the original color of a palette index into RED, GREEN, BLUE
+Color Reset|Reset the color of a palette index to the original value
+Color Set|Change the color of a palette index
+Color Write|Save a new color from RED, GREEN, BLUE into the palette
 Fade In|Fade the screen in from black
 Fade Out|Fade the screen out to black
 Fade Time|Set how many frames it takes to fade in/out a level
 Palette Read|Read a single color from a PNG into RED, GREEN and BLUE
 Palette Set|Set a range of colors from a PNG
 Palette Swap|Change the index of a color on all frames of an animation
-Color Read|Load the original color of a palette index into RED, GREEN, BLUE
-Color Reset|Reset the color of a palette index to the original value
-Color Set|Change the color of a palette index
-Color Write|Save a new color from RED, GREEN, BLUE into the palette
 
 ## Variables and Constants
 
