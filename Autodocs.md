@@ -93,6 +93,7 @@ Commands that affect controls
 |Command|Description|
 |-------|-----------|
 Attack/Move Controls|Change the attack/move button and behavior settings
+Boost Acceleration|Boost a controlled actor's acceleration
 Boost|Boost a controlled actor's top speed
 Control Mode|Change the number/type of active controllers
 Jump Controls|Change the jump button and behavior settings
@@ -463,9 +464,13 @@ Also valid for player_, projectile_ and new_
 |actor_attackdelay|Delay until can attack again|
 |actor_controlattackcontrols|Control Attack Setup|
 |actor_controlboostdown|Control Boost Down|
+|actor_controlboostdownaccel|Control Boost Down Acceleration|
 |actor_controlboostleft|Control Boost Left|
+|actor_controlboostleftaccel|Control Boost Left Acceleration|
 |actor_controlboostright|Control Boost Right|
+|actor_controlboostrightaccel|Control Boost Right Acceleration|
 |actor_controlboostup|Control Boost Up|
+|actor_controlboostupaccel|Control Boost Up Acceleration|
 |actor_controlbuttons|Button state (including extended buttons)|
 |actor_controlfire|Control Fire State|
 |actor_controlhitbuttons|Button hit state (including extended buttons)|
@@ -561,9 +566,13 @@ Also valid for player_, projectile_ and new_
 |Control1_Y|Player 1's Y-Axis control (joy port)|
 |Control1AttackControls|Attack configuration for player 1|
 |Control1BoostDown|Boost down amount|
+|Control1BoostDownAccel|Boost acceleration down amount|
 |Control1BoostLeft|Boost left amount|
+|Control1BoostLeftAccel|Boost acceleration left amount|
 |Control1BoostRight|Boost right amount|
+|Control1BoostRightAccel|Boost acceleration right amount|
 |Control1BoostUp|Boost up amount|
+|Control1BoostUpAccel|Boost acceleration up amount|
 |Control1Fire|Button state for player 1's fire (joy port)|
 |Control1Jump|Button state for player 1's jump (joy port)|
 |Control1JumpControls|Jump configuration for player 1|
@@ -575,9 +584,13 @@ Also valid for player_, projectile_ and new_
 |Control2_Y|Player 2's Y-Axis control (mouse port)|
 |Control2AttackControls|Attack configuration for player 2|
 |Control2BoostDown|Boost down amount|
+|Control2BoostDownAccel|Boost acceleration down amount|
 |Control2BoostLeft|Boost left amount|
+|Control2BoostLeftAccel|Boost acceleration left amount|
 |Control2BoostRight|Boost right amount|
+|Control2BoostRightAccel|Boost acceleration right amount|
 |Control2BoostUp|Boost up amount|
+|Control2BoostUpAccel|Boost acceleration up amount|
 |Control2Fire|Button state for player 2's fire (mouse port)|
 |Control2Jump|Button state for player 2's jump (mouse port)|
 |Control2JumpControls|Jump configuration for player 2|
@@ -589,9 +602,13 @@ Also valid for player_, projectile_ and new_
 |Control3_Y|Player 3's Y-Axis control|
 |Control3AttackControls|Attack configuration for player 3|
 |Control3BoostDown|Boost down amount|
+|Control3BoostDownAccel|Boost acceleration down amount|
 |Control3BoostLeft|Boost left amount|
+|Control3BoostLeftAccel|Boost acceleration left amount|
 |Control3BoostRight|Boost right amount|
+|Control3BoostRightAccel|Boost acceleration  right amount|
 |Control3BoostUp|Boost up amount|
+|Control3BoostUpAccel|Boost acceleration up amount|
 |Control3Fire|Button state for player 3's fire|
 |Control3Jump|Button state for player 3's jump. Note that two button joysticks are NOT supported on 3/4|
 |Control3JumpControls|Jump configuration for player 3|
@@ -603,9 +620,13 @@ Also valid for player_, projectile_ and new_
 |Control4_Y|Player 4's Y-Axis control|
 |Control4AttackControls|Attack configuration for player 4|
 |Control4BoostDown|Boost down amount|
+|Control4BoostDownAccel|Boost acceleration down amount|
 |Control4BoostLeft|Boost left amount|
+|Control4BoostLeftAccel|Boost acceleration left amount|
 |Control4BoostRight|Boost right amount|
+|Control4BoostRightAccel|Boost acceleration  right amount|
 |Control4BoostUp|Boost up amount|
+|Control4BoostUpAccel|Boost acceleration up amount|
 |Control4Fire|Button state for player 4's fire|
 |Control4Jump|Button state for player 4's jump. Note that two button joysticks are NOT supported on 3/4|
 |Control4JumpControls|Jump configuration for player 4|
