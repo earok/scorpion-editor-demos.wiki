@@ -267,45 +267,9 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |IsOnPlatform_PlatformActor|On a platform actor|2|
 |IsOnPlatform_Slope|On a slope|1|
 |IsTestingLevel|Are we running in test level mode?|0|
-|jump_movement|Constant for jumping directly up|-2|
-|KS_1_2||33|
-|KS_1_3||34|
-|KS_2_0||36|
-|KS_3_0||39|
 |LastLevel|Constant for the last level in the game|0|
 |Left|Constant for camera left|1|
 |Logic_Speed|The logical speed of the project|0|
-|look_atplayer|Constant for look actor at player|32|
-|Look_Center|Constant for look center. Should not be used.|4|
-|Look_Down|Constant for look down|7|
-|Look_DownLeft|Constant for look down left|6|
-|Look_DownRight|Constant for look down right|8|
-|Look_Left|Constant for look left|3|
-|Look_Right|Constant for look right|5|
-|Look_Up|Constant for look up|1|
-|Look_UpLeft|Constant for look up left|0|
-|Look_UpRight|Constant for look up right|2|
-|LookMask_Down|Used for bit-testing that actor is facing any down direction|448|
-|LookMask_Left|Used for bit-testing that actor is facing any left direction|73|
-|LookMask_Right|Used for bit-testing that actor is facing any right direction|292|
-|LookMask_Up|Used for bit-testing that actor is facing any up direction|7|
-|M68000|Is a base 68000 equipped?|0|
-|M68010|Is an 010 equipped?|1|
-|M68020|Is an 020 equipped?|2|
-|M68030|Is an 030 equipped?|3|
-|M68040|Is an 040 equipped?|4|
-|M68060|Is an 060 equipped?|5|
-|M68080|Is an 080 (Vampire) equipped?|6|
-|move_atplayer|Constant for move actor at player|48|
-|Move_Center|Constant for move center (should not be used)|20|
-|Move_Down|Constant for move down|23|
-|Move_DownLeft|Constant for move down left|22|
-|Move_DownRight|Constant for move down right|24|
-|Move_Left|Constant for move left|19|
-|Move_Right|Constant for move right|21|
-|Move_Up|Constant for move up|17|
-|Move_UpLeft|Constant for move up left|16|
-|Move_UpRight|Constant for move up right|18|
 |None|Constant for none. Can be used for unloading levels etc|0|
 |RenderMode_Blink|Rendering is blinking|2|
 |RenderMode_BlinkAlternative|Rendering is alternative blinking|10|
@@ -323,20 +287,8 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |RenderMode_PaletteLine3Flash|Palette line increased by 3 and flashed|8|
 |RenderMode_Shadow|Rendering is shadowed|5|
 |RenderMode_ShadowFlash|Rendering is shadowed and flashing|6|
-|reset_movement|Constant for reset movement (as though actor was just spawned)|-1|
-|resume_moving|Constant for resume moving (if stopped)|31|
 |Right|Constant for camera right|2|
 |Speed_Adjust|Logic Speed / Output Speed|1|
-|stop_moving|Constant for stop moving|-3|
-|Strafe_Center|Constant for strafe center. Should not be used.|84|
-|Strafe_Down|Constant for strafe down|87|
-|Strafe_DownLeft|Constant for strafe down left|86|
-|Strafe_DownRight|Constant for strafe down right|88|
-|Strafe_Left|Constant for strafe left|83|
-|Strafe_Right|Constant for strafe right|85|
-|Strafe_Up|Constant for strafe up|81|
-|Strafe_UpLeft|Constant for strafe up left|80|
-|Strafe_UpRight|Constant for strafe up right|82|
 |Target_Speed|The output speed (framerate) of the project|0|
 |TileMask|Use an AND operation to round to tile coordinates (eg actor_x & tilemask)|0xFFF0|
 |Trigger_AttackAnimation|Set animation to this to trigger the attack anim|-1|
@@ -348,7 +300,7 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |Trigger_JumpSound|Set sound to this to trigger the actor's jump sound|-20|
 |True|Constant for true|-1|
 |Up|Constant for camera up|4|
-|XRes|Width of the screen|256|
+|XRes|Width of the screen (set at compile time)|256|
 |YResMax|The maximum y resolution of the main game screen|256|
 ## vm constants animationflags
 |Constant|Description|Value|
@@ -370,38 +322,92 @@ wrap_screen_top|Wraps the actor around the top of the screen
 ## vm constants controlbits
 |Constant|Description|Value|
 |--------|-----------|-----|
-|Amiga_Fire1||4|
-|Amiga_Fire2||5|
-|CD32_Blue||5|
-|CD32_Forward||9|
-|CD32_Green||10|
-|CD32_Play||7|
-|CD32_Red||4|
-|CD32_Reverse||8|
-|CD32_Yellow||11|
-|Flag_AutoFire||15|
-|Flag_LockMovement||14|
-|Joy_Down||1|
-|Joy_Left||2|
-|Joy_Right||3|
-|Joy_Up||0|
+|Amiga_Fire1|BITTST for Amiga Fire 1|4|
+|Amiga_Fire2|BITTST for Amiga Fire 2|5|
+|CD32_Blue|BITTST for Amiga CD32 Blue|5|
+|CD32_Forward|BITTST for Amiga CD32 Forward|9|
+|CD32_Green|BITTST for Amiga CD32 Green|10|
+|CD32_Play|BITTST for Amiga CD32 Play|7|
+|CD32_Red|BITTST for Amiga CD32 Red|4|
+|CD32_Reverse|BITTST for Amiga CD32 Reverse|8|
+|CD32_Yellow|BITTST for Amiga CD32 Yellow|11|
+|Flag_AutoFire|BITTST for AutoFire Enabled|15|
+|Flag_LockMovement|BITTST for Lock Movement Enabled|14|
+|Joy_Down|BITTST for Joystick Down (all platforms)|1|
+|Joy_Left|BITTST for Joystick Left (all platforms)|2|
+|Joy_Right|BITTST for Joystick Right (all platforms)|3|
+|Joy_Up|BITTST for Joystick Up (all platforms)|0|
 |Mask_TrueButtons|Bit mask for actual buttons (not directions)|0x0ff0|
-|MegaDrive_A||6|
-|MegaDrive_B||4|
-|MegaDrive_C||5|
-|MegaDrive_Mode||11|
-|MegaDrive_Start||7|
-|MegaDrive_X||10|
-|MegaDrive_Y||9|
-|MegaDrive_Z||8|
-|NeoGeo_A||4|
-|NeoGeo_B||5|
-|NeoGeo_C||6|
-|NeoGeo_D||7|
-|NeoGeo_Select||9|
-|NeoGeo_Start||8|
-|Pico_Pen||7|
-|Pico_Red||4|
+|MegaDrive_A|BITTST for Mega Drive A|6|
+|MegaDrive_B|BITTST for Mega Drive B|4|
+|MegaDrive_C|BITTST for Mega Drive C|5|
+|MegaDrive_Mode|BITTST for Mega Drive Mode|11|
+|MegaDrive_Start|BITTST for Mega Drive Start|7|
+|MegaDrive_X|BITTST for Mega Drive X|10|
+|MegaDrive_Y|BITTST for Mega Drive Y|9|
+|MegaDrive_Z|BITTST for Mega Drive Z|8|
+|NeoGeo_A|BITTST for NeoGeo A|4|
+|NeoGeo_B|BITTST for NeoGeo B|5|
+|NeoGeo_C|BITTST for NeoGeo C|6|
+|NeoGeo_D|BITTST for NeoGeo D|7|
+|NeoGeo_Select|BITTST for NeoGeo Select|9|
+|NeoGeo_Start|BITTST for NeoGeo Start|8|
+|Pico_Pen|BITTST for Sega Pico Pen|7|
+|Pico_Red|BITTST for Sega Pico Red|4|
+## vm constants hardware
+|Constant|Description|Value|
+|--------|-----------|-----|
+|KS_1_2|ROM is Amiga Kickstart 1.2|33|
+|KS_1_3|ROM is Amiga Kickstart 1.3|34|
+|KS_2_0|ROM is Amiga Kickstart 2.0|36|
+|KS_3_0|ROM is Amiga Kickstart 3.0|39|
+|M68000|Is a base 68000 equipped?|0|
+|M68010|Is an 010 equipped? (Amiga only)|1|
+|M68020|Is an 020 equipped? (Amiga only)|2|
+|M68030|Is an 030 equipped? (Amiga only)|3|
+|M68040|Is an 040 equipped? (Amiga only)|4|
+|M68060|Is an 060 equipped? (Amiga only)|5|
+|M68080|Is an 080 (Vampire) equipped? (Amiga only)|6|
+## vm constants look directions
+|Constant|Description|Value|
+|--------|-----------|-----|
+|jump_movement|Constant for jumping directly up|-2|
+|look_atplayer|Constant for look actor at player|32|
+|Look_Center|Constant for look center. Should not be used.|4|
+|Look_Down|Constant for look down|7|
+|Look_DownLeft|Constant for look down left|6|
+|Look_DownRight|Constant for look down right|8|
+|Look_Left|Constant for look left|3|
+|Look_Right|Constant for look right|5|
+|Look_Up|Constant for look up|1|
+|Look_UpLeft|Constant for look up left|0|
+|Look_UpRight|Constant for look up right|2|
+|LookMask_Down|Used for bit-testing that actor is facing any down direction|448|
+|LookMask_Left|Used for bit-testing that actor is facing any left direction|73|
+|LookMask_Right|Used for bit-testing that actor is facing any right direction|292|
+|LookMask_Up|Used for bit-testing that actor is facing any up direction|7|
+|move_atplayer|Constant for move actor at player|48|
+|Move_Center|Constant for move center (should not be used)|20|
+|Move_Down|Constant for move down|23|
+|Move_DownLeft|Constant for move down left|22|
+|Move_DownRight|Constant for move down right|24|
+|Move_Left|Constant for move left|19|
+|Move_Right|Constant for move right|21|
+|Move_Up|Constant for move up|17|
+|Move_UpLeft|Constant for move up left|16|
+|Move_UpRight|Constant for move up right|18|
+|reset_movement|Constant for reset movement (as though actor was just spawned)|-1|
+|resume_moving|Constant for resume moving (if stopped)|31|
+|stop_moving|Constant for stop moving|-3|
+|Strafe_Center|Constant for strafe center. Should not be used.|84|
+|Strafe_Down|Constant for strafe down|87|
+|Strafe_DownLeft|Constant for strafe down left|86|
+|Strafe_DownRight|Constant for strafe down right|88|
+|Strafe_Left|Constant for strafe left|83|
+|Strafe_Right|Constant for strafe right|85|
+|Strafe_Up|Constant for strafe up|81|
+|Strafe_UpLeft|Constant for strafe up left|80|
+|Strafe_UpRight|Constant for strafe up right|82|
 ## vm constants notes
 |Constant|Description|Value|
 |--------|-----------|-----|
@@ -689,7 +695,7 @@ Also valid for player_, projectile_ and new_
 |Seed3|The random seed, part 3|
 |Seed4|The random seed, part 4|
 |ShowTalkpad|Show or hide the talkpad|
-|SoundVol|For setting sound volume (0-64)|
+|SoundVol|For setting sound volume (0-256)|
 |SpawnArea_Height|Bottom of spawn area|
 |SpawnArea_Width|Right of spawn area|
 |SpawnArea_X|Left side of spawn area|
