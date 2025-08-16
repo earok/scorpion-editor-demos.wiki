@@ -118,3 +118,5 @@ We have our first tileset. But we need to define which of the tiles in our tiles
 We now not only have a tileset we can use in a level, but a tileset with solid tiles that the player can walk on, or block the player.
 
 * Close the tiled editor.
+
+# MORE LESSONS STILL TO COME
