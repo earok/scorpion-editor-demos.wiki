@@ -48,3 +48,7 @@ See the [Targets](./targets) page to find a music editor for your target machine
 ## Download the unofficial demos pack (optional)
 
 While Scorpion Engine itself comes with a wide variety of demos, there's also a pack of demos created by the [community](https://github.com/earok/unofficial-scorpion-demos/archive/refs/heads/master.zip) that is also worth looking into.
+
+## Do the tutorial
+
+Scorpion Engine is an enormous topic with a constantly changing feature set, but the [Tutorial](./tutorial) will help you get started by giving you an overview of all of the basics.

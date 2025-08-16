@@ -688,8 +688,8 @@ Also valid for player_, projectile_ and new_
 |Red|The palette red value|
 |ROM|Which ROM do we have?|
 |ScreenTop|Top of the main game screen or panel. Increase this to reserve empty space above the game area.|
-|Scroll_Speed_X||
-|Scroll_Speed_Y||
+|Scroll_Speed_X|The auto scroll speed on X|
+|Scroll_Speed_Y|The auto scroll speed on Y|
 |Seed1|The random seed, part 1|
 |Seed2|The random seed, part 2|
 |Seed3|The random seed, part 3|
