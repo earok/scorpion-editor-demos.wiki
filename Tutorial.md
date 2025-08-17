@@ -42,7 +42,7 @@ We're going to start with a simple, non-interactive title screen for our game.
 * It will prompt you to select an image - choose the image that you just saved.
 * In that same folder, save the panel as titlescreen.panel.
 * AMIGA: Change "5 / 32 colors" to "4 / 16 colors" just to save that little bit of memory.
-* EXTRA CREDIT: Click "Edit Panel Image" near the top right, and put your own name on the title screen. This is your first Scorpion Game, so it might be a good idea to make this distinct from everyone else following this tutorial.
+* EXTRA CREDIT: Click "Edit Panel Image" near the top right, and put your own name on the title screen. This is your first Scorpion Game, so it might be a good idea to make this distinct from everyone else following this tutorial - but please make sure that your image editor will allow you to save the image with the original palette, otherwise there may be issues displaying this in game.
 
 We now have our first panel in our project.
 
@@ -63,7 +63,9 @@ We want to load our panel, and display it in the game.
 * Your only options should be none and titlescreen. Select titlescreen.
 * The command in the middle of the screen should say:
 
-`1 Load and display titlescreen (unload level)`
+```
+1 Load and display titlescreen (unload level)
+````
 
 * Click the Project tab.
 * Run in our desired emulator. For example, for WinUAE, click the button near the bottom right that says "Run in WINUAE".
@@ -119,4 +121,47 @@ We now not only have a tileset we can use in a level, but a tileset with solid t
 
 * Close the tiled editor.
 
-# MORE LESSONS STILL TO COME
+# Lesson 6: Our first level
+
+A level (interchangably known as a map) is what will contain our gameplay content. It represents an interactive area within our game.
+
+We don't have the logic or gameplay actors required for interactive gameplay yet, but we can at least start painting a level.
+
+* Select the Map tab.
+* Click the + on the top of the left pane next to Maps.
+* Select your tileset.
+* Save in the maps folder as level01.
+* On the right pane, click the Edit Map button.
+* The map should now open in Tiled.
+* Make sure you have the map layer selected in the right pane.
+* Make sure you have the tileset called "tileset" selected in the right pane.
+* Click tiles in the tileset, and then click on the map to draw. Draw a level! Go wild. Don't copy this, just draw something that looks like it could be a level in a game. Make sure you have at least some tiles in the top left corner.
+* Click save when you're done.
+
+![Image of Tiled Editor](./media/tutorial/tutorial_6.png)
+
+Your first level is ready to be viewed in game.
+
+* Close the Tiled editor.
+* Go back to the Code tab.
+* Select the first line of the startup codeblock.
+* Make sure "Wait for Fire Button" is ticked.
+* Insert a new line by pressing + at the top of the middle pane.
+* Select the level category.
+* Select the level command.
+* On the right pane where it says level: none, click the down arrow and select level01.
+
+The codeblock should now read
+
+```
+1 Load and display panel titlescreen then wait for fire hit (unload level)
+2 Load Level level01 (Auto Fade In)
+```
+
+* Go to the Project tab.
+* Run the game in your emulator again.
+* Wait for the title screen to load.
+* Press the fire button to dismiss the title screen (you may need to review emulator docs or settings if you don't know what this is).
+* You should now see the initial working of your level in the emulator screen.
+
+![Image of WinUAE](./media/tutorial/tutorial_6b.png)
