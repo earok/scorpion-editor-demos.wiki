@@ -165,3 +165,25 @@ The codeblock should now read
 * You should now see the initial working of your level in the emulator screen.
 
 ![Image of WinUAE](./media/tutorial/tutorial_6b.png)
+
+# Lesson 7: Our first animation
+
+Animations are needed to render our game objects, such as players and projectiles and enemies, on the screen.
+
+* Create a folder in your project called "animations" and a subfolder within called "player"
+* Save each of the four images below into that folder.
+* ![walk1](./media/tutorial/walk_1.png)
+* ![walk2](./media/tutorial/walk_2.png)
+* ![walk3](./media/tutorial/walk_3.png)
+* ![walk4](./media/tutorial/walk_4.png)
+* Go back into the Scorpion Editor and select the animations tab.
+* Click the + at the top left, next to animations
+* Save monkeylad_walk_r.animstrip into the animations/player folder. Note that the animation name is important, especially the "_r" which indicates this is a right facing animation (this means Scorpion will generate the left facing animation for you).
+* Select the animation in the left pane.
+* In the second left pane, under images, you should see the four images you downloaded. Click on each of them in turn to add them as animation frames.
+* Click the play icon in the top left of the blue area. You should see Monkey Lad walking.
+* Click it again to stop. Feel free to experiment with the frame delay if you want the animation to run faster or slower. Also, it's typical for frames in a platformer animation to be aligned like so, as though the red line is the floor, so I would recommend doing that for all four frames.
+
+![Image of Scorpion](./media/tutorial/tutorial_7.png)
+
+You've now successfully created your first animation. We'll need to make more animations in future, so feel free to refer back to this tutorial if you get stuck.
