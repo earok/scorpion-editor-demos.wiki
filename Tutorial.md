@@ -182,8 +182,73 @@ Animations are needed to render our game objects, such as players and projectile
 * Select the animation in the left pane.
 * In the second left pane, under images, you should see the four images you downloaded. Click on each of them in turn to add them as animation frames.
 * Click the play icon in the top left of the blue area. You should see Monkey Lad walking.
-* Click it again to stop. Feel free to experiment with the frame delay if you want the animation to run faster or slower. Also, it's typical for frames in a platformer animation to be aligned like so, as though the red line is the floor, so I would recommend doing that for all four frames.
+* Click it again to stop. Feel free to experiment with the frame delay if you want the animation to run faster or slower. Also, it's typical for frames in a platformer animation to be aligned like so, as though the red line is the floor (X-8 Y-24), so I would recommend doing that for all four frames.
 
 ![Image of Scorpion](./media/tutorial/tutorial_7.png)
 
 You've now successfully created your first animation. We'll need to make more animations in future, so feel free to refer back to this tutorial if you get stuck.
+
+# Lesson 8: Our first actor
+
+Actors are our game objects in the world. They typically represent the player, as well as the player's opponents, but they can sometimes be used for large background elements.
+
+* Create these one frame animations and make sure they're aligned with your walk cycle. Refer to the previous tutorial if you've forgotten how to do this.
+
+| Path                                         | Frame                              |
+| -------------------------------------------- | ---------------------------------- |
+| animations/player/monkeylad_idle_r.animstrip | ![idle](./media/tutorial/idle.png) |
+| animations/player/monkeylad_jump_r.animstrip | ![jump](./media/tutorial/jump.png) |
+
+
+* Create a folder in your project called actors.
+* Select the actors tab.
+* Click +at the top of the left plane.
+* Select monkeylad_idle_l as your animation.
+* Save as monkeylad.actor in the actors folder.
+* Drag the actor down so his feet align with the bottom of the checkerboard (origin x=8 origin y=16). This allows Monkeylad to be spawned aligned to the tile.
+* Click "show collbox" and reposition the box so the actor is covered. This is in order to make sure that the player can correctly collide with walls and enemies.
+* Click "player" to indicate this actor is a player.
+* At this point, the editor should look like that below.
+
+![Image of Scorpion Editor](./media/tutorial/tutorial_8.png)
+
+* Click CPU in the right pane, select Control Platform Maryo (this particular control style is a very satisfying one for most platformers, but do feel free to come back here and experiment).
+* Underneath move animations, set the six exactly like this:
+
+* ↗ monkeylad_jump_r
+* → monkeylad_walk_r
+* ↘ monkeylad_jump_r
+* ↙ monkeylad_jump_l
+* ← Left: monkeylad_walk_l
+* ↖ Up Left: monkeylad_jump_r
+* Set Jump Speed to 4
+* Set Max Fall Speed to 4
+* Set Left Speed to 2
+* Set Right Speed to 2
+* Set Jump Boost to 0.1
+* Set Gravity to 0.2
+* The actor screen should now look like this
+
+![Image of Scorpion Editor](./media/tutorial/tutorial_8b.png)
+
+In future, feel free to experiment here to get the exact jump curve you want. The red cross controls the highest possible jump if the jump button is held, the green cross controls the lowest possible jump if the jump button is tapped.
+
+Now we have an actor we can use, let's put the actor in the map.
+
+* Go to the maps tab
+* Select level01 on the left pane
+* Click edit map on the right pane
+* Click the actors layer in tiled on the upper right pane
+* Click the actors tileset in tiled on the lower right pane
+* Click the icon of the player in your tileset
+* Put your player somewhere on the map that makes sense to you as a starting position
+* Click save
+* The tiled editor should now look something like this
+  
+![Image of Tiled Editor](./media/tutorial/tutorial_8c.png)
+
+* Close tiled and go back to the project tab
+* Run in your emulator of choice
+* You should now be able to run and jump around the level
+
+![Image of Scorpion Engine game](./media/tutorial/tutorial_8d.png)
