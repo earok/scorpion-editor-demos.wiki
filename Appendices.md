@@ -65,9 +65,12 @@ https://rilden.github.io/tiledpalettequant/
 
 Below are the recommended settings for those two platforms - but feel free to experiment if these settings don't give the results you want.
 
-| Platform   | Tile width/height | Max Palettes | Colors per palette | Bits per channel |
-| ---------- | ----------------- | -------- | ------------------ | ---------------- |
-| Mega Drive | 8                 |4      | 16                 | 3                |
-| NeoGeo     | 16                | 16     | 16                 |6
+| Platform                  | Tile width/height | Max Palettes | Colors per palette | Bits per channel |
+| ------------------------- | ----------------- | ------------ | ------------------ | ---------------- |
+| Mega Drive                | 8                 | 4            | 16                 | 3                |
+| NeoGeo                    | 16                | 16           | 16                 | 6                |
+| Lowest Common Denominator | 16                | 4            | 16                 | 3                |
 
 Assuming there is no parallax "behind" the tileset, Color zero index color should be set to shared color (so that there doesn't need to be two black colors in a single palette line). Otherwise should be set to transparent color.
+
+If you're making a cross platform game, use the lowest common denominator settings to be safe.
