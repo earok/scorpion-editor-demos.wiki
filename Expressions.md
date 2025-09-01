@@ -64,12 +64,7 @@ The only practical consideration of this is that the byte data type is largely u
 
 # Array
 
-Arrays can be defined for any data type, and can only be indexed in two ways:
-
-* By a constant value, such as 5
-* By a simple variable value, such as MyVariable
-
-Expressions and special variables (such as Player_X) cannot be used to index arrays currently. But expressions can be fed into a temporary variable, and that temporary variable can be used to index an array.
+Arrays can be defined for any data type.
 
 Arrays are zero indexed. Which means the 1st element is 0, not 1.
 
