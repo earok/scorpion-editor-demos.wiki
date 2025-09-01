@@ -61,7 +61,7 @@ These tags can be used for special control of the text displayed in the â€œsayâ€
 
 On the Mega Drive and NeoGeo platforms, this is a very useful tool to quantize a palette so that more than one palette line can be used in a tileset.
 
-[Tiled Palette Quant by rilden](./tiledpalettequant)
+https://rilden.github.io/tiledpalettequant/
 
 Below are the recommended settings for those two platforms - but feel free to experiment if these settings don't give the results you want.
 
