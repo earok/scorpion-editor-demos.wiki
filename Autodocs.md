@@ -539,7 +539,6 @@ Also valid for player_, projectile_ and new_
 |Background|GET or SET the currently loaded level background|
 |BackgroundZ|Any (non Mega Drive) sprites with a Z value lower than this will be drawn before all tiles|
 |BlinkTime|How frequently to toggle blink/flash states|
-|Block_Collision|Set to true or false to force either a block collision or not|
 |Block_Tag|Get the tag of the block underneath Block_X and Block_Y (read only)|
 |Block_Type|GET or SET the value of the block type underneath Block_X and Block_Y|
 |Block_X|GET or SET the block pointer on the X tile coordinate|
@@ -648,6 +647,7 @@ Also valid for player_, projectile_ and new_
 |Frame_CountDown|This value is subtracted 50/60 times a second regardless of processor speed etc|
 |Frame_Wait|GET or SET the number of frames to skip each frame. Higher values = lower frame rate.|
 |Green|The palette green value|
+|Handle_Collision|Whether a tile collision is handled after a custom collision event|
 |HighColor|24 Bit on AGA Amiga. Highlight/Shadow on Mega Drive.|
 |HurtTag|The tag of the most recently triggered hurt box|
 |IsAGA|Is this game running on an AGA machine? May be useful for conditionals allowing access to AGA exclusive content|
