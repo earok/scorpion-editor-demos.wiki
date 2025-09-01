@@ -84,6 +84,16 @@ Look up Tables are the easiest way to embed raw data in Scorpion Engine. They ar
 
 They are read only, so they do not contribute towards memory usage on Mega Drive and NeoGeo (excluding CD ROM systems), and they don't count towards codeblock variable memory restrictions on Amiga.
 
+Lookup Tables can be keyed to defined constants. For example, if you want to record the minimum score for being able to finish a level, you could do this.
+
+```
+level_target_scores.txt
+level01 = 100
+level02 = 200
+```
+
+In codeblocks you can now check level_target_scores[level] which would give you that number for the currently loaded level. This will also work for actor tags, animations etc.
+
 # Multiply and divide are slow. Bitwise operations are faster.
 
 Due to the configuration of the Motorola 68000, the cycle times of multiply and divide operations are much longer than bitwise operations. This can be a problem if many divides or multiplies are needed in a codeblock.
