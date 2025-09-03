@@ -15,10 +15,10 @@ Brackets are supported in Scorpion Engine 2025, and they can be used to force a 
 
 If you can rearrange your expression without using brackets, that's recommended. For example:
 
-1. 5 * 5 + 5 = 30
-2. 5 + (5 * 5) = 30
+- 5 * 5 + 5 = 30
+- 5 + (5 * 5) = 30
 
-While those equations both give the same result, 1. is faster.
+While those equations both give the same result, the first one is faster.
 
 # Operator types
 
