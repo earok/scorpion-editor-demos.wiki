@@ -11,7 +11,14 @@ There is no operator order in Scorpion, so no support for a system like BEDMAS, 
 - BEDMAS: 5 + 5 * 5 = 5 + 25 = 30
 - Scorpion: 5 + 5 * 5 = 10 * 5 = 50
 
-Brackets are not currently supported at all but may be supported in future.
+Brackets are supported in Scorpion Engine 2025, and they can be used to force a BEDMAS order, but incur a slight performance overhead due to use of the stack.
+
+If you can rearrange your expression without using brackets, that's recommended. For example:
+
+1. 5 * 5 + 5 = 30
+2. 5 + (5 * 5) = 30
+
+While those equations both give the same result, 1. is faster.
 
 # Operator types
 
