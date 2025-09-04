@@ -563,6 +563,24 @@ Also valid for player_, projectile_ and new_
 |CameraTargetY|The target Y offset of the camera.|
 |CDTracks|Number of tracks detected if running from CDTV or CD32|
 |ChipRam|ChipRam in bytes (all platforms)|
+|Control0_Buttons|Button state (including extended buttons)|
+|Control0_HitButtons|Button hit state (including extended buttons)|
+|Control0_MouseX|Mouse Position X (for mouse in joystick port)|
+|Control0_MouseY|Mouse Position Y (for mouse in joystick port)|
+|Control0_X|Player 1's X-Axis control (joy port)|
+|Control0_Y|Player 1's Y-Axis control (joy port)|
+|Control0AttackControls|Attack configuration for player 1|
+|Control0BoostDown|Boost down amount|
+|Control0BoostDownAccel|Boost acceleration down amount|
+|Control0BoostLeft|Boost left amount|
+|Control0BoostLeftAccel|Boost acceleration left amount|
+|Control0BoostRight|Boost right amount|
+|Control0BoostRightAccel|Boost acceleration right amount|
+|Control0BoostUp|Boost up amount|
+|Control0BoostUpAccel|Boost acceleration up amount|
+|Control0Fire|Button state for player 1's fire (joy port)|
+|Control0Jump|Button state for player 1's jump (joy port)|
+|Control0JumpControls|Jump configuration for player 1|
 |Control1_Buttons|Button state (including extended buttons)|
 |Control1_HitButtons|Button hit state (including extended buttons)|
 |Control1_MouseX|Mouse Position X (for mouse in joystick port)|
