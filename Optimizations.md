@@ -22,7 +22,7 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 
 ## For code
 
-- If you need to load code in one Codeblock within another one, inline provides best performance but worst memory usage. Goto is a little slower but with better memory usage. Gosub is a little slower still but with the added advantage it can return to the place in code that it left from.
+- If you need to load code in one Codeblock from within another one, inline provides best performance but worst memory usage. Goto is a little slower but with better memory usage. Gosub is a little slower still but with the added advantage it can return to the place in code that it left from.
 - For code that is run frequently (such as in OnTimer events), try to reduce the logic that is executed as much as possible, especially remove commands that could run just once in the actor's OnSpawn or in the level load.
 
 ## For Maps
