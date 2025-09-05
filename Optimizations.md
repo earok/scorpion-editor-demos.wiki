@@ -20,10 +20,11 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 
 - For single frame animations that never automatically go to another frame, such as bullets, set the delay as "0" (infinite). This essentially removes the overhead of the animation engine on that actor.
 
-## For code
+## For Code
 
 - For code that is run frequently (such as in OnTimer events), try to reduce the logic that is executed as much as possible, especially remove commands that could run just once in the actor's OnSpawn or in the level load.
 
+### Inline instead of gosub
 Instead of
 ```
 Gosub to label
@@ -36,6 +37,7 @@ Inline code label
 
 For most cases where performance is the priority. If having code compiled to being as small as possible is the priority, stick to gosub.
 
+### Inline instead of goto
 Instead of
 ```
 Goto to label
@@ -49,6 +51,7 @@ Return
 
 For most cases where performance is the priority. If having code compiled to being as small as possible is the priority, stick to goto.
 
+### Goto at the end of an ontimer codeblock
 Instead of
 ```
 gosub myotherlabel
@@ -63,6 +66,7 @@ goto myotherlabel
 
 Because gosub is now redundant, there's no reason to return to here if we're already the end of the codeblock where control returns to the engine.
 
+### Using animation tags in conditions rather than the animation name
 Instead of
 ```
 if player_animation == myanim_l or player_animation == myanim_r
@@ -75,6 +79,9 @@ if player_animationtag == myanim
 
 Because groups of animations can be tested with a single tag, which defaults to the name of the animation without _l or _r for autoflip animations.
 
+This can likewise be used for actortags, blocktags etc.
+
+### Testing if the player is on a platform
 Instead of
 ```
 if player_isonplatform == true
@@ -91,6 +98,7 @@ Because there are many different kinds of platforms, such as moving platforms an
 
 In general, testing for not zero is faster than testing that the value exactly equals true (-1).
 
+### Using Else If instead of a series of If conditions
 Instead of
 ```
 if myvar == 1
@@ -117,6 +125,7 @@ end condition
 
 Because the redundant checks will immediately be skipped - it won't bother to test test for myvar == 2 if myvar == 1 is true. It also avoids a potential issue where multiple of those if statements could run if myvar is changed within them.
 
+### Bitwise AND & in conditions
 Instead of
 
 ```
@@ -133,6 +142,7 @@ endif
 
 Because the bitwise AND & means that the value will be true (-1) if every bit is set in both variables.
 
+### Bitwise OR | in conditions
 Instead of
 ```
 if myvar1 == false and myvar2 == false
@@ -149,6 +159,7 @@ endif
 
 Because the bitwise OR | means that the value will be false (0) if there are no bits set in either variable.
 
+### Bitwise left (multiply) or right (divide) shifts
 Instead of
 ```
 myvar = myvar / 2
