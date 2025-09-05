@@ -4,6 +4,7 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 
 ## For Actors:
 - Turn on "Ghost Thru Walls (Fast)" for all objects that offer the setting that don't need to collide with walls, such as most bullets on shooting games that don't have walls.
+- For bullets that do need to collide with walls, consider setting the collision box as small as possible (1x1) as this reduces the number of possible tile overlap checks it needs to do when moving.
 - Turn off Projectile unless your object needs to damage an enemy. Bullets that hurt only the player don't need that tickbox since they can be handled with normal actor vs player collisions.
 - Turn off Block Collider unless you need to have special effects against Blocks (such as a bullet that can destroy a Block).
 - For objects that are destroyed as soon as they leave the screen, set the Recycle mode to Trash and remove all four of the now redundant "On Leave Screen" events to reduce the overhead of the actor.
