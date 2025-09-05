@@ -64,6 +64,12 @@ goto myotherlabel
 (end of ontimer codeblock)
 ```
 
+Or preferrably
+```
+inline myotherlabel
+(end of ontimer codeblock)
+```
+
 Because gosub is now redundant, there's no reason to return to here if we're already the end of the codeblock where control returns to the engine.
 
 ### Using animation tags in conditions rather than the animation name
