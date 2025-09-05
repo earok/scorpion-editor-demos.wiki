@@ -100,28 +100,3 @@ level02 = 200
 ```
 
 In codeblocks you can now check level_target_scores[level] which would give you that number for the currently loaded level. This will also work for actor tags, animations etc.
-
-# Multiply and divide are slow. Bitwise operations are faster.
-
-Due to the configuration of the Motorola 68000, the cycle times of multiply and divide operations are much longer than bitwise operations. This can be a problem if many divides or multiplies are needed in a codeblock.
-
-| Instead of... | Use ... |
-| ------------- | ------- |
-| MyVar * 2 | MyVar << 1|
-| MyVar * 4 | MyVar << 2|
-| MyVar * 8 | MyVar << 3|
-| MyVar * 16 | MyVar << 4|
-| MyVar * 32 | MyVar << 5|
-| MyVar * 64 | MyVar << 6|
-| MyVar * 128 | MyVar << 7|
-| MyVar * 256 | MyVar << 8|
-| MyVar / 2 | MyVar >> 1|
-| MyVar / 4 | MyVar >> 2|
-| MyVar / 8 | MyVar >> 3|
-| MyVar / 16 | MyVar >> 4|
-| MyVar / 32 | MyVar >> 5|
-| MyVar / 64 | MyVar >> 6|
-| MyVar / 128 | MyVar >> 7|
-| MyVar / 256 | MyVar >> 8|
-
-These operations may result in a different value to divide/multiply if MyVar is negative or a fraction.

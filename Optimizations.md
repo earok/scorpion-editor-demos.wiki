@@ -8,7 +8,7 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 - Turn off Block Collider unless you need to have special effects against Blocks (such as a bullet that can destroy a Block).
 - For objects that are destroyed as soon as they leave the screen, set the Recycle mode to Trash and remove all four of the now redundant "On Leave Screen" events to reduce the overhead of the actor.
 - Only set On Leave Screen to something other than none for the directions that the actor can actually leave. For example, a bullet that only travels right should only have On Leave Screen set for right (though as per the previous tip, you may not need On Leave Screen set even for directions that the actor can leave).
-- Only set the recycled mode to "Never" if you absolutely need an object to be active even when the camera is on the opposite side of the level. If you have it set on patrolling enemies for example, the patrolling enemy that was ignorned at the start of the level will continue burning CPU cycles even when you're many screens away.
+- Only set the recycled mode to "Never" if you absolutely need an object to be active even when the camera is on the opposite side of the level. If you have it set on patrolling enemies for example, the patrolling enemy that was ignored at the start of the level will continue burning CPU cycles even when you're many screens away.
 - If an enemy actor type is never seen again when the player leaves the screen, such as a game that only scrolls in one direction, consider setting the recycle type to "Trash" in order to delete the actor from memory rather than "Always" to keep the actor in a dormant state.
 - Don't use melee attacks if it can be done with a normal collision event. Melee attacks are only really designed for fighting games where the position of a collision changes betwene frames, regular collision events are preferred for objects that don't change in size or shape.
 - If an actor is only 16x16 and doesn't move, consider using a Block instead. Blocks have a far smaller overhead than actors, and have limited capabilities for animation.
@@ -22,8 +22,158 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 
 ## For code
 
-- If you need to load code in one Codeblock from within another one, inline provides best performance but worst memory usage. Goto is a little slower but with better memory usage. Gosub is a little slower still but with the added advantage it can return to the place in code that it left from.
 - For code that is run frequently (such as in OnTimer events), try to reduce the logic that is executed as much as possible, especially remove commands that could run just once in the actor's OnSpawn or in the level load.
+
+Instead of
+```
+Gosub to label
+```
+
+Use
+```
+Inline code label
+```
+
+For most cases where performance is the priority. If having code compiled to being as small as possible is the priority, stick to gosub.
+
+Instead of
+```
+Goto to label
+```
+
+Use
+```
+Inline code label
+Return
+```
+
+For most cases where performance is the priority. If having code compiled to being as small as possible is the priority, stick to goto.
+
+Instead of
+```
+gosub myotherlabel
+(end of ontimer codeblock)
+```
+
+Use
+```
+goto myotherlabel
+(end of ontimer codeblock)
+```
+
+Because gosub is now redundant, there's no reason to return to here if we're already the end of the codeblock where control returns to the engine.
+
+Instead of
+```
+if player_animation == myanim_l or player_animation == myanim_r
+```
+
+Use
+```
+if player_animationtag == myanim
+```
+
+Because groups of animations can be tested with a single tag, which defaults to the name of the animation without _l or _r for autoflip animations.
+
+Instead of
+```
+if player_isonplatform == true
+end condition
+```
+
+Use
+```
+if player_isonplatform not zero
+end condition
+```
+
+Because there are many different kinds of platforms, such as moving platforms and slopes, and this will guarantee detection of all of them.
+
+In general, testing for not zero is faster than testing that the value exactly equals true (-1).
+
+Instead of
+```
+if myvar == 1
+    \\ commands
+end condition
+if myvar == 2
+    \\ commands
+end condition
+if myvar == 3
+    \\ comands
+end condition
+```
+
+Use
+```
+if myvar == 1
+    \\ commands
+else if myvar == 2
+    \\ commands
+else if myvar == 3
+    \\ commands
+end condition
+```
+
+Because the redundant checks will immediately be skipped - it won't bother to test test for myvar == 2 if myvar == 1 is true. It also avoids a potential issue where multiple of those if statements could run if myvar is changed within them.
+
+Instead of
+
+```
+if myvar1 == true and myvar2 == true
+    \\commands
+endif
+```
+
+Use
+```
+if myvar1 & myvar2 == true
+endif
+```
+
+Because the bitwise AND & means that the value will be true (-1) if every bit is set in both variables.
+
+Instead of
+```
+if myvar1 == false and myvar2 == false
+    \\commands
+endif
+```
+
+Use
+```
+if myvar1 | myvar2 == false
+    \\commands
+endif
+```
+
+Because the bitwise OR | means that the value will be false (0) if there are no bits set in either variable.
+
+Instead of
+```
+myvar = myvar / 2
+myvar = myvar / 4
+myvar = myvar / 8
+myvar = myvar / 16
+myvar = myvar * 2
+myvar = myvar * 4
+myvar = myvar * 8
+myvar = myvar * 16
+```
+
+use
+```
+myvar = myvar << 1
+myvar = myvar << 2
+myvar = myvar << 3
+myvar = myvar << 4
+myvar = myvar >> 1
+myvar = myvar >> 2
+myvar = myvar >> 3
+myvar = myvar >> 4
+```
+
+Because bitwise shifts are faster than divides or multiplies (but you still may want to use divide or multiply if it isn't a power of 2 value, or if it's a fraction or negative number).
 
 ## For Maps
 
