@@ -660,6 +660,7 @@ Also valid for player_, projectile_ and new_
 |E8Trigger|What's the value of the E8 Trigger?|
 |EventTag|The tag of the most recently triggered event action|
 |FadeTime|How many frames does it take to fully fade in/out the screen|
+|FastSloppyCollisions|0=Accurate/Slow 1=Medium 2=Non Accurate/Fast|
 |ForceFadeOut|SET to force the game to fade out or fade in|
 |ForegroundZ|Anything with a Z value lower than this will be drawn behind foreground tiles.|
 |Frame_CountDown|This value is subtracted 50/60 times a second regardless of processor speed etc|
