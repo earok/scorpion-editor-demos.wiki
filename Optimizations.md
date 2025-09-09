@@ -231,6 +231,11 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 - Take advantage of the wider sprite settings in order to have more and larger sprites.
 - Set the Fetch mode as high as possible. Higher fetch modes are much faster, though they come with severe limitations on screen size and position.
 
+## For Maps
+
+- By default, each level has its own tileset dynamically generated out of the tiles that the level actually uses in order to keep memory usage as low as possible, including "flattening" each combination of tile on every layer down to a single tile. Thus, in order to save memory and disk space on a given level, you can simply reduce the number of tiles used and the variety combined across multiple layers.
+- However, keeping memory usage low in this manner can use up additional disk space since every level will have copies of repeatedly used tiles. In fact, games with very simple graphics like Mario can use an enormous amount of disk space just for tiles if there are many, many levels. As such, I recommend parenting levels with a similar look and feel together - if you have three Desert levels for example, make the parent of Desert2 and Desert3 to be Desert1 so they all share the same generated tileset (or, if you have the memory space for it, consider making level1 the parent of every single level). This will also reduce disk loading.
+
 ## For Panels
 - Use the smallest possible color count. If your main game is a 32 color game, but there's only 4 colors on your panel, set it to 4 color mode with Override Game Palette turned off.
 
@@ -240,6 +245,11 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 - Turn off Streaming as much as you can get away with. Especially for small and frequently used objects like bullets. There is a limit to how much this can be used though as objects that are not streaming are permanently in the VDP.
 - For objects that are only in one level, such as boss characters, you can turn off streaming and assign the object to that level so they don't use up VDP space in other levels.
 - For frequently used enemies, use synchronize cycle in order to reduce the amount of transfers to the VDP (only having one frame of a long walk cycle in memory at a time, for example).
+
+## For Maps
+- By default, all tiles take up two bytes of RAM, one byte for the block and one byte for the tile information. Since this data is loaded into RAM, it's crunched on the cartridge in ZX0 format by default.
+- However, you can save RAM space by flagging that either the blocks are write only, or the tiles are write only, or both. Reducing from two bytes of RAM per tile to one or even none. This comes at the cost of more cartridge space as such levels cannot be ZX0 compressed as they're stored in ROM.
+- If a map has block set as write only, it only means you can't change them - but you can turn them on or off by destroying or setting a tile (assuming tiles are not write only).
 
 ## For Panels
 
