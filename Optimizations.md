@@ -3,7 +3,6 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 # All platforms
 
 ## For Actors:
-- Set FastSloppyCollisions for a lower overhead from the collision system if absolutely pixel perfect accuracy isn't needed (this does not affect the melee collision system at all).
 - Turn on "Ghost Thru Walls (Fast)" for all objects that offer the setting that don't need to collide with walls, such as most bullets on shooting games that don't have walls.
 - For bullets that do need to collide with walls, consider setting the collision box as small as possible (1x1) as this reduces the number of possible tile overlap checks it needs to do when moving.
 - Turn off Projectile unless your object needs to damage an enemy. Bullets that hurt only the player don't need that tickbox since they can be handled with normal actor vs player collisions.
@@ -23,7 +22,7 @@ In order to keep your Scorpion Engine game running smooth, consider the optimiza
 - For single frame animations that never automatically go to another frame, such as bullets, set the delay as "0" (infinite). This essentially removes the overhead of the animation engine on that actor.
 
 ## For Code
-- Set FastSloppyCollisions to a higher mode if absolute pixel perfect accuracy isn't needed. Note that this does not effect melee attacks - these are always pixel perfect.
+- Set FastSloppyCollisions to a higher mode if absolute pixel perfect accuracy isn't needed. Note that this does not affect melee attacks - these are always pixel perfect.
 - For code that is run frequently (such as in OnTimer events), try to reduce the logic that is executed as much as possible, especially remove commands that could run just once in the actor's OnSpawn or in the level load.
 
 ### Inline instead of gosub
@@ -263,6 +262,9 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 ## For Maps
 
 - Consider using the auto animation flag on tiles (which is only compatible with 4 and 8 frame tile animations) in order to reduce the overhead of tile animations as far as possible.
+- By default, all tiles take up two bytes of RAM, one byte for the block and one byte for the tile information. Since this data is loaded into RAM, it's crunched on the cartridge in ZX0 format by default.
+- However, you can save RAM space by flagging that either the blocks are write only, or the tiles are write only, or both. Reducing from two bytes of RAM per tile to one or even none. This comes at the cost of more cartridge space as such levels cannot be ZX0 compressed as they're stored in ROM.
+- If a map has block set as write only, it only means you can't change them - but you can turn them on or off by destroying or setting a tile (assuming tiles are not write only).
 
 ## For Project Settings
 
