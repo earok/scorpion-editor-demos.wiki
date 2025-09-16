@@ -196,6 +196,7 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 ## For Maps
 
 - Use Foregrounds tiles, Animated tiles and Animated Blocks as little as you can get away with.
+- In general, you want to have your maps as small as you can get away with. If you need to move outside of the level a little bit, set Empty Space Side Padding to as small as possible - a setting of 1 will add a whole 16 pixels around your map.
 
 ## For Panels
 

@@ -271,22 +271,6 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |Left|Constant for camera left|1|
 |Logic_Speed|The logical speed of the project|0|
 |None|Constant for none. Can be used for unloading levels etc|0|
-|RenderMode_Blink|Rendering is blinking|2|
-|RenderMode_BlinkAlternative|Rendering is alternative blinking|10|
-|RenderMode_Default|The default rendering mode|0|
-|RenderMode_Flash|Rendering is flashing|4|
-|RenderMode_Highlight|Rendering is higlighted|3|
-|RenderMode_Invert|Rendering is inverted|7|
-|RenderMode_InvertFlash|Rendering is inverted and flashing|8|
-|RenderMode_Off|Rendering is disabled|1|
-|RenderMode_PaletteLine1|Palette line increased by 1|3|
-|RenderMode_PaletteLine1Flash|Palette line increased by 1 and flashed|4|
-|RenderMode_PaletteLine2|Palette line increased by 2|5|
-|RenderMode_PaletteLine2Flash|Palette line increased by 2 and flashed|6|
-|RenderMode_PaletteLine3|Palette line increased by 3|7|
-|RenderMode_PaletteLine3Flash|Palette line increased by 3 and flashed|8|
-|RenderMode_Shadow|Rendering is shadowed|5|
-|RenderMode_ShadowFlash|Rendering is shadowed and flashing|6|
 |Right|Constant for camera right|2|
 |Speed_Adjust|Logic Speed / Output Speed|1|
 |Target_Speed|The output speed (framerate) of the project|0|
@@ -447,6 +431,26 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |Note_G1|Period for G1|570|
 |Note_G2|Period for G2|285|
 |Note_G3|Period for G3|143|
+## vm constants rendermodes
+|Constant|Description|Value|
+|--------|-----------|-----|
+|RenderMode_Blink|Rendering is blinking|2|
+|RenderMode_BlinkAlternative|Rendering is alternative blinking|10|
+|RenderMode_Default|The default rendering mode|0|
+|RenderMode_Flash|Rendering is flashing|4|
+|RenderMode_Highlight|Rendering is higlighted|3|
+|RenderMode_Invert|Rendering is inverted|7|
+|RenderMode_InvertFlash|Rendering is inverted and flashing|8|
+|RenderMode_Off|Rendering is disabled|1|
+|RenderMode_PaletteLine1|Palette line increased by 1|3|
+|RenderMode_PaletteLine1Flash|Palette line increased by 1 and flashed|4|
+|RenderMode_PaletteLine2|Palette line increased by 2|5|
+|RenderMode_PaletteLine2Flash|Palette line increased by 2 and flashed|6|
+|RenderMode_PaletteLine3|Palette line increased by 3|7|
+|RenderMode_PaletteLine3Flash|Palette line increased by 3 and flashed|8|
+|RenderMode_Parent|Use parent render mode|11|
+|RenderMode_Shadow|Rendering is shadowed|5|
+|RenderMode_ShadowFlash|Rendering is shadowed and flashing|6|
 ## vm constants tile properties
 |Constant|Description|Value|
 |--------|-----------|-----|
