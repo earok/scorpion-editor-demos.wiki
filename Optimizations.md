@@ -231,11 +231,6 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 - Take advantage of the wider sprite settings in order to have more and larger sprites.
 - Set the Fetch mode as high as possible. Higher fetch modes are much faster, though they come with severe limitations on screen size and position.
 
-## For Maps
-
-- By default, each level has its own tileset dynamically generated out of the tiles that the level actually uses in order to keep memory usage as low as possible, including "flattening" each combination of tile on every layer down to a single tile. Thus, in order to save memory and disk space on a given level, you can simply reduce the number of tiles used and the variety combined across multiple layers.
-- However, keeping memory usage low in this manner can use up additional disk space since every level will have copies of repeatedly used tiles. In fact, games with very simple graphics like Mario can use an enormous amount of disk space just for tiles if there are many, many levels. As such, I recommend parenting levels with a similar look and feel together - if you have three Desert levels for example, make the parent of Desert2 and Desert3 to be Desert1 so they all share the same generated tileset (or, if you have the memory space for it, consider making level1 the parent of every single level). This will also reduce disk loading.
-
 ## For Panels
 - Use the smallest possible color count. If your main game is a 32 color game, but there's only 4 colors on your panel, set it to 4 color mode with Override Game Palette turned off.
 
