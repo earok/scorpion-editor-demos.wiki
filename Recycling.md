@@ -15,7 +15,7 @@ For an actor to be made dormant, two conditions need to be true:
 1. The actor is sufficiently far from the game display (outside of the recycle window).
 2. The actor fails to render (the animation frame is invisible or entirely off screen).
 
-(Or, alternatively, the actor is destroyed with the recycle after destroy flag is set.)
+(Or, alternatively, the actor is destroyed with the recycle after destroy flag is set).
 
 The first condition is important in order to make sure that an actor is not constantly switching between active and dormant states.
 
@@ -52,14 +52,26 @@ Essentially, the trip wire system means that Scorpion doesn't check the list fro
 
 Each actor can only have one mode for recycling.
 
-| Mode    | Description                                                                                          |
-| ------- | ---------------------------------------------------------------------------------------------------- |
-| Always  | The recycling mode works as usual. This is the recommended default for most actors.                  |
-| Default | Scorpion will pick a recycling mode for you based on the other settings of the actor.                |
-| Never   | The recycling system is completely turned off. This is only recommended for players and UI elements. |
-| Trash   | Actors are destroyed rather than recycled. This is primarily recommended for temporary actors like bullets or particles.                                                           |
+## Always
+The recycling mode works as usual. Actors will be made dormant once they're outside of the recycle window. This is the recommended default for most actors.  
+
+## Default
+Scorpion will pick a recycling mode for you based on the other settings of the actor (eg, selecting Never for players, Trash for projectiles and Always for most other things).
+
+## Never 
+
+The recycling system is completely turned off. This is only recommended for players and UI elements.
 
 Actors set to never recycle can still be recycled if they're destroyed and Recycle after Destroy is set.
+
+## Trash 
+
+Actors are destroyed rather than recycled. This is primarily recommended for temporary actors like bullets or particles.
+
+There is a use case where this is also recommended for regular actors. In a game that only scrolls in one direction, like 1942, it's best to simply trash enemies that leave the screen rather than use up the memory allocated for dormant actors (which is still limited).
+
+Put another way - if you don't need to see an actor again after it's off screen, trash is the way to go.
+
 
 # Recycling flags
 
@@ -68,13 +80,13 @@ All recycling flags can be enabled or disabled independent of each other.
 | Flag                    | Description                                                                                                                                                                              |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Recycle after Destroy   | Whenever an actor is triggered to be destroyed, they're actually recycled. This could allow an enemy to be repeatedly brought back to life in a level when the player leaves the screen. |
-| Recycle to original pos | By default, actors recycle to the position that they last were when the camera scrolled away. This will ensure they recycle to their original spawn position instead.                                                                                           |
+| Recycle to original pos | By default, actors recycle to the position that they last were when the camera scrolled away. This will ensure they recycle to their original spawn position instead.                    |
 | OnSpawn after Recycle   | The OnSpawn codeblock is run every single time an actor comes back into view                                                                                                             |
 
 In addition, there are some flags that are not specific to recycling, but can influence recycling.
 
-| Flag                | Description                                                                                                                                                                                                                             |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Flag                | Description                                                                                                                                                                                              |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Auto clear children | Will ensure that all child actors of this actor are destroyed if the actor is destroyed or recycled. This can be used with OnSpawn after recycle to ensure all child actors are destroyed and respawned. |
 | Spawn at start      | This means that an actor is not in a dormant state at start of the level. They may immediately go back into a dormant state if they happen to be far from the camea.                                     |
 
