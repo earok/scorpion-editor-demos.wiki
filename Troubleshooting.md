@@ -8,6 +8,13 @@ This is typically because the two actor types have different collision boxes. Co
 
 The safest way to handle it is to use identically sized and positioned collision boxes for both actors. You can check the position data in the lower left of the actor tab.
 
+### I have wall collisions turned off in every direction, but the actor still cannot move outside of the level.
+
+Broadly speaking there are two solutions for this:
+
+1. Set the "Ghost Thru Walls" flag which will remove all restrictions on movement, as well as provide a slight performance boost.
+2. If that isn't possible for your movement type, increase the empty space around the map on the map tab.
+
 ### I have more than 256 actors and I need more!
 
 The 256 actor limitation is *only* for actors spawned from the tileset. For actors that are only spawned in code (or spawned from Tiled templates), simply delete the Tile ID in the actor tab to make more room.
@@ -31,6 +38,10 @@ This is going to go up over time as more and more of Scorpion's internal logic i
 Check the [Expressions](./Expressions) page for details about the quirks of the expressions engine
 
 ## Crashes and glitches
+
+### When the game crashes, what does memoryoffset mean?
+
+This number you can cross reference with the debug.json file in the output folder to work out what codeblock logic was running just prior to or just after the crash.
 
 ### What is Extra Bugs?
 
@@ -93,10 +104,10 @@ No, it's an all or nothing feature enforced at the hardware level.
 
 Unfortunately Scorpion is constrained by the hard-coded sprite order of the Amiga, which is
 
-* 7-8 (bottom, farthest from player)
+* 7-8 (bottom, farthest in the background)
 * 5-6
 * 3-4
-* 1-2 (top, closest to player)
+* 1-2 (top, closest in the foreground)
 
 You may need to adjust your Z order so, for example, your four color sprites that use channels 7-8 have the lowest Z value.
 
@@ -124,7 +135,7 @@ You can try switching your map into dynamic mode so the map tiles are streamed i
 
 ### Why can't I have a simultaneous top and bottom panel?
 
-Unlike on Amiga and NeoGeo, there's no simple way to do this. But there a couple of workarounds:
+Unlike on Amiga and NeoGeo, there's no simple way to do this. But there is a couple of workarounds:
 
 1. You can simply draw the top, bottom or both bars on a parallax panel.
 2. You could also have a top panel or a bottom panel that's the size of the screen with a large transparent area for the gameplay, though this will consume the whole of Layer A making it impossible to use simultaneously with a parallax layer.
