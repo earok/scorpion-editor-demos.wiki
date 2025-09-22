@@ -289,12 +289,12 @@ wrap_screen_top|Wraps the actor around the top of the screen
 ## vm constants animationflags
 |Constant|Description|Value|
 |--------|-----------|-----|
-|AnimFlag_AutoFlipLeft||4|
-|AnimFlag_AutoFlipRight||5|
-|AnimFlag_HideChildren||2|
-|AnimFlag_PreventAttack||3|
-|AnimFlag_PreventCollision||1|
-|AnimFlag_PreventMovement||0|
+|AnimFlag_AutoFlipLeft|Bit for the Autoflip (left) animation flag|4|
+|AnimFlag_AutoFlipRight|Bit for the Autoflip (right) animation flag|5|
+|AnimFlag_HideChildren|Bit for the Hide Children animation flag|2|
+|AnimFlag_PreventAttack|Bit for the Prevent Attack animation flag|3|
+|AnimFlag_PreventCollision|Bit for the Prevent Collision animation flag|1|
+|AnimFlag_PreventMovement|Bit for the Prevent Movement animation flag|0|
 ## vm constants audiodriver
 |Constant|Description|Value|
 |--------|-----------|-----|
@@ -543,6 +543,7 @@ Also valid for player_, projectile_ and new_
 |Background|GET or SET the currently loaded level background|
 |BackgroundZ|Any (non Mega Drive) sprites with a Z value lower than this will be drawn before all tiles|
 |BlinkTime|How frequently to toggle blink/flash states|
+|Block_Collision|Set to true or false to force either a block collision or not|
 |Block_Tag|Get the tag of the block underneath Block_X and Block_Y (read only)|
 |Block_Type|GET or SET the value of the block type underneath Block_X and Block_Y|
 |Block_X|GET or SET the block pointer on the X tile coordinate|
@@ -678,6 +679,7 @@ Also valid for player_, projectile_ and new_
 |IsNTSC|Is this game running on an NTSC machine?|
 |KeyboardRawCode|The raw keycode of a key press (AMIGA)|
 |Level|GET or SET the currently loaded level|
+|Loaded|If the load operation was successful|
 |Lookahead_Down|Lookahead speed down|
 |Lookahead_Left|Lookahead speed left|
 |Lookahead_Right|Lookahead speed right|
@@ -692,6 +694,7 @@ Also valid for player_, projectile_ and new_
 |Math_Y2|Reserved for Math functions|
 |MaxCameraFollow|The maximum amount of pixels that the camera can travel per frame|
 |MaxSlopeStep|The maximum number of pixels a slope actor can step down without falling|
+|MeleeTag|The tag for the current Melee attack event|
 |Music|GET or SET the currently playing music|
 |MusicChannels|The number of channels reserved for music|
 |MusicMask|The mask reserved for music|
@@ -706,10 +709,12 @@ Also valid for player_, projectile_ and new_
 |Panel_Special|GET or SET the currently loaded special panel|
 |Panel_Talkpad|GET or SET the currently loaded talkpad panel|
 |Panel_Top|GET or SET the currently loaded top panel|
+|pico_pagenumber|The page number on a Sega Pico system|
 |Processor|Which Processor is attached?|
 |RecycleDistance|How far away from the spawn area do actors begin to be recycled?|
 |Red|The palette red value|
 |ROM|Which ROM do we have?|
+|Saved|If the save operation was successful|
 |ScreenTop|Top of the main game screen or panel. Increase this to reserve empty space above the game area.|
 |Scroll_Speed_X|The auto scroll speed on X|
 |Scroll_Speed_Y|The auto scroll speed on Y|
