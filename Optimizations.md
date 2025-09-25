@@ -238,7 +238,8 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 
 ## For Animations
 - Turn off Streaming as much as you can get away with. Especially for small and frequently used objects like bullets. There is a limit to how much this can be used though as objects that are not streaming are permanently in the VDP.
-- For objects that are only in one level, such as boss characters, you can turn off streaming and assign the object to that level so they don't use up VDP space in other levels.
+- For animations that are only in one level, such as boss characters, you can turn off streaming and assign the object to that level so they don't use up VDP space in other levels.
+- For animations that are only in a subset of levels (for example, say a hypothetical monkey enemy in a jungle world), you can parent levels 2, 3 etc of that world to level 1, and then assign the animation to level 1. This has the effect of adding those animations in a non-streamed way to a set of levels. 
 - For frequently used enemies, use synchronize cycle in order to reduce the amount of transfers to the VDP (only having one frame of a long walk cycle in memory at a time, for example).
 
 ## For Maps
