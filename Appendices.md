@@ -49,6 +49,7 @@ These tags can be used for special control of the text displayed in the â€œsayâ€
 | ------------- | ---------------------------------------------------------- |
 | **\<br>**     | Line break                                                 |
 | **<#>**       | Insert wait of # frames, eg <30> means wait for 30 frames. |
+| **\<PropertyName>** | Insert text from the property file (based on language or platform) |
 | **<COL#>**    | Manually set the X Position of text (column relative)      |
 | **<ROW#>**    | Manually set the Y Position of text (row relative)         |
 | **<X#>**      | Manually set the X Position of text (pixel relative)       |
