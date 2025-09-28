@@ -37,9 +37,11 @@ Crunched data is never used “live” and is immediately flushed when memory is
 | ZZ2       | Map data cache (uncrunched)                                          |
 | ZZ3       | Map background data (uncrunched)                                     |
 | ZZ4       | Map parallax data (uncrunched)                                       |
-| ZZ5       | Music (uncrunched)                                                   |
+| ZZ5       | Music (uncrunched in slow)                                                   |
 | ZZ6       | Map asset bundle (tileset and linked animations/sounds) (uncrunched) |
 | ZZ7       | Temporary cache (immediately disposed after use)                     |
+| ZZ8       | Floppy disk saving buffer                    |
+| ZZ9       | Music samples (uncrunched in chip)                     |
 
 # Special Text Tags
 
