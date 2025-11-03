@@ -93,6 +93,7 @@ Multiple disk support will come in future, but for now:
 - Consider using the extremely tight ZX0 compression algorithm, which has the slowest crunch times but the best ratio available in Scorpion.
 - By default, each level has its own tileset dynamically generated out of the tiles that the level actually uses in order to keep memory usage as low as possible, including "flattening" each combination of tile on every layer down to a single tile. Thus, in order to save memory and disk space on a given level, you can simply reduce the number of tiles used and the variety combined across multiple layers.
 - However, keeping memory usage low in this manner can use up additional disk space since every level will have copies of repeatedly used tiles. In fact, games with very simple graphics like Mario can use an enormous amount of disk space just for tiles if there are many, many levels. As such, I recommend parenting levels with a similar look and feel together - if you have three Desert levels for example, make the parent of Desert2 and Desert3 to be Desert1 so they all share the same generated tileset (or, if you have the memory space for it, consider making level1 the parent of every single level). This will also reduce disk loading.
+- The size of mod files can sometimes be slightly reduced by using the Sample trimming features of OpenMPT.
 
 ## Graphics
 

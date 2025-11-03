@@ -37,9 +37,11 @@ Crunched data is never used “live” and is immediately flushed when memory is
 | ZZ2       | Map data cache (uncrunched)                                          |
 | ZZ3       | Map background data (uncrunched)                                     |
 | ZZ4       | Map parallax data (uncrunched)                                       |
-| ZZ5       | Music (uncrunched)                                                   |
+| ZZ5       | Music (uncrunched in slow)                                                   |
 | ZZ6       | Map asset bundle (tileset and linked animations/sounds) (uncrunched) |
 | ZZ7       | Temporary cache (immediately disposed after use)                     |
+| ZZ8       | Floppy disk saving buffer                    |
+| ZZ9       | Music samples (uncrunched in chip)                     |
 
 # Special Text Tags
 
@@ -55,7 +57,7 @@ These tags can be used for special control of the text displayed in the “say�
 | **<Y#>**      | Manually set the Y Position of text (pixel relative)       |
 | **<PL#>**     | Set palette line of text (0-3, Mega Drive)                 |
 | **<PR#>**     | Set priority (0-1, Mega Drive)                             |
-| **{VarName}** | Insert a numeric variable                                  |
+| **{VarName}** | Insert a variable (or a property from the properties file) |
 
 # Tile Quantization
 
