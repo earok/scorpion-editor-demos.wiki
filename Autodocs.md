@@ -25,7 +25,7 @@ Separate|If overlapping, separate from another actor so they no longer overlap
 Set as NEW|Set this actor, or the actor's parent, to NEW
 Set as Player|Change PLAYER to the one with a specific controller
 Set Controller|Override the joystick controller for the actor
-Shoot Projectile|Fire a projectile
+Shoot|Fire an actor
 Spawn Actor|Shortcut to Level->Spawn Actor
 Speed|Set the exact speed of this entity
 Type|Change the entity type
@@ -458,8 +458,8 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |TileBit_HasAnimation|Does this tile have an animation?|4|
 |TileBit_HasBlock|Does this tile have a block?|7|
 |TileBit_HasForeground|Does this tile have a foreground?|5|
-|TileBit_IsPlatform|Is this tile a platform?|1|
-|TileBit_IsSolid|Is this tile solid?|0|
+|TileBit_Platform|Is this tile a platform?|1|
+|TileBit_Solid|Is this tile solid?|0|
 |TileBit_Spare|Does this tile have the spare bit set?|3|
 |TileBit_Spare2|Does this tile have a block with a slope?|6|
 |TileMask_Occupied|Mask for the tile having a block/solid/platform|0x83|
@@ -722,6 +722,10 @@ Also valid for player_, projectile_ and new_
 |Seed2|The random seed, part 2|
 |Seed3|The random seed, part 3|
 |Seed4|The random seed, part 4|
+|Shake_Camera_X|Scroll the level away from its normal offset|
+|Shake_Camera_Y|Scroll the level away from its normal offset|
+|Shake_Sprite_X|Scroll the sprites away from its normal offset|
+|Shake_Sprite_Y|Scroll the sprites away from its normal offset|
 |ShowTalkpad|Show or hide the talkpad|
 |SoundVol|For setting sound volume (0-256)|
 |SpawnArea_Height|Bottom of spawn area|
