@@ -32,8 +32,8 @@ While those equations both give the same result, the first one is faster.
 | &        | Bitwise and         | 3 & 1 equals 1     |
 | \|       | Bitwise or          | 3 \| 1 equals 3    |
 | ^        | Bitwise xor         | 3 ^ 1 equals 2     |
-| >>       | Bitwise shift right | 256 >> 4 equals 16 |
-| <<       | Bitwise shift left  | 16 << 4 equals 256 |
+| >>       | Arithmetic Bitwise shift right | 256 >> 4 equals 16 |
+| <<       | Arithmetic Bitwise shift left  | 16 << 4 equals 256 |
 
 # Data types
 

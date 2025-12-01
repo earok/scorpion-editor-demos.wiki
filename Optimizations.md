@@ -191,7 +191,7 @@ myvar = myvar >> 3
 myvar = myvar >> 4
 ```
 
-Because bitwise shifts are faster than divides or multiplies (but you still may want to use divide or multiply if it isn't a power of 2 value, or if it's a fraction or negative number).
+Because bitwise shifts are faster than divides or multiplies (but you still may want to use divide or multiply if it isn't a power of 2 value).
 
 ## For Maps
 

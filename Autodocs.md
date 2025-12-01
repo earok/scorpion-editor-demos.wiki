@@ -210,6 +210,8 @@ Variable|A changeable number. Value field contains the default value.
 # Internal Codeblocks
 |Name|Description|
 |----|-----------|
+anim_force_left|Force an actor to play the left side of the current an auto flipped animation
+anim_force_right|Force an actor to play the right side of the current an auto flipped animation
 block_coll_force|Forces an actor to collide with a block. Only valid when used with block collision events.
 block_coll_passthru|Forces an actor to pass through a block. Only valid when used with block collision events.
 block_count|Use with the level->block count command
@@ -306,8 +308,9 @@ wrap_screen_top|Wraps the actor around the top of the screen
 ## vm constants controlbits
 |Constant|Description|Value|
 |--------|-----------|-----|
-|Amiga_Fire1|BITTST for Amiga Fire 1|4|
-|Amiga_Fire2|BITTST for Amiga Fire 2|5|
+|Amiga_Fire1|BITTST for Amiga Fire 1 (CD32 Red)|4|
+|Amiga_Fire2|BITTST for Amiga Fire 2 (CD32 Blue)|5|
+|Amiga_Fire3|BITTST for Amiga Fire 3 (CD32 Green)|7|
 |CD32_Blue|BITTST for Amiga CD32 Blue|5|
 |CD32_Forward|BITTST for Amiga CD32 Forward|9|
 |CD32_Green|BITTST for Amiga CD32 Green|10|
@@ -703,6 +706,7 @@ Also valid for player_, projectile_ and new_
 |NewValue|Special data register|
 |Option|The currently selected option in a menu panel|
 |OptionMoveCooldown|Number of frames before the selected option will change if joystick is held down.|
+|OptionsEnabled|Whether options are currently showing|
 |OtherRam|OtherRam in bytes (Amiga only)|
 |Panel|GET or SET the currently loaded full screen panel|
 |Panel_Bottom|GET or SET the currently loaded bottom panel|
