@@ -200,7 +200,7 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 
 ## For Panels
 
-- If you have a variable connected to an element on a panel, update that variable as infrequently as possible.
+- If you have a variable connected to an element on a panel, update that variable as infrequently as possible. Changing any variable connected to a panel will trigger a refresh, so it's best to do it as seldomly as you can get away with (eg, if the score updates every frame but the player doesn't need to see that score going up 50 times a second, consider having a separate variable for the displayed score that only is updated every X frames).
 
 ## For Project Settings
 

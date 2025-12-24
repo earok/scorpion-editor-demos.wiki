@@ -20,6 +20,7 @@ Position|Change the entity position
 Push|Push this entity a certain amount over a number of frames
 Render Clearing|Enable or disable clearing of an actor's render
 Render Mode|Set the rendering mode of this entity
+Reset Timer|Reset the entity's timer settings to default, overriding yields
 Schedule Event|Trigger a codeblock on this entity after a number of frames
 Separate|If overlapping, separate from another actor so they no longer overlap
 Set as NEW|Set this actor, or the actor's parent, to NEW
@@ -231,6 +232,8 @@ flipscreen_smooth|Camera smoothly scrolls to the player's current screen
 flipxmove|Reverses an actor's X direction
 flipxymove|Reverses an actor's X direction and Y direction
 flipymove|Reverses an actor's Y direction
+freemem|Clears as much memory as possible
+freemem_hard|Clears as much memory as possible, also scrubbing the cache
 freeze_actor|Freezes an actor's movement and logic (excluding ontimer)
 jump_actor|Makes an actor jump
 load_next_level|Loads the next level (alphabetically). Will loop around to the first level.
@@ -742,4 +745,5 @@ Also valid for player_, projectile_ and new_
 |Teleport|SET to a named teleport in a level to teleport there. Will work across multiple levels|
 |Tile_Properties|GET the tile properties underneath Block_X and Block_Y|
 |Wait|SET to make Scorpion pause for VALUE number of frames|
+|Warn_Frameskip|Set this to true if you want the screen to flash whenever it drops below 50/60 hz|
 |YRes|GET or SET the Y Resolution of the main game area. 256 is max|
