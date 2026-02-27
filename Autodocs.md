@@ -243,6 +243,7 @@ restart_this_level|Restart the current level
 return|Return to the game or last gosub
 set_ntsc|On some models of Amiga, we can force NTSC or not
 snap_to_screen|Snaps the actor into the screen bounds
+stop_sfx|Stop all sound effects
 unfreeze_actor|Unfreezes the current actor
 waitforfiredown|Waits for the player to hold down fire
 waitforfirehit|Waits for the player to press and release fire
@@ -283,9 +284,6 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |Trigger_AttackAnimation|Set animation to this to trigger the attack anim|-1|
 |Trigger_AttackSound|Set sound to this to trigger the actor's attack sound|-10|
 |Trigger_CancelAnimation|Cancel the current animation|-2|
-|Trigger_CancelSound0|Cancel priority 0 sfx (Mega Drive only)|0|
-|Trigger_CancelSound1|Cancel priority 1 sfx (Mega Drive only)|-1|
-|Trigger_CancelSound2|Cancel priority 2 sfx (Mega Drive only)|-2|
 |Trigger_JumpSound|Set sound to this to trigger the actor's jump sound|-20|
 |True|Constant for true|-1|
 |Up|Constant for camera up|4|
@@ -308,6 +306,10 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |audiodriver_na|No audio driver|0|
 |audiodriver_ptplayer|PTPlayer Amiga audio driver|1|
 |audiodriver_xgm|Mega Drive XGM audio driver|3|
+|Trigger_CancelSound0|Cancel priority/channel 0 sfx|0|
+|Trigger_CancelSound1|Cancel priority/channel 1 sfx|-1|
+|Trigger_CancelSound2|Cancel priority/channel 2 sfx|-2|
+|Trigger_CancelSound3|Cancel priority/channel 3 sfx|-3|
 ## vm constants controlbits
 |Constant|Description|Value|
 |--------|-----------|-----|
@@ -358,6 +360,13 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |M68040|Is an 040 equipped? (Amiga only)|4|
 |M68060|Is an 060 equipped? (Amiga only)|5|
 |M68080|Is an 080 (Vampire) equipped? (Amiga only)|6|
+|Port_CD32Pad|CD32 controller is in port|7|
+|Port_MegaDrive_3Button|3 Button Mega Drive pad|3|
+|Port_MegaDrive_6Button|6 Button Mega Drive pad|6|
+|Port_MegaDrive_EAMultitap|EA multitap|-2|
+|Port_MegaDrive_Pico|Pico controls|-3|
+|Port_MegaDrive_SegaMultitap|Sega Multitap|-1|
+|Port_Unknown|Unknown device is in port|0|
 ## vm constants look directions
 |Constant|Description|Value|
 |--------|-----------|-----|
@@ -559,6 +568,7 @@ Also valid for player_, projectile_ and new_
 |BPLCon3|ADVANCED set BPLCon3 settings|
 |Breakpoint|If breakpoint enabled. Does nothing if not in debug mode.|
 |Brightness|Used for fading in/fading out|
+|CacheEnabled|Disable this to prevent storing assets in cache for quick reloading|
 |Camera_BoxDown|The bottom of the camera box. The larger this is, the further the player can move without causing a scroll|
 |Camera_BoxLeft|The left of the camera box. The larger this is, the further the player can move without causing a scroll|
 |Camera_BoxRight|The right of the camera box. The larger this is, the further the player can move without causing a scroll|
@@ -700,6 +710,7 @@ Also valid for player_, projectile_ and new_
 |Math_Y2|Reserved for Math functions|
 |MaxCameraFollow|The maximum amount of pixels that the camera can travel per frame|
 |MaxSlopeStep|The maximum number of pixels a slope actor can step down without falling|
+|MDCustomSprites||
 |MeleeTag|The tag for the current Melee attack event|
 |Music|GET or SET the currently playing music|
 |MusicChannels|The number of channels reserved for music|
@@ -746,4 +757,5 @@ Also valid for player_, projectile_ and new_
 |Tile_Properties|GET the tile properties underneath Block_X and Block_Y|
 |Wait|SET to make Scorpion pause for VALUE number of frames|
 |Warn_Frameskip|Set this to true if you want the screen to flash whenever it drops below 50/60 hz|
+|Water_Y|The Y position of the Water Level|
 |YRes|GET or SET the Y Resolution of the main game area. 256 is max|
