@@ -1,5 +1,9 @@
 In this lesson, we're going to make a game inspired by the classic platformer Alex Kidd in Miracle World, featuring art from Surt on OpenGameArt.
 
+# Other Tutorials
+
+* [Mixel's Scorpion Corner](https://mixelslab.com/scorpion/) contains an excellent tutorial that covers many of the core concepts but also some of the intermediate ones, including enemies, scores and panels.
+ 
 # Lesson 1: Our first project
 
 Make sure you're fully set up for [Scorpion Development](./Getting-Started) and then we can begin. 

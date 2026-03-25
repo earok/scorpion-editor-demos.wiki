@@ -93,11 +93,12 @@ Commands that affect controls
 
 |Command|Description|
 |-------|-----------|
-Attack/Move Controls|Change the attack/move button and behavior settings
+Attack Controls|Change the attack button and autofire settings
 Boost Acceleration|Boost a controlled actor's acceleration
 Boost|Boost a controlled actor's top speed
 Control Mode|Change the number/type of active controllers
 Jump Controls|Change the jump button and behavior settings
+Strafe Controls|Change which buttons implement strafe
 
 ## Data
 
@@ -315,7 +316,7 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |--------|-----------|-----|
 |Amiga_Fire1|BITTST for Amiga Fire 1 (CD32 Red)|4|
 |Amiga_Fire2|BITTST for Amiga Fire 2 (CD32 Blue)|5|
-|Amiga_Fire3|BITTST for Amiga Fire 3 (CD32 Green)|7|
+|Amiga_Fire3|BITTST for Amiga Fire 3 (Not on CD32)|6|
 |CD32_Blue|BITTST for Amiga CD32 Blue|5|
 |CD32_Forward|BITTST for Amiga CD32 Forward|9|
 |CD32_Green|BITTST for Amiga CD32 Green|10|
@@ -504,6 +505,7 @@ Also valid for player_, projectile_ and new_
 |actor_controller|The current controller|
 |actor_controlmousex|Mouse Screen X|
 |actor_controlmousey|Mouse Screen Y|
+|actor_controlstrafe|Control Strafe Setup|
 |actor_controlx|Control X Direction|
 |actor_controly|Control Y Direction|
 |actor_defaultvar1|Default var 1|
@@ -553,6 +555,7 @@ Also valid for player_, projectile_ and new_
 |--------|-----------|
 |Actor_Count|The number of active actors|
 |AGAFMode|The current AGA Fetchmode of the game|
+|All_Buttons|Every controller's currently pressed buttons|
 |AutoFadeMusic|Set automatic fading of music on screen fade in / fade out|
 |Autonum|Used to generate unique ids for each spawned actor.|
 |Background|GET or SET the currently loaded level background|
@@ -584,99 +587,10 @@ Also valid for player_, projectile_ and new_
 |CameraTargetY|The target Y offset of the camera.|
 |CDTracks|Number of tracks detected if running from CDTV or CD32|
 |ChipRam|ChipRam in bytes (all platforms)|
-|Control0_Buttons|Button state (including extended buttons)|
-|Control0_HitButtons|Button hit state (including extended buttons)|
-|Control0_MouseX|Mouse Position X (for mouse in joystick port)|
-|Control0_MouseY|Mouse Position Y (for mouse in joystick port)|
-|Control0_X|Player 1's X-Axis control (joy port)|
-|Control0_Y|Player 1's Y-Axis control (joy port)|
-|Control0AttackControls|Attack configuration for player 1|
-|Control0BoostDown|Boost down amount|
-|Control0BoostDownAccel|Boost acceleration down amount|
-|Control0BoostLeft|Boost left amount|
-|Control0BoostLeftAccel|Boost acceleration left amount|
-|Control0BoostRight|Boost right amount|
-|Control0BoostRightAccel|Boost acceleration right amount|
-|Control0BoostUp|Boost up amount|
-|Control0BoostUpAccel|Boost acceleration up amount|
-|Control0Fire|Button state for player 1's fire (joy port)|
-|Control0Jump|Button state for player 1's jump (joy port)|
-|Control0JumpControls|Jump configuration for player 1|
-|Control1_Buttons|Button state (including extended buttons)|
-|Control1_HitButtons|Button hit state (including extended buttons)|
-|Control1_MouseX|Mouse Position X (for mouse in joystick port)|
-|Control1_MouseY|Mouse Position Y (for mouse in joystick port)|
-|Control1_X|Player 1's X-Axis control (joy port)|
-|Control1_Y|Player 1's Y-Axis control (joy port)|
-|Control1AttackControls|Attack configuration for player 1|
-|Control1BoostDown|Boost down amount|
-|Control1BoostDownAccel|Boost acceleration down amount|
-|Control1BoostLeft|Boost left amount|
-|Control1BoostLeftAccel|Boost acceleration left amount|
-|Control1BoostRight|Boost right amount|
-|Control1BoostRightAccel|Boost acceleration right amount|
-|Control1BoostUp|Boost up amount|
-|Control1BoostUpAccel|Boost acceleration up amount|
-|Control1Fire|Button state for player 1's fire (joy port)|
-|Control1Jump|Button state for player 1's jump (joy port)|
-|Control1JumpControls|Jump configuration for player 1|
-|Control2_Buttons|Button state (including extended buttons)|
-|Control2_HitButtons|Button hit state (including extended buttons)|
-|Control2_MouseX|Mouse Position X (for mouse in usual port)|
-|Control2_MouseY|Mouse Position Y (for mouse in usual port)|
-|Control2_X|Player 2's X-Axis control (mouse port)|
-|Control2_Y|Player 2's Y-Axis control (mouse port)|
-|Control2AttackControls|Attack configuration for player 2|
-|Control2BoostDown|Boost down amount|
-|Control2BoostDownAccel|Boost acceleration down amount|
-|Control2BoostLeft|Boost left amount|
-|Control2BoostLeftAccel|Boost acceleration left amount|
-|Control2BoostRight|Boost right amount|
-|Control2BoostRightAccel|Boost acceleration right amount|
-|Control2BoostUp|Boost up amount|
-|Control2BoostUpAccel|Boost acceleration up amount|
-|Control2Fire|Button state for player 2's fire (mouse port)|
-|Control2Jump|Button state for player 2's jump (mouse port)|
-|Control2JumpControls|Jump configuration for player 2|
-|Control3_Buttons|Button state (including extended buttons)|
-|Control3_HitButtons|Button hit state (including extended buttons)|
-|Control3_MouseX|Mouse Position X (for mouse in joystick port)|
-|Control3_MouseY|Mouse Position Y (for mouse in joystick port)|
-|Control3_X|Player 3's X-Axis control|
-|Control3_Y|Player 3's Y-Axis control|
-|Control3AttackControls|Attack configuration for player 3|
-|Control3BoostDown|Boost down amount|
-|Control3BoostDownAccel|Boost acceleration down amount|
-|Control3BoostLeft|Boost left amount|
-|Control3BoostLeftAccel|Boost acceleration left amount|
-|Control3BoostRight|Boost right amount|
-|Control3BoostRightAccel|Boost acceleration  right amount|
-|Control3BoostUp|Boost up amount|
-|Control3BoostUpAccel|Boost acceleration up amount|
-|Control3Fire|Button state for player 3's fire|
-|Control3Jump|Button state for player 3's jump. Note that two button joysticks are NOT supported on 3/4|
-|Control3JumpControls|Jump configuration for player 3|
-|Control4_Buttons|Button state (including extended buttons)|
-|Control4_HitButtons|Button hit state (including extended buttons)|
-|Control4_MouseX|Mouse Position X (for mouse in joystick port)|
-|Control4_MouseY|Mouse Position Y (for mouse in joystick port)|
-|Control4_X|Player 4's X-Axis control|
-|Control4_Y|Player 4's Y-Axis control|
-|Control4AttackControls|Attack configuration for player 4|
-|Control4BoostDown|Boost down amount|
-|Control4BoostDownAccel|Boost acceleration down amount|
-|Control4BoostLeft|Boost left amount|
-|Control4BoostLeftAccel|Boost acceleration left amount|
-|Control4BoostRight|Boost right amount|
-|Control4BoostRightAccel|Boost acceleration  right amount|
-|Control4BoostUp|Boost up amount|
-|Control4BoostUpAccel|Boost acceleration up amount|
-|Control4Fire|Button state for player 4's fire|
-|Control4Jump|Button state for player 4's jump. Note that two button joysticks are NOT supported on 3/4|
-|Control4JumpControls|Jump configuration for player 4|
 |ControlMode|The ControlMode Setting|
 |Dice|SET to make a random number between 1 and VALUE. GET to get the value of the last roll.|
 |DisplayDirty|A Vblank operation such as flipping the display buffers is due|
+|DMA_Protection||
 |DrawClipBottom|Increase this value to 'fake' a foreground clipping the bottom of the level.|
 |E8Trigger|What's the value of the E8 Trigger?|
 |EventTag|The tag of the most recently triggered event action|

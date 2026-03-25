@@ -51,4 +51,4 @@ While Scorpion Engine itself comes with a wide variety of demos, there's also a 
 
 ## Do the tutorial
 
-Scorpion Engine is an enormous topic with a constantly changing feature set, but the [Tutorial](./tutorial) will help you get started by giving you an overview of all of the basics.
+Scorpion Engine is an enormous topic with a constantly changing feature set, but the [Tutorial right here](./tutorial) or the tutorial at [Mixel's Scorpion Corner](https://mixelslab.com/scorpion/) will help you get started.
