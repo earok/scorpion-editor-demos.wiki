@@ -28,7 +28,7 @@ Refer to this table below for how far to warp with Fast Warp. Note that even fol
 | ---------- | --------------------------------------------- | ------------------------------- |
 | Amiga      | Not supported (Corkscrew scroll restrictions) | Multiples of Buffer Height * 16 |
 | Mega Drive | Multiples of Plane Width                      | Multiples of Plane Height       |
-| Neo Geo    | Multiples of 512                              | Multiples of 512                |
+| NeoGeo     | Multiples of 512                              | Multiples of 512                |
 
 ### Reset Movement
 
@@ -57,19 +57,31 @@ Any actor with the Auto Scroll tickbox set will automatically moved along with t
 
 The CameraFollow command determines how a camera follows a player across the level.
 
+Note that the ActorCameraFollow (and related commands like PlayerCameraFollow) can be used to change which player the camera is actually following.
+
+### Camera Follow Left/Right/Up/Down
+
 The left/right/up/down tickboxes determine in which directions the camera can move. For example, in a game like Defender that only scrolls left and right, only left and right would be ticked.
+
+### Snap To Player
 
 Snap To Player immediately repositions the camera over the player, rather than leaving the camera to automatically pan to the player.
 
+### Max Camera Follow
+
 Max Camera follow sets how many pixels per frame the camera can move. More than the default setting of 8 risks frame skips, especially on the Amiga platform.
+
+### Smoothing
 
 Camera smoothing applies a smoothing function to the amount of camera movement each frame. For example, on the lowest setting if the camera is meant to move 16 pixels towards the player, it would move 8 on the first frame, 4 on the second, 2 on the third, 1 on the forth, and none at all on the fifth. Note that Camera smoothing can interfere with look ahead, more details about that below.
 
-Sprite Interpolate is an Amiga-only feature that moves all hardware sprites by half their movement speed in a skipped frame. This allows sprite actors to appear to move at 50hz even in a 25hz game.
+### Camera Interpolate (Amiga)
 
 Camera Interpolate is an Amiga-only feature that scrolls by half the camera movement speed in a skipped frame. This allows the camera to appear to be scrolling at 50hz even in a 25hz game.
 
-Note that the ActorCameraFollow (and related commands like PlayerCameraFollow) can be used to change which player the camera is actually following.
+### Sprite Interpolate (Amiga)
+
+Sprite Interpolate is an Amiga-only feature that moves all hardware sprites by half their movement speed in a skipped frame. This allows sprite actors to appear to move at 50hz even in a 25hz game.
 
 ## Camera Box
 
