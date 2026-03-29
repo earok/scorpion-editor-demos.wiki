@@ -215,6 +215,7 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 - Consider using maskless rendering for background objects that only overlap a sprite or simple background.
 - If you have a maskless rendered object, you can turn off render clearing on a moving object if you insert transparent pixels around the frame in order to "mop up" the trail of pixels.
 - A 17 pixel wide image is twice as slow as a 16 pixel wide image. More broadly speaking, any pixel width that's not a multiple of 16 is the same performance as a frame that's the size of the next multiple of 16.
+- Experiment with the Atlas Compression setting in project properties, for example set this to 16 and tweak up and down to see if the size in the build log gets larger or smaller. Note that having this enabled can take a very long time to compile.
 
 ## For Project Settings
 
@@ -241,6 +242,9 @@ Because bitwise shifts are faster than divides or multiplies (but you still may 
 - For animations that are only in one level, such as boss characters, you can turn off streaming and assign the object to that level so they don't use up VDP space in other levels.
 - For animations that are only in a subset of levels (for example, say a hypothetical monkey enemy in a jungle world), you can parent levels 2, 3 etc of that world to level 1, and then assign the animation to level 1. This has the effect of adding those animations in a non-streamed way to a set of levels. 
 - For frequently used enemies, use synchronize cycle in order to reduce the amount of transfers to the VDP (only having one frame of a long walk cycle in memory at a time, for example).
+
+## For Code
+- Enable FastSpriteCollisions. Note that this introduces some risk of collisions not work exactly as intended as they'll only trigger when at least two sprites are overlapping on opaque pixels.
 
 ## For Maps
 - By default, all tiles take up two bytes of RAM, one byte for the block and one byte for the tile information. Since this data is loaded into RAM, it's crunched on the cartridge in ZX0 format by default.
