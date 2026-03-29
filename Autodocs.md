@@ -590,12 +590,13 @@ Also valid for player_, projectile_ and new_
 |ControlMode|The ControlMode Setting|
 |Dice|SET to make a random number between 1 and VALUE. GET to get the value of the last roll.|
 |DisplayDirty|A Vblank operation such as flipping the display buffers is due|
-|DMA_Protection||
+|DMA_Protection|Whether or not DMA protection is enabled for the Mega Drive audio dramas|
 |DrawClipBottom|Increase this value to 'fake' a foreground clipping the bottom of the level.|
 |E8Trigger|What's the value of the E8 Trigger?|
 |EventTag|The tag of the most recently triggered event action|
 |FadeTime|How many frames does it take to fully fade in/out the screen|
 |FastSloppyCollisions|0=Accurate/Slow 1=Medium 2=Non Accurate/Fast|
+|FastSpriteCollisions|For Mega Drive, collision detection is only done if any two sprites are overlapping on pixels|
 |ForceFadeOut|SET to force the game to fade out or fade in|
 |ForegroundZ|Anything with a Z value lower than this will be drawn behind foreground tiles.|
 |Frame_CountDown|This value is subtracted 50/60 times a second regardless of processor speed etc|
