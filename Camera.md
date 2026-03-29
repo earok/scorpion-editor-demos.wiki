@@ -40,10 +40,10 @@ Typically, the camera can scroll the entire level. This isn't always desirable, 
 
 The Camera Bounds command can set the absolute Left/Right/Up/Down positions of where the camera can scroll to. The defaults of these are:
 
-Left = 0
-Right = MapWidth - XRes
-Up = 0
-Down = MapHeight - YRes
+* Left = 0
+* Right = MapWidth - XRes
+* Up = 0
+* Down = MapHeight - YRes
 
 Camera Bounds can automatically be set when entering a part of the level by configuring the Camera Box tickbox on events.
 
