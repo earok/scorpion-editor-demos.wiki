@@ -45,7 +45,7 @@ The Camera Bounds command can set the absolute Left/Right/Up/Down positions of w
 * Up = 0
 * Down = MapHeight - YRes
 
-Camera Bounds can automatically be set when entering a part of the level by configuring the Camera Box tickbox on events.
+Camera Bounds can automatically be set when entering a part of the level by configuring the Is Camera Zone tickbox on events. This means that any player that enters such an event will trigger the change in camera bounds automatically.
 
 ## Auto Scrolling
 
