@@ -4,7 +4,7 @@ Commands that affect the current actor
 
 Identical commands available for Projectile, Player and New.
 
-## Animation
+## Animation / ActorAnimation
 Trigger an animation on the entity
 ```
 //Syntax
@@ -19,7 +19,7 @@ ActorAnimation MyAnimation Frame=1 Loop AutoFlip
 * Loop: Loop until cancelled
 * AutoFlip: Try to flip the animation left/right automatically if needed
 
-## Camera Follow
+## Camera Follow / ActorCameraFollow
 Force the camera to follow this specific actor
 ```
 //Syntax
@@ -30,7 +30,7 @@ ActorCameraFollow
 ```
 
 
-## Child Spawn
+## Child Spawn / ActorSpawnChild
 Spawn a child of this actor (use Level category for spawning a new actor)
 ```
 //Syntax
@@ -42,7 +42,7 @@ ActorSpawnChild MyActorType
 
 * ActorType: The type of actor
 
-## Direction
+## Direction / ActorDirection
 Set the look or movement direction of this entity
 ```
 //Syntax
@@ -54,7 +54,7 @@ ActorDirection look_downright
 
 * Direction: Set direction eg look_left, move_right, stop_moving
 
-## Freeze
+## Freeze / ActorFreeze
 Freeze or Unfreeze the actor, preventing movement, collision and animations
 ```
 //Syntax
@@ -66,7 +66,7 @@ ActorFreeze False
 
 * True/False: Only True or False accepted (defaults to True)
 
-## Look At Point
+## Look At Point / ActorLookAt
 Look towards a specific point on the level
 ```
 //Syntax
@@ -79,7 +79,7 @@ ActorLookAt X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Melee
+## Melee / ActorMelee
 Do a manually programmed melee box attack
 ```
 //Syntax
@@ -94,7 +94,7 @@ ActorMelee X=1 Y=1 Width=1 Height=1
 * Width: The box width
 * Height: The box height
 
-## Origin
+## Origin / ActorOrigin
 Change the entity relative position (parent locked)
 ```
 //Syntax
@@ -107,7 +107,7 @@ ActorOrigin X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Position
+## Position / ActorPosition
 Change the entity position
 ```
 //Syntax
@@ -120,7 +120,7 @@ ActorPosition X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Push
+## Push / ActorPush
 Push this entity a certain amount over a number of frames
 ```
 //Syntax
@@ -136,7 +136,7 @@ ActorPush 5 X=1 Y=1 ResetMovement Decay
 * ResetMovement: Resets Actor Movement to new type
 * Decay: Smoothly decays push
 
-## Render Clearing
+## Render Clearing / ActorNoClear
 Enable or disable clearing of an actor's render
 ```
 //Syntax
@@ -148,7 +148,7 @@ ActorNoClear False
 
 * True/False: Only True or False accepted (defaults to True)
 
-## Render Mode
+## Render Mode / ActorRenderMode
 Set the rendering mode of this entity
 ```
 //Syntax
@@ -160,7 +160,7 @@ ActorRenderMode RenderMode_Off
 
 * RenderMode: The RenderMode such as rendermode_default, rendermode_off etc
 
-## Reset Timer
+## Reset Timer / ActorResetTimer
 Reset the entity's timer settings to default, overriding yields
 ```
 //Syntax
@@ -171,7 +171,7 @@ ActorResetTimer
 ```
 
 
-## Schedule Event
+## Schedule Event / ActorScheduleEvent
 Trigger a codeblock on this entity after a number of frames
 ```
 //Syntax
@@ -184,7 +184,7 @@ ActorScheduleEvent MyLabel Frames=1
 * Label: The label name
 * Frames: The number of frames
 
-## Separate
+## Separate / ActorSeparate
 If overlapping, separate from another actor so they no longer overlap
 ```
 //Syntax
@@ -198,7 +198,7 @@ ActorSeparate Player UseX UseY
 * UseX: Use the X Axis
 * UseY: Use the Y Axis
 
-## Set as NEW
+## Set as NEW / ActorAsNew
 Set this actor, or the actor's parent, to NEW
 ```
 //Syntax
@@ -210,7 +210,7 @@ ActorAsNew Parent
 
 * SetAsNew: Set new actor to either SELF or SELF's parent
 
-## Set as Player
+## Set as Player / ActorSelectPlayer
 Change PLAYER to the one with a specific controller
 ```
 //Syntax
@@ -222,7 +222,7 @@ ActorSelectPlayer=5*5
 
 * Expression: The expression such as X+5
 
-## Set Controller
+## Set Controller / ActorController
 Override the joystick controller for the actor
 ```
 //Syntax
@@ -234,7 +234,7 @@ ActorController=5*5
 
 * Expression: The expression such as X+5
 
-## Shoot
+## Shoot / ActorShoot
 Fire an actor
 ```
 //Syntax
@@ -247,7 +247,7 @@ ActorShoot MyActorType aim_at_player
 * ActorType: The type of actor
 * ShootDirType: The shoot direction type aim_at_player/player_in_front/projectile_direction defaults to actor_direction
 
-## Speed
+## Speed / ActorSpeed
 Set the exact speed of this entity
 ```
 //Syntax
@@ -261,7 +261,7 @@ ActorSpeed X=1 Y=1 Angle=180
 * Y: The Y coordinate
 * Angle: The angle 0-359
 
-## Type
+## Type / ActorType
 Change the entity type
 ```
 //Syntax
@@ -275,7 +275,7 @@ ActorType MyActorType ResetMovement ResetAnimation
 * ResetMovement: Resets Actor Movement to new type
 * ResetAnimation: Resets Actor Animation to new type
 
-## Yield
+## Yield / ActorYield
 Trigger the following code after a number of frames
 ```
 //Syntax
@@ -287,7 +287,7 @@ ActorYield 5
 
 * Frames: The number of frames
 
-## Z Order
+## Z Order / ActorZ
 Change the rendering 'Z' position of the actor
 ```
 //Syntax
@@ -304,7 +304,7 @@ ActorZ 0
 
 Commands that affect sound and music
 
-## Auto Fade Music
+## Auto Fade Music / MusicAutoFade
 Set whether music fades with screen
 ```
 //Syntax
@@ -316,7 +316,7 @@ MusicAutoFade 5*5
 
 * Expression: The expression such as X+5
 
-## Music Pause
+## Music Pause / MusicPause
 Pause music playback
 ```
 //Syntax
@@ -327,7 +327,7 @@ MusicPause
 ```
 
 
-## Music Position
+## Music Position / MusicPos
 Set the pattern position of a song
 ```
 //Syntax
@@ -339,7 +339,7 @@ MusicPos 16
 
 * MusicPos: The position in the song (Amiga only)
 
-## Music Resume
+## Music Resume / MusicResume
 Resume the music from wherever it left off
 ```
 //Syntax
@@ -350,7 +350,7 @@ MusicResume
 ```
 
 
-## Music Volume
+## Music Volume / MusicVol
 Set the volume of music (0-256)
 ```
 //Syntax
@@ -375,7 +375,7 @@ Music MySong 16
 * Music: The song
 * MusicPos: The position in the song (Amiga only)
 
-## Play CD Music
+## Play CD Music / MusicCD
 Play or stop CD music (or ADPCM-B on NeoGeo)
 ```
 //Syntax
@@ -387,7 +387,7 @@ MusicCD MySong
 
 * Music: The song
 
-## Set Music Channels
+## Set Music Channels / MusicChannels
 Reserve Channels specifically for music
 ```
 //Syntax
@@ -400,7 +400,7 @@ MusicChannels 5*5 !1234
 * Expression: The expression such as X+5
 * !Bits: The Bits for the music channels - !1234
 
-## Sound Volume
+## Sound Volume / SoundVol
 Set the volume of sound effects (0-256)
 ```
 //Syntax
@@ -445,13 +445,6 @@ Advanced MusicResume
 
 ## Comment
 No action, only used for commenting codeblocks
-```
-//Syntax
-
-
-//Example
-
-```
 
 
 ## Execute
@@ -514,7 +507,7 @@ Label MyLabel
 
 * Label: The label name
 
-## Pop from stack
+## Pop from stack / PopStack
 Pop value from stack into variable (ADVANCED)
 ```
 //Syntax
@@ -526,7 +519,7 @@ PopStack MyVariable
 
 * VarName: The variable name
 
-## Push to stack
+## Push to stack / PushStack
 Push value on to stack (ADVANCED)
 ```
 //Syntax
@@ -561,7 +554,7 @@ Return
 ```
 
 
-## Roll Dice
+## Roll Dice / Roll
 Generate a random number by simulating a dice roll
 ```
 //Syntax
@@ -575,7 +568,7 @@ Roll 6 1 Into=MyVar
 * MinSide: The minimum size on this dice, all numbers below this will not be returned
 * Into: Variable to receive the final Calculation
 
-## Schedule Event
+## Schedule Event / Schedule
 Trigger a codeblock on this level after a number of frames
 ```
 //Syntax
@@ -588,7 +581,7 @@ Schedule MyLabel 5
 * Label: The label name
 * Frames: The number of frames
 
-## Set Variable
+## Set Variable / Set
 Change the value of a variable
 ```
 //Syntax
@@ -614,7 +607,7 @@ Wait 5 ForFire
 * Frames: The number of frames
 * ForFire: If this command waits for the user to press fire
 
-## Yield On Level
+## Yield On Level / Yield
 Continue this codeblock after a number of frames, using level OnTimer
 ```
 //Syntax
@@ -631,7 +624,7 @@ Yield 5
 
 Commands for branching conditions and loops
 
-## Condition
+## Condition / If
 A standard IF statement
 ```
 //Syntax
@@ -643,7 +636,7 @@ If 5 > MyVar1 AND 1 < MyVar2
 
 * Conditions: A number of expressions such as X>5 separated by AND or OR
 
-## Else If
+## Else If / ElseIf
 An IF statmement that only runs if the previous IF was false
 ```
 //Syntax
@@ -666,7 +659,7 @@ Else
 ```
 
 
-## End Condition
+## End Condition / End
 Close the last open condition
 ```
 //Syntax
@@ -677,7 +670,7 @@ End
 ```
 
 
-## For Each Actor
+## For Each Actor / ForEachActor
 Execute a codeblock on each actor of type (or all actors)
 ```
 //Syntax
@@ -722,7 +715,7 @@ While 5 > MyVar1 AND 1 < MyVar2
 
 Commands that affect controls
 
-## Attack Controls
+## Attack Controls / AttackControls
 Change the attack button and autofire settings
 ```
 //Syntax
@@ -735,7 +728,7 @@ AttackControls Player1 !1
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
 * !Bits: The Bits for the attack control operation - !UDLR12345678XYSA
 
-## Boost Acceleration
+## Boost Acceleration / BoostAccel
 Boost a controlled actor's acceleration
 ```
 //Syntax
@@ -751,7 +744,7 @@ BoostAccel Player1 L=1 R=1 U=1 D=1
 * U: The Up setting
 * D: The Down setting
 
-## Boost
+## Boost / BoostSpeed
 Boost a controlled actor's top speed
 ```
 //Syntax
@@ -767,7 +760,7 @@ BoostSpeed Player1 L=1 R=1 U=1 D=1
 * U: The Up setting
 * D: The Down setting
 
-## Control Mode
+## Control Mode / ControlMode
 Change the number/type of active controllers
 ```
 //Syntax
@@ -779,7 +772,7 @@ ControlMode Joys_1
 
 * ControlMode: The control mode such as joys_1, joys_2
 
-## Jump Controls
+## Jump Controls / JumpControls
 Change the jump button and behavior settings
 ```
 //Syntax
@@ -792,7 +785,7 @@ JumpControls Player1 !U2
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
 * !Bits: The Bits for the jump control operation - !UDLR12345678JNFH
 
-## Strafe Controls
+## Strafe Controls / StrafeControls
 Change which buttons implement strafe
 ```
 //Syntax
@@ -810,7 +803,7 @@ StrafeControls Player1 !1
 
 Commands that affect data, such as loading and saving
 
-## Data Load
+## Data Load / Load
 Load variables from disk. Check Success variable for result
 ```
 //Syntax
@@ -823,7 +816,7 @@ Load MyLabel 5*5
 * Label: The label name
 * Expression: The expression such as X+5
 
-## Data Save
+## Data Save / Save
 Save variables to disk. Check Success variable for result
 ```
 //Syntax
@@ -836,7 +829,7 @@ Save MyLabel 5*5
 * Label: The label name
 * Expression: The expression such as X+5
 
-## String Clear
+## String Clear / StringClear
 Clear an entire string
 ```
 //Syntax
@@ -848,7 +841,7 @@ StringClear MyVariable
 
 * VarName: The variable name
 
-## String Replace
+## String Replace / StringSet
 Replace an entire string with another string
 ```
 //Syntax
@@ -861,7 +854,7 @@ StringSet MyVariable="Hello world"
 * VarName: The variable name
 * Expression: A string expression such as "Hello World"
 
-## String Set Character
+## String Set Character / StringSetChar
 Change any of the characters on a string (using ASCII codes)
 ```
 //Syntax
@@ -908,7 +901,7 @@ Print "Hello world" Middle 10
 * PanelSlot: The Panel slot such as Middle
 * Padding: The minimum amount of padding on this string
 
-## Speak Delay
+## Speak Delay / SpeakDelay
 Set how long it takes each character to be printed
 ```
 //Syntax
@@ -920,7 +913,7 @@ SpeakDelay 5*5
 
 * Expression: The expression such as X+5
 
-## Speak
+## Speak / Say
 Print a line of dialogue to the talkpad
 ```
 //Syntax
@@ -939,7 +932,7 @@ Say "Hello world" Frames=1 ForFire
 
 Commands that affect the resolution, screen and panels
 
-## Blink Time
+## Blink Time / BlinkTime
 Set the Blinking Time for RenderMode_Blink etc
 ```
 //Syntax
@@ -951,7 +944,7 @@ BlinkTime 5*5
 
 * Expression: The expression such as X+5
 
-## Camera Bounds
+## Camera Bounds / CameraBounds
 Change Left/Right/Up/Down bounds of the camera
 ```
 //Syntax
@@ -966,7 +959,7 @@ CameraBounds L=1 R=1 U=1 D=1
 * U: The Up setting
 * D: The Down setting
 
-## Camera Box
+## Camera Box / CameraBox
 Change the distance of the player from the camera center
 ```
 //Syntax
@@ -985,7 +978,7 @@ CameraBox L=1 R=1 U=1 D=1 LookL=1 LookR=1 LookU=1 LookD=1
 * LookU: The Look Up setting
 * LookD: The Look Down setting
 
-## Camera Follow
+## Camera Follow / CameraFollow
 Change how the camera follows the player
 ```
 //Syntax
@@ -1000,7 +993,7 @@ CameraFollow !UDLR Snap MaxCamera=1 Low
 * MaxCamera: The max camera speed
 * Smooth: The smoothing type None to Max
 
-## Camera Position
+## Camera Position / CameraPosition
 Change where the camera is
 ```
 //Syntax
@@ -1017,7 +1010,7 @@ CameraPosition X=1 Y=1 Center ResetMovement Warp Fast
 * Warp: Warp actors
 * Fast: Fast setting
 
-## Camera Scroll
+## Camera Scroll / ScrollSpeed
 Set how fast the camera auto scrolls in X and Y
 ```
 //Syntax
@@ -1031,7 +1024,7 @@ ScrollSpeed X=1 Y=1 ResetMovement
 * Y: The Y coordinate
 * ResetMovement: Resets Actor Movement to new type
 
-## Column Scroll
+## Column Scroll / ScrollColumn
 ADVANCED Mega Drive only. Requires Set Screen command to enable
 ```
 //Syntax
@@ -1045,7 +1038,7 @@ ScrollColumn 5*5 10 BG
 * Index: The index for this operation
 * BG: Use the background layer
 
-## Configure Screen
+## Configure Screen / Screen
 Set Y Resolution, refresh rate, screen wrap mode etc
 ```
 //Syntax
@@ -1063,7 +1056,7 @@ Screen Y=1 Height=1 Frames=1 AGASpriteWrap NoAGASpriteWrap ColumnScroll NoColumn
 * ColumnScroll: Enable Mega Drive column scroll
 * NoColumnScroll: Disable Mega Drive column scroll
 
-## Panel Bottom
+## Panel Bottom / PanelBottom
 Change the panel on bottom
 ```
 //Syntax
@@ -1075,7 +1068,7 @@ PanelBottom MyPanel
 
 * PanelBottom: The main full-screen panel
 
-## Panel Special
+## Panel Special / PanelSpecial
 Change the 32X panel OR Amiga Sprite Panel
 ```
 //Syntax
@@ -1087,7 +1080,7 @@ PanelSpecial MyPanel
 
 * Panel: The special panel
 
-## Panel Top
+## Panel Top / PanelTop
 Change the panel on top
 ```
 //Syntax
@@ -1118,7 +1111,7 @@ Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * ForFire: If this command waits for the user to press fire
 * NoLevelUnload: Keep level loaded in the background
 
-## Parallax Pointer
+## Parallax Pointer / ParallaxPointer
 Set the variable that controls parallax (default is Camera_X)
 ```
 //Syntax
@@ -1131,7 +1124,7 @@ ParallaxPointer MyXVar MyYVar
 * XVar: Variable to receive the X Calculation
 * YVar: Variable to receive the Y Calculation
 
-## Parallax Scroll
+## Parallax Scroll / ScrollParallax
 Manually set the offset of a slice of a parallax setup
 ```
 //Syntax
@@ -1161,7 +1154,7 @@ Talkpad MyPanel
 
 Commands for loading or affecting the current level
 
-## Asset Bundle
+## Asset Bundle / Bundle
 Load or unload an asset bundle (ADVANCED)
 ```
 //Syntax
@@ -1186,7 +1179,7 @@ Background MyBackground
 
 * Background: The background to load
 
-## Block Count
+## Block Count / CountBlock
 Count the number of blocks of a type in the level
 ```
 //Syntax
@@ -1199,7 +1192,7 @@ CountBlock MyBlock MyVariable
 * Block: The block to set
 * VarName: The variable name
 
-## Block Find
+## Block Find / FindBlock
 Find the next block of a type, updating block_x/block_y if any matches
 ```
 //Syntax
@@ -1211,7 +1204,7 @@ FindBlock MyBlock
 
 * Block: The block to set
 
-## Block Get by Pixel
+## Block Get by Pixel / GetBlockAtPixel
 Get the block on pixel coordinates location
 ```
 //Syntax
@@ -1226,7 +1219,7 @@ GetBlockAtPixel MyVariable X=1 Y=1 PixelPerfect
 * Y: The Y coordinate
 * PixelPerfect: Pixel Perfect block detection
 
-## Block Get
+## Block Get / GetBlock
 Get the block on tile coordinates location
 ```
 //Syntax
@@ -1240,7 +1233,7 @@ GetBlock MyVariable X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Block Set
+## Block Set / SetBlock
 Change the block in a specific location
 ```
 //Syntax
@@ -1254,7 +1247,7 @@ SetBlock MyBlock X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Block Spawn
+## Block Spawn / SpawnOnBlock
 Spawn an actor on a block
 ```
 //Syntax
@@ -1286,7 +1279,7 @@ Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * Background: The background to load
 * NoFadeIn: Prevent automatic fade in
 
-## Spawn Actor
+## Spawn Actor / Spawn
 Spawn an actor in the level
 ```
 //Syntax
@@ -1300,7 +1293,7 @@ Spawn MyActorType X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Teleport to
+## Teleport to / Teleport
 Teleport to a specific teleporter configured in any map
 ```
 //Syntax
@@ -1312,7 +1305,7 @@ Teleport TeleporterName
 
 * Teleport: Teleport the player to this teleporter
 
-## Tile Properties Get
+## Tile Properties Get / GetTileProperties
 Get the tile properties on tile coordinates location
 ```
 //Syntax
@@ -1326,7 +1319,7 @@ GetTileProperties MyVariable X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Tile Properties Set
+## Tile Properties Set / SetTileProperty
 Set the property of a tile
 ```
 //Syntax
@@ -1359,7 +1352,7 @@ Absolute MyVariable=5*5
 * VarName: The variable name
 * Expression: The expression such as X+5
 
-## Angle
+## Angle / Rotate
 Rotate a value by a direction, and put the resulting value into two expressions
 ```
 //Syntax
@@ -1389,7 +1382,7 @@ Atan2 MyVariable X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
-## Distance (Exact - Slow)
+## Distance (Exact - Slow) / DistanceExact
 Calculate the direct distance between two points
 ```
 //Syntax
@@ -1405,7 +1398,7 @@ DistanceExact MyVariable X1=1 Y1=1 X2=1 Y2=1
 * X2: The second X coordinate
 * Y2: The second Y coordinate
 
-## Distance (Manhattan - Fast)
+## Distance (Manhattan - Fast) / DistanceManhattan
 Calculate the manhattan distance between two points
 ```
 //Syntax
@@ -1421,7 +1414,7 @@ DistanceManhattan MyVariable X1=1 Y1=1 X2=1 Y2=1
 * X2: The second X coordinate
 * Y2: The second Y coordinate
 
-## Square Root
+## Square Root / SquareRoot
 Calculate the square root of an expression
 ```
 //Syntax
@@ -1439,7 +1432,7 @@ SquareRoot MyVariable=5*5
 
 Commands that allow for fades and palette manipulation
 
-## Color Read
+## Color Read / ReadColor
 Load the original color of a palette index into RED, GREEN, BLUE
 ```
 //Syntax
@@ -1451,7 +1444,7 @@ ReadColor 0
 
 * ColorIndex: The index on the palette
 
-## Color Reset
+## Color Reset / ResetColor
 Reset the color of a palette index to the original value
 ```
 //Syntax
@@ -1463,7 +1456,7 @@ ResetColor 0
 
 * ColorIndex: The index on the palette
 
-## Color Set
+## Color Set / SetColor
 Change the color of a palette index
 ```
 //Syntax
@@ -1477,7 +1470,7 @@ SetColor 0 #FF0000 Fast
 * Color: The color in #RRGGBB hex format
 * Fast: Fast setting
 
-## Color Write
+## Color Write / WriteColor
 Save a new color from RED, GREEN, BLUE into the palette
 ```
 //Syntax
@@ -1490,7 +1483,7 @@ WriteColor 0 Fast
 * ColorIndex: The index on the palette
 * Fast: Fast setting
 
-## Fade In
+## Fade In / FadeIn
 Fade the screen in from black
 ```
 //Syntax
@@ -1501,7 +1494,7 @@ FadeIn
 ```
 
 
-## Fade Out
+## Fade Out / FadeOut
 Fade the screen out to black
 ```
 //Syntax
@@ -1512,7 +1505,7 @@ FadeOut
 ```
 
 
-## Fade Time
+## Fade Time / FadeTime
 Set how many frames it takes to fade in/out a level
 ```
 //Syntax
@@ -1524,7 +1517,7 @@ FadeTime 5
 
 * Frames: The number of frames
 
-## Palette Read
+## Palette Read / PaletteRead
 Read a single color from a PNG into RED, GREEN and BLUE
 ```
 //Syntax
@@ -1537,7 +1530,7 @@ PaletteRead "MyFile.txt" 0
 * FileName: The relative file path
 * PaletteFrom: The source index of the palette operation
 
-## Palette Set
+## Palette Set / PaletteSet
 Set a range of colors from a PNG
 ```
 //Syntax
@@ -1552,7 +1545,7 @@ PaletteSet "MyFile.txt" 0 0 16
 * PaletteTo: The destination index of the palette operation
 * PaletteCount: The total number of colors to transfer
 
-## Palette Swap
+## Palette Swap / PaletteSwap
 Change the index of a color on all frames of an animation
 ```
 //Syntax
@@ -1611,7 +1604,7 @@ Constant MyVariable=5*5
 * VarName: The variable name
 * Expression: The expression such as X+5
 
-## Hardware Register
+## Hardware Register / HardwareRegister
 ADVANCED. Peek or poke the bare metal.
 ```
 //Syntax
