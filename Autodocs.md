@@ -103,39 +103,39 @@ wrap_screen_top|Wraps the actor around the top of the screen
 ## vm constants controlbits
 |Constant|Description|Value|
 |--------|-----------|-----|
-|Amiga_Fire1|BITTST for Amiga Fire 1 (CD32 Red)|4|
-|Amiga_Fire2|BITTST for Amiga Fire 2 (CD32 Blue)|5|
-|Amiga_Fire3|BITTST for Amiga Fire 3 (Not on CD32)|6|
-|CD32_Blue|BITTST for Amiga CD32 Blue|5|
-|CD32_Forward|BITTST for Amiga CD32 Forward|9|
-|CD32_Green|BITTST for Amiga CD32 Green|10|
-|CD32_Play|BITTST for Amiga CD32 Play|7|
-|CD32_Red|BITTST for Amiga CD32 Red|4|
-|CD32_Reverse|BITTST for Amiga CD32 Reverse|8|
-|CD32_Yellow|BITTST for Amiga CD32 Yellow|11|
-|Flag_AutoFire|BITTST for AutoFire Enabled|15|
-|Flag_LockMovement|BITTST for Lock Movement Enabled|14|
-|Joy_Down|BITTST for Joystick Down (all platforms)|1|
-|Joy_Left|BITTST for Joystick Left (all platforms)|2|
-|Joy_Right|BITTST for Joystick Right (all platforms)|3|
-|Joy_Up|BITTST for Joystick Up (all platforms)|0|
+|Amiga_Fire1|BTST for Amiga Fire 1 (CD32 Red)|4|
+|Amiga_Fire2|BTST for Amiga Fire 2 (CD32 Blue)|5|
+|Amiga_Fire3|BTST for Amiga Fire 3 (Not on CD32)|6|
+|CD32_Blue|BTST for Amiga CD32 Blue|5|
+|CD32_Forward|BTST for Amiga CD32 Forward|9|
+|CD32_Green|BTST for Amiga CD32 Green|10|
+|CD32_Play|BTST for Amiga CD32 Play|7|
+|CD32_Red|BTST for Amiga CD32 Red|4|
+|CD32_Reverse|BTST for Amiga CD32 Reverse|8|
+|CD32_Yellow|BTST for Amiga CD32 Yellow|11|
+|Flag_AutoFire|BTST for AutoFire Enabled|15|
+|Flag_LockMovement|BTST for Lock Movement Enabled|14|
+|Joy_Down|BTST for Joystick Down (all platforms)|1|
+|Joy_Left|BTST for Joystick Left (all platforms)|2|
+|Joy_Right|BTST for Joystick Right (all platforms)|3|
+|Joy_Up|BTST for Joystick Up (all platforms)|0|
 |Mask_TrueButtons|Bit mask for actual buttons (not directions)|0x0ff0|
-|MegaDrive_A|BITTST for Mega Drive A|6|
-|MegaDrive_B|BITTST for Mega Drive B|4|
-|MegaDrive_C|BITTST for Mega Drive C|5|
-|MegaDrive_Mode|BITTST for Mega Drive Mode|11|
-|MegaDrive_Start|BITTST for Mega Drive Start|7|
-|MegaDrive_X|BITTST for Mega Drive X|10|
-|MegaDrive_Y|BITTST for Mega Drive Y|9|
-|MegaDrive_Z|BITTST for Mega Drive Z|8|
-|NeoGeo_A|BITTST for NeoGeo A|4|
-|NeoGeo_B|BITTST for NeoGeo B|5|
-|NeoGeo_C|BITTST for NeoGeo C|6|
-|NeoGeo_D|BITTST for NeoGeo D|7|
-|NeoGeo_Select|BITTST for NeoGeo Select|9|
-|NeoGeo_Start|BITTST for NeoGeo Start|8|
-|Pico_Pen|BITTST for Sega Pico Pen|7|
-|Pico_Red|BITTST for Sega Pico Red|4|
+|MegaDrive_A|BTST for Mega Drive A|6|
+|MegaDrive_B|BTST for Mega Drive B|4|
+|MegaDrive_C|BTST for Mega Drive C|5|
+|MegaDrive_Mode|BTST for Mega Drive Mode|11|
+|MegaDrive_Start|BTST for Mega Drive Start|7|
+|MegaDrive_X|BTST for Mega Drive X|10|
+|MegaDrive_Y|BTST for Mega Drive Y|9|
+|MegaDrive_Z|BTST for Mega Drive Z|8|
+|NeoGeo_A|BTST for NeoGeo A|4|
+|NeoGeo_B|BTST for NeoGeo B|5|
+|NeoGeo_C|BTST for NeoGeo C|6|
+|NeoGeo_D|BTST for NeoGeo D|7|
+|NeoGeo_Select|BTST for NeoGeo Select|9|
+|NeoGeo_Start|BTST for NeoGeo Start|8|
+|Pico_Pen|BTST for Sega Pico Pen|7|
+|Pico_Red|BTST for Sega Pico Red|4|
 ## vm constants hardware
 |Constant|Description|Value|
 |--------|-----------|-----|
