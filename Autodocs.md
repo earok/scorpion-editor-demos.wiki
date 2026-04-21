@@ -340,7 +340,7 @@ Also valid for player_, projectile_ and new_
 |actor_yspeed|Y speed|
 |actor_z|Z-Order|
 ## Control Variables
-Also valid for player, projectile, new and control0 etc
+Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |Variable|Description|
 |--------|-----------|
 |Control1_X|X-Axis control|
