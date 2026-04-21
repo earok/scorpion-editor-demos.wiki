@@ -366,14 +366,15 @@ MusicVol 5*5
 Load and play a song
 ```
 //Syntax
-Music Music MusicPos
+Music Music MusicPos=Expression Cache
 
 //Example
-Music MySong 16
+Music MySong MusicPos=1 Cache
 ```
 
 * Music: The song
-* MusicPos: The position in the song (Amiga only)
+* MusicPos: The position to start the music from (Protracker)
+* Cache: Preload from cache
 
 ## Play CD Music / MusicCD
 Play or stop CD music (or ADPCM-B on NeoGeo)
@@ -760,6 +761,19 @@ BoostSpeed Player1 L=1 R=1 U=1 D=1
 * U: The Up setting
 * D: The Down setting
 
+## Brake Controls / BrakeControls
+Change which buttons implement brake (driving)
+```
+//Syntax
+BrakeControls PlayerId !Bits
+
+//Example
+BrakeControls Player1 !U2
+```
+
+* PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
+* !Bits: The Bits for the drive control operation - !UDLR12345678JNFH
+
 ## Control Mode / ControlMode
 Change the number/type of active controllers
 ```
@@ -771,6 +785,19 @@ ControlMode Joys_1
 ```
 
 * ControlMode: The control mode such as joys_1, joys_2
+
+## Drive Controls / DriveControls
+Change which buttons implement accelerate (driving)
+```
+//Syntax
+DriveControls PlayerId !Bits
+
+//Example
+DriveControls Player1 !U2
+```
+
+* PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
+* !Bits: The Bits for the drive control operation - !UDLR12345678JNFH
 
 ## Jump Controls / JumpControls
 Change the jump button and behavior settings
@@ -1060,46 +1087,49 @@ Screen Y=1 Height=1 Frames=1 AGASpriteWrap NoAGASpriteWrap ColumnScroll NoColumn
 Change the panel on bottom
 ```
 //Syntax
-PanelBottom PanelBottom
+PanelBottom PanelBottom Cache
 
 //Example
-PanelBottom MyPanel
+PanelBottom MyPanel Cache
 ```
 
 * PanelBottom: The main full-screen panel
+* Cache: Preload from cache
 
 ## Panel Special / PanelSpecial
 Change the 32X panel OR Amiga Sprite Panel
 ```
 //Syntax
-PanelSpecial PanelSpecial
+PanelSpecial PanelSpecial Cache
 
 //Example
-PanelSpecial MyPanel
+PanelSpecial MyPanel Cache
 ```
 
 * Panel: The special panel
+* Cache: Preload from cache
 
 ## Panel Top / PanelTop
 Change the panel on top
 ```
 //Syntax
-PanelTop PanelTop
+PanelTop PanelTop Cache
 
 //Example
-PanelTop MyPanel
+PanelTop MyPanel Cache
 ```
 
 * PanelTop: The main full-screen panel
+* Cache: Preload from cache
 
 ## Panel
 Change the panel on the main display
 ```
 //Syntax
-Panel Panel Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom=Expression Frames=Expression ForFire NoLevelUnload
+Panel Panel Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom=Expression Frames=Expression ForFire NoLevelUnload Cache
 
 //Example
-Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel Frames=1 ForFire NoLevelUnload
+Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel Frames=1 ForFire NoLevelUnload Cache
 ```
 
 * Panel: The main full-screen panel
@@ -1110,6 +1140,7 @@ Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * Frames: The number of frames
 * ForFire: If this command waits for the user to press fire
 * NoLevelUnload: Keep level loaded in the background
+* Cache: Preload from cache
 
 ## Parallax Pointer / ParallaxPointer
 Set the variable that controls parallax (default is Camera_X)
@@ -1141,13 +1172,14 @@ ScrollParallax 5*5 Y=1
 Set the talkpad, needed for Say command
 ```
 //Syntax
-Talkpad Panel
+Talkpad Panel Cache
 
 //Example
-Talkpad MyPanel
+Talkpad MyPanel Cache
 ```
 
 * Panel: The main full-screen panel
+* Cache: Preload from cache
 
 
 # Level
@@ -1158,26 +1190,28 @@ Commands for loading or affecting the current level
 Load or unload an asset bundle (ADVANCED)
 ```
 //Syntax
-Bundle True/False Expression
+Bundle True/False Expression Cache
 
 //Example
-Bundle False 5*5
+Bundle False 5*5 Cache
 ```
 
 * True/False: Only True or False accepted (defaults to True)
 * Expression: The expression such as X+5
+* Cache: Preload from cache
 
 ## Background
 Replace the current background with another one
 ```
 //Syntax
-Background Background
+Background Background Cache
 
 //Example
-Background MyBackground
+Background MyBackground Cache
 ```
 
 * Background: The background to load
+* Cache: Preload from cache
 
 ## Block Count / CountBlock
 Count the number of blocks of a type in the level
@@ -1265,10 +1299,10 @@ SpawnOnBlock MyActorType X=1 Y=1
 Load and run a new level
 ```
 //Syntax
-Level Level Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom=Expression Background=Expression NoFadeIn
+Level Level Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom=Expression Background=Expression NoFadeIn Cache
 
 //Example
-Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel PanelBackground=MyBottomPanel NoFadeIn
+Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel PanelBackground=MyBottomPanel NoFadeIn Cache
 ```
 
 * Level: The Level to load
@@ -1278,6 +1312,7 @@ Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * PanelBottom: The bottom panel to load
 * Background: The background to load
 * NoFadeIn: Prevent automatic fade in
+* Cache: Preload from cache
 
 ## Spawn Actor / Spawn
 Spawn an actor in the level

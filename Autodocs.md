@@ -339,6 +339,29 @@ Also valid for player_, projectile_ and new_
 |actor_yfacing|-1=Up 0=Middle 1=Down|
 |actor_yspeed|Y speed|
 |actor_z|Z-Order|
+## Control Variables
+Also valid for player, projectile, new and control0 etc
+|Variable|Description|
+|--------|-----------|
+|Control1_X|X-Axis control|
+|Control1_Y|Y-Axis control|
+|Control1Fire|Fire button state|
+|Control1Jump|Jump button state|
+|Control1JumpControls|Jump button configuration|
+|Control1AttackControls|Attack button configuration|
+|Control1BoostLeft|Boost speed left|
+|Control1BoostRight|Boost speed right|
+|Control1BoostUp|Boost speed up|
+|Control1BoostDown|Boost speed down|
+|Control1BoostLeftAccel|Boost left accel|
+|Control1BoostRightAccel|Boost right accel|
+|Control1BoostDownAccel|Boost down accel|
+|Control1BoostUpAccel|Boost up accel|
+|Control1_MouseX|Mouse X Position|
+|Control1_MouseY|Mouse Y Position|
+|Control1_Buttons|Raw (held down) buttons. Use with BTST to check individual buttons.|
+|Control1_HitButtons|Raw hit (just pressed) buttons. Use with BTST to check individual buttons.|
+|Control1StrafeControls|Strafe button configuration|
 ## General Variables
 |Variable|Description|
 |--------|-----------|
@@ -366,10 +389,12 @@ Also valid for player_, projectile_ and new_
 |Camera_BoxRight|The right of the camera box. The larger this is, the further the player can move without causing a scroll|
 |Camera_BoxUp|The top of the camera box. The larger this is, the further the player can move without causing a scroll|
 |Camera_Follow|GET or SET the camera follow state|
-|Camera_X|GET or SET the current X position of the camera|
+|Camera_X|The current X position of the camera (Left edge of screen)|
+|Camera_X3D|The X offset for pseudo 3D setups (left/right), such as roads|
 |Camera_XMax|GET the maximum X position of the camera. Defaults to level width|
 |Camera_XMin|GET the minimum X position of the camera. Defaults to 0|
-|Camera_Y|GET or SET the current Y position of the camera|
+|Camera_Y|The current Y position of the camera (Top edge of screen)|
+|Camera_Y3D|The Y offset for pseudo 3D setups (forward/back), such as roads|
 |Camera_YMax|GET the maximum Y position of the camera. Defaults to level height|
 |Camera_YMin|GET the minimum Y position of the camera. Defaults to 0|
 |CameraTargetX|The target X offset of the camera.|
@@ -397,6 +422,7 @@ Also valid for player_, projectile_ and new_
 |IsAGA|Is this game running on an AGA machine? May be useful for conditionals allowing access to AGA exclusive content|
 |IsFloppy|Compiled for trackdisk|
 |IsNTSC|Is this game running on an NTSC machine?|
+|IsometricScale|For racing car controllers, isometric scale determines how much of an effect Y has|
 |KeyboardRawCode|The raw keycode of a key press (AMIGA)|
 |Level|GET or SET the currently loaded level|
 |Loaded|If the load operation was successful|
@@ -459,6 +485,8 @@ Also valid for player_, projectile_ and new_
 |Talkpad_TextDelay|GET or SET the number of frames|
 |Teleport|SET to a named teleport in a level to teleport there. Will work across multiple levels|
 |Tile_Properties|GET the tile properties underneath Block_X and Block_Y|
+|VanishingPointX|X Position of the floor vanishing point|
+|VanishingPointY|Y Position of the floor vanishing point|
 |Wait|SET to make Scorpion pause for VALUE number of frames|
 |Warn_Frameskip|Set this to true if you want the screen to flash whenever it drops below 50/60 hz|
 |Water_Y|The Y position of the Water Level|
