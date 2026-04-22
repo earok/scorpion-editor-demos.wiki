@@ -4,7 +4,9 @@
 
 Recycling is a broad and complicated topic, but is very important both for performance and for logic.
 
-Essentially, it controls when actors are "active" (actively moving, colliding, animating and performing logic) versus "dormant" (waiting invisibly and passively on the map for the camera to get close to them).
+In order to prevent a level with a lot of actors from overwhelming the CPU, actors can be “recycled” back into a frozen state once they’re too far from the camera to be rendered. These actors can be restored once the camera returns to their part of the level.
+
+Actors are either "active" (actively moving, colliding, animating and performing logic) or "dormant" (waiting invisibly and passively on the map for the camera to get close to them).
 
 Actors that are active are slower and more memory consuming than actors that are dormant, which is why the maximum amounts of each can be set separately. Without recycling, actors that are on the far side of a massive level will be consuming CPU processes even when the player has no way to see or interact with them.
 
@@ -60,7 +62,7 @@ Scorpion will pick a recycling mode for you based on the other settings of the a
 
 ## Never 
 
-The recycling system is completely turned off. This is only recommended for players and UI elements.
+The recycling system is completely turned off, allowing an actor to move far from the camera and still be active. This is only recommended for players and UI elements.
 
 Actors set to never recycle can still be recycled if they're destroyed and Recycle after Destroy is set.
 
