@@ -1295,6 +1295,23 @@ SpawnOnBlock MyActorType X=1 Y=1
 * X: The X coordinate
 * Y: The Y coordinate
 
+## Copy / LevelCopy
+Duplicate a rectangular area of the level
+```
+//Syntax
+LevelCopy Width=Expression Height=Expression X1=Expression Y1=Expression X2=Expression Y2=Expression
+
+//Example
+LevelCopy Width=1 Height=1 X1=1 Y1=1 X2=1 Y2=1
+```
+
+* Width: The box width
+* Height: The box height
+* X1: The first X coordinate
+* Y1: The first Y coordinate
+* X2: The second X coordinate
+* Y2: The second Y coordinate
+
 ## Level
 Load and run a new level
 ```
