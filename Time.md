@@ -24,7 +24,7 @@ In most cases you won't need to manually tweak values such as acceleration and t
 
 2. You ideally need to keep the Logical FPS at this for the duration of the project. Changing the Logical FPS half way through production will mean the flow of time is different and you may need to change all actor speeds, accelerations and animation delays to make the game work as before.
 
-3. You can then set the Output FPS to whatever you wish so long as it's equal to Logical FPS. If your Logical FPS is 50, a character will take identical amount of time to cross the level from left to right on Output FPS of both 50 and 60.
+3. You can then set the Output FPS to whatever you wish so long as it's equal to Logical FPS or higher. If your Logical FPS is 50, a character will take identical amount of time to cross the level from left to right on Output FPS of both 50 and 60.
 
 Remember:
 - Logical FPS is the FPS the logic runs at. So if an animation is set to a delay of 50, and the logical FPS is 50, that animation will take exactly one second.
