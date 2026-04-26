@@ -22,7 +22,7 @@ In most cases you won't need to manually tweak values such as acceleration and t
 
 1. You need to set the logic speed to the lowest FPS you intend to support, or even lower. The reason for this is frame rate scaling only scales upwards. For example, one logical frame can scale up to two logical frames (30HZ->60HZ) but a logical frame cannot be divided in half going the opposite direction.
 
-2. You ideally need to keep the logic speed at this for the duration of the project. Changing the logic speed will mean the flow of time is different and you may need to change all actor speed, acceleration and animation timing values to make the ggame work as before.
+2. You ideally need to keep the logic speed at this for the duration of the project. Changing the logic speed half way through production will mean the flow of time is different and you may need to change all actor speeds, accelerations and animation delays to make the game work as before.
 
 3. You can then set the Output FPS to whatever you wish so long as it's equal to Logical FPS. If your Logical FPS is 50, a character will take identical amount of time to cross the level from left to right on Output FPS of both 50 and 60.
 
