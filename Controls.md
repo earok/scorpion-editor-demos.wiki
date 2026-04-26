@@ -12,6 +12,8 @@ NeoGeo should support four players though in practice it's rare for NeoGeo hardw
 
 The default joystick for each system is supported. Amiga supports one-three button sticks alongside the CD32 pad, Mega Drive supports three and six button pads, NeoGeo supports the regular four button pads.
 
+Note that the third button an Amiga pad has no counterpart on the CD32 pad (first and second map to Red and Blue respectively), if you implement support for three button pads you may want to consider selecting a button on the CD32 pad like Green or Play to have the same function.
+
 ## Extra Button Pads (CD32 and Mega Drive)
 
 Because CD32 buttons occur a fair bit of overhead, and Mega Drive six button pads occur a little more overhead, by default these buttons are ignored. You can opt to read those extra buttons anyway on the Project tab.
@@ -27,6 +29,8 @@ Keyboard is only supported on Amiga currently, and can only be configured throug
 Currently, mouse support is only on Amiga, though Mega Drive support will come in future. You'll want to have at least two controls configured on the project tab. The attack command in actors will trigger from the left mouse button.
 
 ## Multitaps
+
+All platforms support two players by default, but multitap devices and special hardware can increase that.
 
 ### Amiga Parallel Port adapter
 
