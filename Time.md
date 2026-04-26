@@ -20,9 +20,9 @@ If you intend to release your game at different frame rates, you may want to con
 
 In most cases you won't need to manually tweak values such as acceleration and top speed for the game to feel the same speed across all platforms, NTSC players may find the game more fluid but not more difficult than the PAL build. But there are a few rules you need to follow to take advantage of this effectively.
 
-1. You need to set the logic speed to the lowest FPS you intend to support, or even lower. The reason for this is frame rate scaling only scales upwards. For example, one logical frame can scale up to two logical frames (30HZ->60HZ) but a logical frame cannot be divided in half going the opposite direction.
+1. You need to set the Logical FPS to the lowest FPS you intend to support, or even lower. The reason for this is frame rate scaling only scales upwards. For example, one logical frame can scale up to two logical frames (30HZ->60HZ) but a logical frame cannot be divided in half going the opposite direction.
 
-2. You ideally need to keep the logic speed at this for the duration of the project. Changing the logic speed half way through production will mean the flow of time is different and you may need to change all actor speeds, accelerations and animation delays to make the game work as before.
+2. You ideally need to keep the Logical FPS at this for the duration of the project. Changing the Logical FPS half way through production will mean the flow of time is different and you may need to change all actor speeds, accelerations and animation delays to make the game work as before.
 
 3. You can then set the Output FPS to whatever you wish so long as it's equal to Logical FPS. If your Logical FPS is 50, a character will take identical amount of time to cross the level from left to right on Output FPS of both 50 and 60.
 
@@ -30,9 +30,9 @@ Remember:
 - Logical FPS is the FPS the logic runs at. So if an animation is set to a delay of 50, and the logical FPS is 50, that animation will take exactly one second.
 - Output FPS is the expected refresh rate of the target platform.
 
-The Virtual Logical FPS modes add further options for ensuring that speed remains constant through platforms by making it so that all numbers are rounded by whole numbers rather than fractions. (Example: 5 PAL frames will cleanly round to 6 NTSC frames, but 4 PAL frames will only round to 4.8, which rounds down to 4 in the animation system).
+The Virtual Logical FPS modes add further options for ensuring that speed remains constant through platforms by making it so that all numbers are rounded by whole numbers rather than fractions. (Example: 5 PAL frames will cleanly round to 6 NTSC frames, but 4 PAL frames will only round to 4.8, which rounds down to 4 in the animation system. These two additional modes add options that ensure that all scaling is clean from only whole number multiplication).
 
-The 10HZ virtual FPS will scale to 30, 50HZ and 60HZ without any rounding issues, and the 5HZ virtual FPS will also scale to 25HZ.
+The 10HZ virtual FPS will scale to 30HZ, 50HZ and 60HZ without any times being rounded, and the 5HZ virtual FPS will also scale to 25HZ.
 
 # Wait
 
