@@ -1181,6 +1181,33 @@ Talkpad MyPanel Cache
 * Panel: The main full-screen panel
 * Cache: Preload from cache
 
+## Window Close / WindowClose
+Close a window panel
+```
+//Syntax
+WindowClose PanelWindow
+
+//Example
+WindowClose MyPanel
+```
+
+* Window: The window panel
+
+## Window Open / Window
+Open a window panel
+```
+//Syntax
+Window PanelWindow X=Expression Y=Expression Cache
+
+//Example
+Window MyPanel X=1 Y=1 Cache
+```
+
+* Window: The window panel
+* X: The X coordinate
+* Y: The Y coordinate
+* Cache: Preload from cache
+
 
 # Level
 

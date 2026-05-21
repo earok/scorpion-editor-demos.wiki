@@ -101,16 +101,29 @@ Multiple disk support will come in future, but for now:
 
 No, it's an all or nothing feature enforced at the hardware level.
 
-### Some of my four color sprites seem to be missing
+### I'm seeing fewer sprites than I expect,
 
-Unfortunately Scorpion is constrained by the hard-coded sprite order of the Amiga, which is
+Go through this list in order:
 
-* 7-8 (bottom, farthest in the background)
-* 5-6
-* 3-4
-* 1-2 (top, closest in the foreground)
+1. Turn off smooth scrolling *if* the game only scrolls vertically, or has no scrolling at all. That alone should allow all sprite channels even on 320 wide screens.
+2. If you can't do that, reduce your screen size to less than 320 wide. The first two steps are the only way to ensure that all eight sprite channels can be used.
+3. Account for the width of the sprite. A sprite that's 17 pixels wide will use double the channels of a 16 pixel wide sprite for example.
+4. Use only 16 color sprites. While 16 color sprites burn up at least two channels (so you can have 4 at most), they don't have ordering issues of 4 color sprites.
+5. If you have to use 4 color sprites (so you can have 8) and can have every sprite as the same set of colors, use "Channel_8_1" (7+8 uses 1-6 if needed) in order to allow Scorpion to sort sprites into whatever order is in the game.
+6. Finally, if you have to use 4 color sprites but have a different set of colors for each pair, make sure the Z order of the actors match the hard coded Amiga sprite screen order. Use this table for suggested Z orders.
 
-You may need to adjust your Z order so, for example, your four color sprites that use channels 7-8 have the lowest Z value.
+| Channels | Recommended Z | Notes                                                                       |
+| -------- | ------------- | --------------------------------------------------------------------------- |
+| 1-2      | 3000          | Closest to the foreground                                                   |
+| 3-4      | 2000          | Front-midground                                                             |
+| 5-6      | 1000          | Back-midground                                                              |
+| 6-7      | 0             | Background. Decrease to -1000 if you want this to appear behind the tileset |
+
+### The sprites are not ordered like I expect. For example I have some sprites set as Z >= 1000 so these should be in front of everything, and some set as Z <= -1000 so these should be behind the background.
+
+Read the above and make sure that, if you're using four color sprites, all of them honor the hard coded Amiga order. 
+
+Once that's done, you should be able to have a mix of background and foreground four color sprites.
 
 ## Panels
 
