@@ -117,7 +117,7 @@ Go through this list in order:
 | 1-2      | 3000          | Closest to the foreground                                                   |
 | 3-4      | 2000          | Front-midground                                                             |
 | 5-6      | 1000          | Back-midground                                                              |
-| 6-7      | 0             | Background. Decrease to -1000 if you want this to appear behind the tileset |
+| 7-8      | 0             | Background. Decrease to -1000 if you want this to appear behind the tileset |
 
 ### The sprites are not ordered like I expect. For example I have some sprites set as Z >= 1000 so these should be in front of everything, and some set as Z <= -1000 so these should be behind the background.
 
