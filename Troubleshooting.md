@@ -101,7 +101,7 @@ Multiple disk support will come in future, but for now:
 
 No, it's an all or nothing feature enforced at the hardware level.
 
-### I'm seeing fewer sprites than I expect,
+### I'm seeing fewer sprites than I expect
 
 Go through this list in order:
 
