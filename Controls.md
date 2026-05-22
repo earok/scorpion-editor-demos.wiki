@@ -6,6 +6,8 @@ In order to save Codeblocks memory, you'll want the number of controllers set to
 
 NeoGeo should support four players though in practice it's rare for NeoGeo hardware to implement this.
 
+You also need to set the control scheme you want in codeblocks using the ControlMode command in order to ensure, for example, the parallel port or Octodapter is selected.
+
 # Supported Devices
 
 ## Joystick
@@ -36,9 +38,13 @@ All platforms support two players by default, but multitap devices and special h
 
 The Amiga Parallel Port adapter (used by games such as 'Dynablaster') supports two joysticks, alongside the two the Amiga can already support for a maximum of four players.
 
+The Amiga Parallel Port adapter can be emulated in WinUAE by selecting options for Emulated Parallel Port adapter in the control tab.
+
 ### Amiga Octodapter
 
 The Amiga Octodapter supports up to ten joysticks, alongside the two that the Amiga already supports for a maximum of twelve players.
+
+As of writing (23rd May 2026), the Octodapter is not supported in WinUAE, so there's no way to emulate a ten player game. A real Octodapter is needed.
 
 ### Mega Drive Sega Multitap
 
