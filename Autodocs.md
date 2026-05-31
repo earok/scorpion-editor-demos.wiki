@@ -418,6 +418,7 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |Green|The palette green value|
 |Handle_Collision|Whether a tile collision is handled after a custom collision event|
 |HighColor|24 Bit on AGA Amiga. Highlight/Shadow on Mega Drive.|
+|HorizonX|Center X position of the horizon|
 |HurtTag|The tag of the most recently triggered hurt box|
 |IsAGA|Is this game running on an AGA machine? May be useful for conditionals allowing access to AGA exclusive content|
 |IsFloppy|Compiled for trackdisk|
@@ -447,6 +448,8 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |MusicMask|The mask reserved for music|
 |MusicPos|SET to skip to a specific pattern in a song|
 |MusicVol|GET the music volume level (0-256)|
+|Neo_BG_SpriteBudget|Budget for background sprites (behind the tileset)|
+|Neo_FG_SpriteBudget|Budget for foreground sprites (in front of the foreground tileset)|
 |NewValue|Special data register|
 |Option|The currently selected option in a menu panel|
 |OptionMoveCooldown|Number of frames before the selected option will change if joystick is held down.|
@@ -485,8 +488,6 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |Talkpad_TextDelay|GET or SET the number of frames|
 |Teleport|SET to a named teleport in a level to teleport there. Will work across multiple levels|
 |Tile_Properties|GET the tile properties underneath Block_X and Block_Y|
-|VanishingPointX|X Position of the floor vanishing point|
-|VanishingPointY|Y Position of the floor vanishing point|
 |Wait|SET to make Scorpion pause for VALUE number of frames|
 |Warn_Frameskip|Set this to true if you want the screen to flash whenever it drops below 50/60 hz|
 |Water_Y|The Y position of the Water Level|

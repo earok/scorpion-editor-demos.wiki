@@ -136,14 +136,14 @@ ActorPush 5 X=1 Y=1 ResetMovement Decay
 * ResetMovement: Resets Actor Movement to new type
 * Decay: Smoothly decays push
 
-## Render Clearing / ActorNoClear
+## Render Clearing / ActorClear
 Enable or disable clearing of an actor's render
 ```
 //Syntax
-ActorNoClear True/False
+ActorClear True/False
 
 //Example
-ActorNoClear False
+ActorClear False
 ```
 
 * True/False: Only True or False accepted (defaults to True)

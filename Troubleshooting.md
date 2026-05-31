@@ -17,7 +17,7 @@ Broadly speaking there are two solutions for this:
 
 ### I have more than 256 actors and I need more!
 
-The 256 actor limitation is *only* for actors spawned from the tileset. For actors that are only spawned in code (or spawned from Tiled templates), simply delete the Tile ID in the actor tab to make more room.
+The 256 actor limitation is *only* for actors spawned from the tileset. For actors that are only spawned in code, simply delete the Tile ID in the actor tab to make more room for actors that need to be spawned from the tileset.
 
 ## Blocks
 
@@ -36,6 +36,14 @@ This is going to go up over time as more and more of Scorpion's internal logic i
 ### Why does the result of a calculation seem wrong?
 
 Check the [Expressions](./Expressions) page for details about the quirks of the expressions engine
+
+## Controls
+
+### My game has controls other than just a single player joystick (for example, a mouse, or three players). Why isn't this working?
+
+Check that you've run the control_mode command in the first line of the startup codeblock to exactly set the control mode you expect. Scorpion may try to guess this from your actor configuration but may not get it right (especially if you're attempting to do something very custom eg move players 3 or 4 from keyboard or move an actor with the mouse in codegblocks).
+
+Also check that the number of controllers on the tab is set correctly. Amiga Mouse especially requires two controllers set as it defaults to the usual mouse port of 1 (opposite to the usual joystick port of 2).
 
 ## Crashes and glitches
 
@@ -79,6 +87,23 @@ Excluding AGA 24 bit color, all supported platforms will have slightly off color
 # Amiga
 
 ## Crashes and glitches
+
+### Why am I getting fragmentation errors?
+
+Broadly speaking a fragmentation error happens when there's enough total RAM on the Amiga to load the content, but memory is not sorted in a way that it can all fit. 
+
+Like a box filled with other boxes where there are many small gaps that when combined could fit more boxes, but each of them is too small to fit anything more. So the solution is the same here - completely empty the box and reload it from scratch.
+
+This model completely unloads a level and clears memory in order to have minimal fragmenttation.
+
+```
+Level none
+Set cacheenabled=false //Optional, the cache can be disabled if fragmentation issues are particularly problematic
+GoSub freemem_hard //Clears everything including the cache. Use "freemem" if you still want the cache for faster reloading.
+//Load all asset bundles here
+//Finally, load the level. For performance reasons it's best to load everything together like this, but there's no reason why you can't load music and panels separately
+Level mymap Music=mymusic PanelTop=mytoppanel PanelBottom=mybottompanel
+```
 
 ### Why did my game Guru?
 
