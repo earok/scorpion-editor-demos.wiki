@@ -96,10 +96,12 @@ wrap_screen_top|Wraps the actor around the top of the screen
 |audiodriver_na|No audio driver|0|
 |audiodriver_ptplayer|PTPlayer Amiga audio driver|1|
 |audiodriver_xgm|Mega Drive XGM audio driver|3|
-|Trigger_CancelSound0|Cancel priority/channel 0 sfx|0|
-|Trigger_CancelSound1|Cancel priority/channel 1 sfx|-1|
-|Trigger_CancelSound2|Cancel priority/channel 2 sfx|-2|
-|Trigger_CancelSound3|Cancel priority/channel 3 sfx|-3|
+|Trigger_CancelSound0|Cancel priority/channel 0 sfx|-1|
+|Trigger_CancelSound1|Cancel priority/channel 1 sfx|-2|
+|Trigger_CancelSound2|Cancel priority/channel 2 sfx|-3|
+|Trigger_CancelSound3|Cancel priority/channel 3 sfx|-4|
+|Trigger_CancelSound4|Cancel priority/channel 4 sfx|-5|
+|Trigger_CancelSound5|Cancel priority/channel 5 sfx|-6|
 ## vm constants controlbits
 |Constant|Description|Value|
 |--------|-----------|-----|
@@ -461,6 +463,7 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |Panel_Talkpad|GET or SET the currently loaded talkpad panel|
 |Panel_Top|GET or SET the currently loaded top panel|
 |pico_pagenumber|The page number on a Sega Pico system|
+|PredrawHandler|Set this to a codeblock you want to run after logic but before rendering|
 |Processor|Which Processor is attached?|
 |RecycleDistance|How far away from the spawn area do actors begin to be recycled?|
 |Red|The palette red value|

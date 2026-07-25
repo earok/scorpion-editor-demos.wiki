@@ -12,6 +12,7 @@ ActorAnimation Animation Frame=Expression Loop AutoFlip
 
 //Example
 ActorAnimation MyAnimation Frame=1 Loop AutoFlip
+
 ```
 
 * Animation: The animation to play
@@ -27,6 +28,7 @@ ActorCameraFollow
 
 //Example
 ActorCameraFollow
+
 ```
 
 
@@ -38,6 +40,7 @@ ActorSpawnChild ActorType
 
 //Example
 ActorSpawnChild MyActorType
+
 ```
 
 * ActorType: The type of actor
@@ -50,6 +53,7 @@ ActorDirection Direction
 
 //Example
 ActorDirection look_downright
+
 ```
 
 * Direction: Set direction eg look_left, move_right, stop_moving
@@ -62,6 +66,7 @@ ActorFreeze True/False
 
 //Example
 ActorFreeze False
+
 ```
 
 * True/False: Only True or False accepted (defaults to True)
@@ -74,6 +79,7 @@ ActorLookAt X=Expression Y=Expression
 
 //Example
 ActorLookAt X=1 Y=1
+
 ```
 
 * X: The X coordinate
@@ -87,6 +93,7 @@ ActorMelee X=Expression Y=Expression Width=Expression Height=Expression
 
 //Example
 ActorMelee X=1 Y=1 Width=1 Height=1
+
 ```
 
 * X: The X coordinate
@@ -102,6 +109,7 @@ ActorOrigin X=Expression Y=Expression
 
 //Example
 ActorOrigin X=1 Y=1
+
 ```
 
 * X: The X coordinate
@@ -115,6 +123,7 @@ ActorPosition X=Expression Y=Expression
 
 //Example
 ActorPosition X=1 Y=1
+
 ```
 
 * X: The X coordinate
@@ -128,6 +137,7 @@ ActorPush Frames X=Expression Y=Expression ResetMovement Decay
 
 //Example
 ActorPush 5 X=1 Y=1 ResetMovement Decay
+
 ```
 
 * Frames: The number of frames
@@ -144,6 +154,7 @@ ActorClear True/False
 
 //Example
 ActorClear False
+
 ```
 
 * True/False: Only True or False accepted (defaults to True)
@@ -156,6 +167,7 @@ ActorRenderMode RenderMode
 
 //Example
 ActorRenderMode RenderMode_Off
+
 ```
 
 * RenderMode: The RenderMode such as rendermode_default, rendermode_off etc
@@ -168,6 +180,7 @@ ActorResetTimer
 
 //Example
 ActorResetTimer
+
 ```
 
 
@@ -179,6 +192,7 @@ ActorScheduleEvent Label Frames=Expression
 
 //Example
 ActorScheduleEvent MyLabel Frames=1
+
 ```
 
 * Label: The label name
@@ -192,6 +206,7 @@ ActorSeparate ActorClass UseX UseY
 
 //Example
 ActorSeparate Player UseX UseY
+
 ```
 
 * ActorClass: The class of actor
@@ -206,6 +221,7 @@ ActorAsNew SetAsNew
 
 //Example
 ActorAsNew Parent
+
 ```
 
 * SetAsNew: Set new actor to either SELF or SELF's parent
@@ -218,6 +234,7 @@ ActorSelectPlayer=Expression
 
 //Example
 ActorSelectPlayer=5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -230,6 +247,7 @@ ActorController=Expression
 
 //Example
 ActorController=5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -242,6 +260,7 @@ ActorShoot ActorType ShootDirType
 
 //Example
 ActorShoot MyActorType aim_at_player
+
 ```
 
 * ActorType: The type of actor
@@ -255,6 +274,7 @@ ActorSpeed X=Expression Y=Expression Angle=Expression
 
 //Example
 ActorSpeed X=1 Y=1 Angle=180
+
 ```
 
 * X: The X coordinate
@@ -269,6 +289,7 @@ ActorType ActorType ResetMovement ResetAnimation
 
 //Example
 ActorType MyActorType ResetMovement ResetAnimation
+
 ```
 
 * ActorType: The type of actor
@@ -283,6 +304,7 @@ ActorYield Frames
 
 //Example
 ActorYield 5
+
 ```
 
 * Frames: The number of frames
@@ -295,6 +317,7 @@ ActorZ Z
 
 //Example
 ActorZ 0
+
 ```
 
 * Z: The Z position
@@ -312,6 +335,7 @@ MusicAutoFade Expression
 
 //Example
 MusicAutoFade 5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -324,6 +348,7 @@ MusicPause
 
 //Example
 MusicPause
+
 ```
 
 
@@ -335,6 +360,7 @@ MusicPos MusicPos
 
 //Example
 MusicPos 16
+
 ```
 
 * MusicPos: The position in the song (Amiga only)
@@ -347,6 +373,7 @@ MusicResume
 
 //Example
 MusicResume
+
 ```
 
 
@@ -358,6 +385,7 @@ MusicVol Expression
 
 //Example
 MusicVol 5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -370,6 +398,7 @@ Music Music MusicPos=Expression Cache
 
 //Example
 Music MySong MusicPos=1 Cache
+
 ```
 
 * Music: The song
@@ -384,6 +413,7 @@ MusicCD Music
 
 //Example
 MusicCD MySong
+
 ```
 
 * Music: The song
@@ -396,6 +426,7 @@ MusicChannels Expression !Bits
 
 //Example
 MusicChannels 5*5 !1234
+
 ```
 
 * Expression: The expression such as X+5
@@ -409,6 +440,7 @@ SoundVol Expression
 
 //Example
 SoundVol 5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -421,6 +453,7 @@ Sound Sound Period=Expression Volume=Expression
 
 //Example
 Sound MySound Period=Period_C Volume=128
+
 ```
 
 * Sound: The sound clip
@@ -440,6 +473,7 @@ Advanced AdvancedCommand
 
 //Example
 Advanced MusicResume
+
 ```
 
 * AdvancedCommand: The Advanced Command code
@@ -456,6 +490,7 @@ Execute="Expression"
 
 //Example
 Execute="Hello world"
+
 ```
 
 * Expression: A string expression such as "Hello World"
@@ -468,6 +503,7 @@ GoSub Label
 
 //Example
 GoSub MyLabel
+
 ```
 
 * Label: The label name
@@ -480,6 +516,7 @@ Goto Label
 
 //Example
 Goto MyLabel
+
 ```
 
 * Label: The label name
@@ -492,6 +529,7 @@ Inline Label
 
 //Example
 Inline MyLabel
+
 ```
 
 * Label: The label name
@@ -504,6 +542,7 @@ Label Label
 
 //Example
 Label MyLabel
+
 ```
 
 * Label: The label name
@@ -516,6 +555,7 @@ PopStack VarName
 
 //Example
 PopStack MyVariable
+
 ```
 
 * VarName: The variable name
@@ -528,6 +568,7 @@ PushStack Expression
 
 //Example
 PushStack 5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -540,6 +581,7 @@ Quit="Expression"
 
 //Example
 Quit="Hello world"
+
 ```
 
 * Expression: A string expression such as "Hello World"
@@ -552,6 +594,7 @@ Return
 
 //Example
 Return
+
 ```
 
 
@@ -563,6 +606,7 @@ Roll Sides MinSide=Expression Into=VarName
 
 //Example
 Roll 6 1 Into=MyVar
+
 ```
 
 * Sides: The number of sides on this dice
@@ -577,6 +621,7 @@ Schedule Label Frames
 
 //Example
 Schedule MyLabel 5
+
 ```
 
 * Label: The label name
@@ -590,6 +635,7 @@ Set VarName=Expression
 
 //Example
 Set MyVariable=5*5
+
 ```
 
 * VarName: The variable name
@@ -603,6 +649,7 @@ Wait Frames ForFire
 
 //Example
 Wait 5 ForFire
+
 ```
 
 * Frames: The number of frames
@@ -616,6 +663,7 @@ Yield Frames
 
 //Example
 Yield 5
+
 ```
 
 * Frames: The number of frames
@@ -633,6 +681,7 @@ If Conditions
 
 //Example
 If 5 > MyVar1 AND 1 < MyVar2
+
 ```
 
 * Conditions: A number of expressions such as X>5 separated by AND or OR
@@ -645,6 +694,7 @@ ElseIf Conditions
 
 //Example
 ElseIf 5 > MyVar1 AND 1 < MyVar2
+
 ```
 
 * Conditions: A number of expressions such as X>5 separated by AND or OR
@@ -657,6 +707,7 @@ Else
 
 //Example
 Else
+
 ```
 
 
@@ -668,6 +719,7 @@ End
 
 //Example
 End
+
 ```
 
 
@@ -679,6 +731,7 @@ ForEachActor Conditions Goto Label
 
 //Example
 ForEachActor 5 > MyVar1 AND 1 < MyVar2 MyLabel
+
 ```
 
 * Conditions: A number of expressions such as X>5 separated by AND or OR
@@ -692,6 +745,7 @@ For VarName From Expression To=Expression Step=Expression
 
 //Example
 For MyVariableFrom 5 10 1
+
 ```
 
 * VarName: The variable name
@@ -707,6 +761,7 @@ While Conditions
 
 //Example
 While 5 > MyVar1 AND 1 < MyVar2
+
 ```
 
 * Conditions: A number of expressions such as X>5 separated by AND or OR
@@ -724,6 +779,7 @@ AttackControls PlayerId !Bits
 
 //Example
 AttackControls Player1 !1
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -737,6 +793,7 @@ BoostAccel PlayerId L=Expression R=Expression U=Expression D=Expression
 
 //Example
 BoostAccel Player1 L=1 R=1 U=1 D=1
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -753,6 +810,7 @@ BoostSpeed PlayerId L=Expression R=Expression U=Expression D=Expression
 
 //Example
 BoostSpeed Player1 L=1 R=1 U=1 D=1
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -769,6 +827,7 @@ BrakeControls PlayerId !Bits
 
 //Example
 BrakeControls Player1 !U2
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -782,6 +841,7 @@ ControlMode ControlMode
 
 //Example
 ControlMode Joys_1
+
 ```
 
 * ControlMode: The control mode such as joys_1, joys_2
@@ -794,6 +854,7 @@ DriveControls PlayerId !Bits
 
 //Example
 DriveControls Player1 !U2
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -807,6 +868,7 @@ JumpControls PlayerId !Bits
 
 //Example
 JumpControls Player1 !U2
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -820,6 +882,7 @@ StrafeControls PlayerId !Bits
 
 //Example
 StrafeControls Player1 !1
+
 ```
 
 * PlayerId: The player Id such as Player1/2/3/4 or just Player for the current active Player
@@ -838,6 +901,7 @@ Load Label Expression
 
 //Example
 Load MyLabel 5*5
+
 ```
 
 * Label: The label name
@@ -851,6 +915,7 @@ Save Label Expression
 
 //Example
 Save MyLabel 5*5
+
 ```
 
 * Label: The label name
@@ -864,6 +929,7 @@ StringClear VarName
 
 //Example
 StringClear MyVariable
+
 ```
 
 * VarName: The variable name
@@ -876,6 +942,7 @@ StringSet VarName="Expression"
 
 //Example
 StringSet MyVariable="Hello world"
+
 ```
 
 * VarName: The variable name
@@ -889,6 +956,7 @@ StringSetChar VarName[Index]=Expression
 
 //Example
 StringSetChar MyVariable[10]=5*5
+
 ```
 
 * VarName: The variable name
@@ -908,6 +976,7 @@ Choice "Expression" Label Conditions
 
 //Example
 Choice "Hello world" MyLabel 5 > MyVar1 AND 1 < MyVar2
+
 ```
 
 * Expression: A string expression such as "Hello World"
@@ -922,6 +991,7 @@ Print "Expression" PanelSlot Padding=Expression
 
 //Example
 Print "Hello world" Middle 10
+
 ```
 
 * Expression: A string expression such as "Hello World"
@@ -936,6 +1006,7 @@ SpeakDelay Expression
 
 //Example
 SpeakDelay 5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -948,6 +1019,7 @@ Say "Expression" Frames=Expression ForFire
 
 //Example
 Say "Hello world" Frames=1 ForFire
+
 ```
 
 * Expression: A string expression such as "Hello World"
@@ -967,6 +1039,7 @@ BlinkTime Expression
 
 //Example
 BlinkTime 5*5
+
 ```
 
 * Expression: The expression such as X+5
@@ -979,6 +1052,7 @@ CameraBounds L=Expression R=Expression U=Expression D=Expression
 
 //Example
 CameraBounds L=1 R=1 U=1 D=1
+
 ```
 
 * L: The Left setting
@@ -994,6 +1068,7 @@ CameraBox L=Expression R=Expression U=Expression D=Expression LookL=Expression L
 
 //Example
 CameraBox L=1 R=1 U=1 D=1 LookL=1 LookR=1 LookU=1 LookD=1
+
 ```
 
 * L: The Left setting
@@ -1013,6 +1088,7 @@ CameraFollow !Bits Snap MaxCamera=Expression Smooth
 
 //Example
 CameraFollow !UDLR Snap MaxCamera=1 Low
+
 ```
 
 * !Bits: The Bits for the camera follow operation - !LRUDCS
@@ -1028,6 +1104,7 @@ CameraPosition X=Expression Y=Expression Center ResetMovement Warp Fast
 
 //Example
 CameraPosition X=1 Y=1 Center ResetMovement Warp Fast
+
 ```
 
 * X: The X coordinate
@@ -1045,6 +1122,7 @@ ScrollSpeed X=Expression Y=Expression ResetMovement
 
 //Example
 ScrollSpeed X=1 Y=1 ResetMovement
+
 ```
 
 * X: The X coordinate
@@ -1059,6 +1137,7 @@ ScrollColumn Expression Index=Expression BG
 
 //Example
 ScrollColumn 5*5 10 BG
+
 ```
 
 * Expression: The expression such as X+5
@@ -1073,6 +1152,7 @@ Screen Y=Expression Height=Expression Frames=Expression AGASpriteWrap NoAGASprit
 
 //Example
 Screen Y=1 Height=1 Frames=1 AGASpriteWrap NoAGASpriteWrap ColumnScroll NoColumnScroll
+
 ```
 
 * Y: The Y coordinate
@@ -1091,6 +1171,7 @@ PanelBottom PanelBottom Cache
 
 //Example
 PanelBottom MyPanel Cache
+
 ```
 
 * PanelBottom: The main full-screen panel
@@ -1104,6 +1185,7 @@ PanelSpecial PanelSpecial Cache
 
 //Example
 PanelSpecial MyPanel Cache
+
 ```
 
 * Panel: The special panel
@@ -1117,6 +1199,7 @@ PanelTop PanelTop Cache
 
 //Example
 PanelTop MyPanel Cache
+
 ```
 
 * PanelTop: The main full-screen panel
@@ -1130,6 +1213,7 @@ Panel Panel Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom
 
 //Example
 Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel Frames=1 ForFire NoLevelUnload Cache
+
 ```
 
 * Panel: The main full-screen panel
@@ -1150,6 +1234,7 @@ ParallaxPointer XVar=VarName YVar=VarName
 
 //Example
 ParallaxPointer MyXVar MyYVar
+
 ```
 
 * XVar: Variable to receive the X Calculation
@@ -1163,6 +1248,7 @@ ScrollParallax Expression Y=Expression
 
 //Example
 ScrollParallax 5*5 Y=1
+
 ```
 
 * Expression: The expression such as X+5
@@ -1176,6 +1262,7 @@ Talkpad Panel Cache
 
 //Example
 Talkpad MyPanel Cache
+
 ```
 
 * Panel: The main full-screen panel
@@ -1189,6 +1276,7 @@ WindowClose PanelWindow
 
 //Example
 WindowClose MyPanel
+
 ```
 
 * Window: The window panel
@@ -1201,6 +1289,7 @@ Window PanelWindow X=Expression Y=Expression Cache
 
 //Example
 Window MyPanel X=1 Y=1 Cache
+
 ```
 
 * Window: The window panel
@@ -1221,6 +1310,7 @@ Bundle True/False Expression Cache
 
 //Example
 Bundle False 5*5 Cache
+
 ```
 
 * True/False: Only True or False accepted (defaults to True)
@@ -1235,6 +1325,7 @@ Background Background Cache
 
 //Example
 Background MyBackground Cache
+
 ```
 
 * Background: The background to load
@@ -1248,6 +1339,7 @@ CountBlock Block VarName
 
 //Example
 CountBlock MyBlock MyVariable
+
 ```
 
 * Block: The block to set
@@ -1261,6 +1353,7 @@ FindBlock Block
 
 //Example
 FindBlock MyBlock
+
 ```
 
 * Block: The block to set
@@ -1273,6 +1366,7 @@ GetBlockAtPixel VarName X=Expression Y=Expression PixelPerfect
 
 //Example
 GetBlockAtPixel MyVariable X=1 Y=1 PixelPerfect
+
 ```
 
 * VarName: The variable name
@@ -1288,6 +1382,7 @@ GetBlock VarName X=Expression Y=Expression
 
 //Example
 GetBlock MyVariable X=1 Y=1
+
 ```
 
 * VarName: The variable name
@@ -1302,6 +1397,7 @@ SetBlock Block X=Expression Y=Expression
 
 //Example
 SetBlock MyBlock X=1 Y=1
+
 ```
 
 * Block: The block to set
@@ -1316,6 +1412,7 @@ SpawnOnBlock ActorType X=Expression Y=Expression
 
 //Example
 SpawnOnBlock MyActorType X=1 Y=1
+
 ```
 
 * ActorType: The type of actor
@@ -1330,6 +1427,7 @@ LevelCopy Width=Expression Height=Expression X1=Expression Y1=Expression X2=Expr
 
 //Example
 LevelCopy Width=1 Height=1 X1=1 Y1=1 X2=1 Y2=1
+
 ```
 
 * Width: The box width
@@ -1347,6 +1445,7 @@ Level Level Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom
 
 //Example
 Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel PanelBackground=MyBottomPanel NoFadeIn Cache
+
 ```
 
 * Level: The Level to load
@@ -1366,6 +1465,7 @@ Spawn ActorType X=Expression Y=Expression
 
 //Example
 Spawn MyActorType X=1 Y=1
+
 ```
 
 * ActorType: The type of actor
@@ -1380,6 +1480,7 @@ Teleport Teleport
 
 //Example
 Teleport TeleporterName
+
 ```
 
 * Teleport: Teleport the player to this teleporter
@@ -1392,6 +1493,7 @@ GetTileProperties VarName X=Expression Y=Expression
 
 //Example
 GetTileProperties MyVariable X=1 Y=1
+
 ```
 
 * VarName: The variable name
@@ -1406,6 +1508,7 @@ SetTileProperty True/False TileProperty X=Expression Y=Expression
 
 //Example
 SetTileProperty False Solid X=1 Y=1
+
 ```
 
 * True/False: Only True or False accepted (defaults to True)
@@ -1426,6 +1529,7 @@ Absolute VarName=Expression
 
 //Example
 Absolute MyVariable=5*5
+
 ```
 
 * VarName: The variable name
@@ -1439,6 +1543,7 @@ Rotate Expression X=Expression Y=Expression XVar=VarName YVar=VarName
 
 //Example
 Rotate 5*5 X=1 Y=1 MyXVar MyYVar
+
 ```
 
 * Expression: The expression such as X+5
@@ -1455,6 +1560,7 @@ Atan2 VarName X=Expression Y=Expression
 
 //Example
 Atan2 MyVariable X=1 Y=1
+
 ```
 
 * VarName: The variable name
@@ -1469,6 +1575,7 @@ DistanceExact VarName X1=Expression Y1=Expression X2=Expression Y2=Expression
 
 //Example
 DistanceExact MyVariable X1=1 Y1=1 X2=1 Y2=1
+
 ```
 
 * VarName: The variable name
@@ -1485,6 +1592,7 @@ DistanceManhattan VarName X1=Expression Y1=Expression X2=Expression Y2=Expressio
 
 //Example
 DistanceManhattan MyVariable X1=1 Y1=1 X2=1 Y2=1
+
 ```
 
 * VarName: The variable name
@@ -1501,6 +1609,7 @@ SquareRoot VarName=Expression
 
 //Example
 SquareRoot MyVariable=5*5
+
 ```
 
 * VarName: The variable name
@@ -1519,6 +1628,7 @@ ReadColor ColorIndex
 
 //Example
 ReadColor 0
+
 ```
 
 * ColorIndex: The index on the palette
@@ -1531,6 +1641,7 @@ ResetColor ColorIndex
 
 //Example
 ResetColor 0
+
 ```
 
 * ColorIndex: The index on the palette
@@ -1543,6 +1654,7 @@ SetColor ColorIndex Color Fast
 
 //Example
 SetColor 0 #FF0000 Fast
+
 ```
 
 * ColorIndex: The index on the palette
@@ -1557,6 +1669,7 @@ WriteColor ColorIndex Fast
 
 //Example
 WriteColor 0 Fast
+
 ```
 
 * ColorIndex: The index on the palette
@@ -1570,6 +1683,7 @@ FadeIn
 
 //Example
 FadeIn
+
 ```
 
 
@@ -1581,6 +1695,7 @@ FadeOut
 
 //Example
 FadeOut
+
 ```
 
 
@@ -1592,6 +1707,7 @@ FadeTime Frames
 
 //Example
 FadeTime 5
+
 ```
 
 * Frames: The number of frames
@@ -1604,6 +1720,7 @@ PaletteRead "FileName" PaletteFrom
 
 //Example
 PaletteRead "MyFile.txt" 0
+
 ```
 
 * FileName: The relative file path
@@ -1617,6 +1734,7 @@ PaletteSet "FileName" PaletteFrom PaletteTo PaletteCount
 
 //Example
 PaletteSet "MyFile.txt" 0 0 16
+
 ```
 
 * FileName: The relative file path
@@ -1632,6 +1750,7 @@ PaletteSwap Animation Expression Expression
 
 //Example
 PaletteSwap MyAnimation 0 0
+
 ```
 
 * Animation: The animation to play
@@ -1651,6 +1770,7 @@ Alias VarName=Expression
 
 //Example
 Alias MyVariable=5*5
+
 ```
 
 * VarName: The variable name
@@ -1664,6 +1784,7 @@ Array Size VarName[Index]
 
 //Example
 Array Word MyVariable[10]
+
 ```
 
 * Size: The variable size in Byte/Word/Long/Fraction
@@ -1678,6 +1799,7 @@ Constant VarName=Expression
 
 //Example
 Constant MyVariable=5*5
+
 ```
 
 * VarName: The variable name
@@ -1691,6 +1813,7 @@ HardwareRegister Size VarName=Expression
 
 //Example
 HardwareRegister Word MyVariable=5*5
+
 ```
 
 * Size: The variable size in Byte/Word/Long/Fraction
@@ -1705,6 +1828,7 @@ LookupTable Size VarName "FileName"
 
 //Example
 LookupTable Word MyVariable "MyFile.txt"
+
 ```
 
 * Size: The variable size in Byte/Word/Long/Fraction
@@ -1719,6 +1843,7 @@ String VarName="Expression"
 
 //Example
 String MyVariable="Hello world"
+
 ```
 
 * VarName: The variable name
@@ -1732,6 +1857,7 @@ Variable Size VarName=Expression
 
 //Example
 Variable Word MyVariable=5*5
+
 ```
 
 * Size: The variable size in Byte/Word/Long/Fraction
