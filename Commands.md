@@ -8,10 +8,10 @@ Identical commands available for Projectile, Player and New.
 Trigger an animation on the entity
 ```
 //Syntax
-ActorAnimation Animation Frame=Expression Loop AutoFlip
+ActorAnimation Animation Frame=Expression Loop AutoFlip NoRestart
 
 //Example
-ActorAnimation MyAnimation Frame=1 Loop AutoFlip
+ActorAnimation MyAnimation Frame=1 Loop AutoFlip NoRestart
 
 ```
 
@@ -19,6 +19,7 @@ ActorAnimation MyAnimation Frame=1 Loop AutoFlip
 * Frame: The first frame
 * Loop: Loop until cancelled
 * AutoFlip: Try to flip the animation left/right automatically if needed
+* NoRestart: Don't restart if the animation is already playing
 
 ## Camera Follow / ActorCameraFollow
 Force the camera to follow this specific actor
@@ -1456,6 +1457,22 @@ Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * Background: The background to load
 * NoFadeIn: Prevent automatic fade in
 * Cache: Preload from cache
+
+## Redraw / LevelRedraw
+Redraw a rectangular area of the level in place
+```
+//Syntax
+LevelRedraw Width=Expression Height=Expression X=Expression Y=Expression
+
+//Example
+LevelRedraw Width=1 Height=1 X=1 Y=1
+
+```
+
+* Width: The box width
+* Height: The box height
+* X: The X coordinate
+* Y: The Y coordinate
 
 ## Spawn Actor / Spawn
 Spawn an actor in the level

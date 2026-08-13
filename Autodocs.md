@@ -495,3 +495,43 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |Warn_Frameskip|Set this to true if you want the screen to flash whenever it drops below 50/60 hz|
 |Water_Y|The Y position of the Water Level|
 |YRes|GET or SET the Y Resolution of the main game area. 256 is max|
+# Properties
+|Property|Platform|Notes|
+|--------|--------|-----|
+|author|all|The author of this game Currently only for WHDLoad|
+|copyright_month|all|Three letter month such as JAN or SEP, used in the Mega Drive copyright string.|
+|copyright_year|all|Four digit year of release. Used in the Mega Drive copyright string, the NeoSD header and the Neo Geo MAME entry.|
+|description|all|A longer description of the game. At present only the Neo Geo MAME entry uses it.|
+|experiment_ignore_actor_configuration_errors|all|Set true to skip the sanity checks on actors, such as a platformer actor whose collision box starts below the ground line.|
+|experiment_show_internal_codeblocks|all|Set true to list Scorpion's own standard library codeblocks in the code editor. They are hidden normally because changing them can break the engine.|
+|project_name|all|The name of the game. Written into the Mega Drive ROM header and used as the name of the save file.|
+|project_name_international|all|Overseas title for the Mega Drive ROM header. Leave blank to reuse project_name.|
+|publisher|all|Who published the game. The Mega Drive copyright string only keeps the first four characters.|
+|version|all|Version number reported by the WHDLoad slave. Amiga only.|
+|atlas_compression|amiga_all|Atlas packing setting, it's difficult to quantify the amount of saving but feel free to experiment with this value to see if memory usage goes up or down. Zero turns atlas packing off.|
+|experiment_allow_any_size_panel_gap|amiga_all|Set true to use a custom panel gap size, overriding Scorpion's bare minimum. If the gap is too low, graphical corruption will result.|
+|experiment_buffer_count|amiga_all|Number of screen buffers the engine allocates, where two means double buffering. Only 1 or 2 buffers currently supported|
+|experiment_disable_double_copperlist|amiga_all|Set true to build without a double buffered copper list. Saves memory at a high risk of graphical corruption when loading or unloading panels.|
+|experiment_exceed_max_map_size|amiga_all|Set true to skip the check on level width and height. Levels past the limit may not display properly.|
+|tightly_pack_graphics|amiga_all|Lets exported graphics overlap bytes that already exist in the bundle, which saves chip memory but makes compiling slower and introduces a slight risk of graphical glitches.|
+|experiment_allow_any_size_panel|megadrive|Set true to skip the panel height checks that normally cap panels at 224 lines on NTSC and 240 on PAL.|
+|experiment_allow_no_audio_driver|megadrive|Set true to allow compiling with the sound driver set to None, which can result in instability.|
+|normal_sprite_single_dma_transfer|megadrive|Turn on for better performance. Turn off for smaller ROM size.|
+|retro_animator_single_dma_transfer|megadrive|Highly recommended to be left off in order to allow RetroAnimator patterns to be shared between animations.|
+|sega_revision|megadrive|Two digit revision that follows the serial number in the ROM header.|
+|sega_serial_number|megadrive|Eight digit serial for the ROM header. A hash of the project name is used when this is blank.|
+|sega_software_type|megadrive|Two letter software type from the Sega spec, GM being a game. Written to the front of the serial number in the ROM header.|
+|sega_system|megadrive|Console name written to the start of the ROM header. Change it only for hardware that expects something else, such as SEGA 32X or SEGA PICO.|
+|sega_system|megadrive_32x|Console name written to the start of the ROM header. Change it only for hardware that expects something else, such as SEGA 32X or SEGA PICO.|
+|experiment_ignore_memory_usage_error|megadrive_or_neogeo|Set true to carry on building when accounted RAM goes over 44KB. The game may run out of memory.|
+|neogeo_genre|neogeo|Genre shown in the NeoSD menu. One of Other, Action, BeatEmUp, Sports, Driving, Platformer, Mahjong, Shooter, Quiz, Fighting or Puzzle.|
+|neogeo_ngh_hex|neogeo|NGH number in hex, which is how the BIOS tells one cart from another. Falls back to 5345 when blank, so pick something unused for a hardware release.|
+|neogeo_single_voice_rom|neogeo|Use a single VROM for both ADPCM-A samples and ADPCM-B music. Turning this off allows for more samples to be stored at the cost of additional publishing complexity and manufacture cost.|
+|loopbuffer|neogeo_cd|Seconds of silence added to the end of each CD music track so the loop is not cut short.|
+|pregap|neogeo_cd|Seconds of pregap written before the first audio track in the cue sheet.|
+|sega_system|pico|Console name written to the start of the ROM header. Change it only for hardware that expects something else, such as SEGA 32X or SEGA PICO.|
+|chip_mem_size|whdload_13|Chip memory the WHDLoad slave asks for, in hex. $100000 is one megabyte. WHDLoad will never request more ChipRAM than this so even if a user has a lot of ChipRAM, it may crash with out of memory if you don't request enough.|
+|fast_mem_size|whdload_13|Fast memory the WHDLoad slave asks for, in hex. $0 asks for none. WHDLoad will never request more FastRAM than this so even if a user has a lot of FastRAM, it may crash with out of memory if you don't request enough.|
+|chip_mem_size|whdload_31|Chip memory the WHDLoad slave asks for, in hex. $100000 is one megabyte. WHDLoad will never request more ChipRAM than this so even if a user has a lot of ChipRAM, it may crash with out of memory if you don't request enough.|
+|fast_mem_size|whdload_31|Fast memory the WHDLoad slave asks for, in hex. $0 asks for none. WHDLoad will never request more FastRAM than this so even if a user has a lot of FastRAM, it may crash with out of memory if you don't request enough.|
+
