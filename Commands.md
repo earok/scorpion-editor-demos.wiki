@@ -1870,15 +1870,16 @@ String MyVariable="Hello world"
 A changeable number. Value field contains the default value.
 ```
 //Syntax
-Variable Size VarName=Expression
+Variable Size VarName=Expression Reset
 
 //Example
-Variable Word MyVariable=5*5
+Variable Word MyVariable=5*5 Reset
 
 ```
 
 * Size: The variable size in Byte/Word/Long/Fraction
 * VarName: The variable name
 * Expression: The expression such as X+5
+* Reset: Also set the variable back to this value whenever this line is reached
 
 
