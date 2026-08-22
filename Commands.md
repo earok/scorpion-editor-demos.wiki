@@ -72,6 +72,19 @@ ActorFreeze False
 
 * True/False: Only True or False accepted (defaults to True)
 
+## Load From Var / ActorLoadFromVar
+Set this entity from a pointer held in a long sized variable
+```
+//Syntax
+ActorLoadFromVar VarName
+
+//Example
+ActorLoadFromVar MyVariable
+
+```
+
+* VarName: The variable name
+
 ## Look At Point / ActorLookAt
 Look towards a specific point on the level
 ```
@@ -184,6 +197,19 @@ ActorResetTimer
 
 ```
 
+
+## Save To Var / ActorSaveToVar
+Save this entity's pointer into a long sized variable
+```
+//Syntax
+ActorSaveToVar VarName
+
+//Example
+ActorSaveToVar MyVariable
+
+```
+
+* VarName: The variable name
 
 ## Schedule Event / ActorScheduleEvent
 Trigger a codeblock on this entity after a number of frames
