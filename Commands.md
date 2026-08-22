@@ -1464,6 +1464,22 @@ LevelCopy Width=1 Height=1 X1=1 Y1=1 X2=1 Y2=1
 * X2: The second X coordinate
 * Y2: The second Y coordinate
 
+## Decal
+Paint a single animation frame into the level
+```
+//Syntax
+Decal Animation X=Expression Y=Expression Frame=Expression
+
+//Example
+Decal MyAnimation X=1 Y=1 Frame=1
+
+```
+
+* Animation: The animation to play
+* X: The X coordinate
+* Y: The Y coordinate
+* Frame: The first frame
+
 ## Level
 Load and run a new level
 ```
