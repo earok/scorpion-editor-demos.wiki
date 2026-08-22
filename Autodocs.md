@@ -513,7 +513,7 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |author|all|The author of this game Currently only for WHDLoad|
 |copyright_month|all|Three letter month such as JAN or SEP, used in the Mega Drive copyright string.|
 |copyright_year|all|Four digit year of release. Used in the Mega Drive copyright string, the NeoSD header and the Neo Geo MAME entry.|
-|decals|all|How many decals the Level->Decal command may paint into the level in a single frame, up to 254. Zero disables decals entirely and costs no memory. Going over the limit is a kill screen. Only Amiga paints decals at present.|
+|decals|all|How many decals the Level->Decal command may paint into the level in a single frame, up to 254. Zero disables decals entirely and costs no memory. Going over the limit is a kill screen. Amiga and Mega Drive paint decals, NeoGeo does not yet.|
 |description|all|A longer description of the game. At present only the Neo Geo MAME entry uses it.|
 |experiment_ignore_actor_configuration_errors|all|Set true to skip the sanity checks on actors, such as a platformer actor whose collision box starts below the ground line.|
 |experiment_show_internal_codeblocks|all|Set true to list Scorpion's own standard library codeblocks in the code editor. They are hidden normally because changing them can break the engine.|
