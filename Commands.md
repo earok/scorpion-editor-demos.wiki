@@ -700,6 +700,18 @@ Yield 5
 
 Commands for branching conditions and loops
 
+## Break
+Immediately exit the enclosing For or While loop
+```
+//Syntax
+Break
+
+//Example
+Break
+
+```
+
+
 ## Condition / If
 A standard IF statement
 ```
@@ -712,6 +724,18 @@ If 5 > MyVar1 AND 1 < MyVar2
 ```
 
 * Conditions: A number of expressions such as X>5 separated by AND or OR
+
+## Continue
+Immediately start the next iteration of the enclosing For or While loop
+```
+//Syntax
+Continue
+
+//Example
+Continue
+
+```
+
 
 ## Else If / ElseIf
 An IF statmement that only runs if the previous IF was false
