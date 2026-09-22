@@ -424,13 +424,13 @@ Load and play a song
 Music Music MusicPos=Expression Cache
 
 //Example
-Music MySong MusicPos=1 Cache
+Music MySong MusicPos=1 cache
 
 ```
 
 * Music: The song
 * MusicPos: The position to start the music from (Protracker)
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Play CD Music / MusicCD
 Play or stop CD music (or ADPCM-B on NeoGeo)
@@ -1221,12 +1221,12 @@ Change the panel on bottom
 PanelBottom PanelBottom Cache
 
 //Example
-PanelBottom MyPanel Cache
+PanelBottom MyPanel cache
 
 ```
 
 * PanelBottom: The main full-screen panel
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Panel Special / PanelSpecial
 Change the 32X panel OR Amiga Sprite Panel
@@ -1235,12 +1235,12 @@ Change the 32X panel OR Amiga Sprite Panel
 PanelSpecial PanelSpecial Cache
 
 //Example
-PanelSpecial MyPanel Cache
+PanelSpecial MyPanel cache
 
 ```
 
 * Panel: The special panel
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Panel Top / PanelTop
 Change the panel on top
@@ -1249,12 +1249,12 @@ Change the panel on top
 PanelTop PanelTop Cache
 
 //Example
-PanelTop MyPanel Cache
+PanelTop MyPanel cache
 
 ```
 
 * PanelTop: The main full-screen panel
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Panel
 Change the panel on the main display
@@ -1263,7 +1263,7 @@ Change the panel on the main display
 Panel Panel Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom=Expression Frames=Expression ForFire NoLevelUnload Cache
 
 //Example
-Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel Frames=1 ForFire NoLevelUnload Cache
+Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel Frames=1 ForFire NoLevelUnload cache
 
 ```
 
@@ -1275,7 +1275,7 @@ Panel MyPanel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * Frames: The number of frames
 * ForFire: If this command waits for the user to press fire
 * NoLevelUnload: Keep level loaded in the background
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Parallax Pointer / ParallaxPointer
 Set the variable that controls parallax (default is Camera_X)
@@ -1312,12 +1312,12 @@ Set the talkpad, needed for Say command
 Talkpad Panel Cache
 
 //Example
-Talkpad MyPanel Cache
+Talkpad MyPanel cache
 
 ```
 
 * Panel: The main full-screen panel
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Window Close / WindowClose
 Close a window panel
@@ -1339,14 +1339,14 @@ Open a window panel
 Window PanelWindow X=Expression Y=Expression Cache
 
 //Example
-Window MyPanel X=1 Y=1 Cache
+Window MyPanel X=1 Y=1 cache
 
 ```
 
 * Window: The window panel
 * X: The X coordinate
 * Y: The Y coordinate
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 
 # Level
@@ -1360,13 +1360,13 @@ Load or unload an asset bundle (ADVANCED)
 Bundle True/False Expression Cache
 
 //Example
-Bundle False 5*5 Cache
+Bundle False 5*5 cache
 
 ```
 
 * True/False: Only True or False accepted (defaults to True)
 * Expression: The expression such as X+5
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Background
 Replace the current background with another one
@@ -1375,12 +1375,12 @@ Replace the current background with another one
 Background Background Cache
 
 //Example
-Background MyBackground Cache
+Background MyBackground cache
 
 ```
 
 * Background: The background to load
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Block Count / CountBlock
 Count the number of blocks of a type in the level
@@ -1511,7 +1511,7 @@ Load and run a new level
 Level Level Music=Expression MusicPos=Expression PanelTop=Expression PanelBottom=Expression Background=Expression NoFadeIn Cache
 
 //Example
-Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel PanelBackground=MyBottomPanel NoFadeIn Cache
+Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomPanel PanelBackground=MyBottomPanel NoFadeIn cache
 
 ```
 
@@ -1522,7 +1522,7 @@ Level MyLevel Music=MyMusic MusicPos=1 PanelTop=MyTopPanel PanelBottom=MyBottomP
 * PanelBottom: The bottom panel to load
 * Background: The background to load
 * NoFadeIn: Prevent automatic fade in
-* Cache: Preload from cache
+* Cache: Optional cache type cache/cachelock/cacheunlock/cacheunload
 
 ## Redraw / LevelRedraw
 Redraw a rectangular area of the level in place
