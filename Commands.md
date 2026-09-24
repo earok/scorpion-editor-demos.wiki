@@ -1904,7 +1904,7 @@ HardwareRegister Word MyVariable=5*5
 * Expression: The expression such as X+5
 
 ## LookUpTable
-Array that reads from a text file with one constant per line. Read only.
+Array that reads from a text file with one constant per line, or Key=Value to set a specific key. Keys may be negative. Read only.
 ```
 //Syntax
 LookupTable Size VarName "FileName"
