@@ -1904,7 +1904,7 @@ HardwareRegister Word MyVariable=5*5
 * Expression: The expression such as X+5
 
 ## LookUpTable
-Array that reads from a text file with one constant per line, or Key=Value to set a specific key. Keys may be negative. Read only.
+Hard coded array of values, one per line or Key=Value
 ```
 //Syntax
 LookupTable Size VarName "FileName"
@@ -1931,6 +1931,20 @@ String MyVariable="Hello world"
 
 * VarName: The variable name
 * Expression: A string expression such as "Hello World"
+
+## StringLookUpTable
+LookUpTable of strings, one per line or Key=Value.
+```
+//Syntax
+StringLookupTable VarName "FileName"
+
+//Example
+StringLookupTable MyVariable "MyFile.txt"
+
+```
+
+* VarName: The variable name
+* FileName: The relative file path
 
 ## Variable
 A changeable number. Value field contains the default value.
