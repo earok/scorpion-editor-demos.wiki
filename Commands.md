@@ -1888,6 +1888,20 @@ Constant MyVariable=5*5
 * VarName: The variable name
 * Expression: The expression such as X+5
 
+## Database
+LookUpTables from a CSV sharing one Key column. Other columns end in .b/.w/.l/.f/.s and are read as Name_Column[Key]
+```
+//Syntax
+Database VarName "FileName"
+
+//Example
+Database MyVariable "MyFile.txt"
+
+```
+
+* VarName: The variable name
+* FileName: The relative file path
+
 ## Hardware Register / HardwareRegister
 ADVANCED. Peek or poke the bare metal.
 ```
