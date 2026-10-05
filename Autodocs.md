@@ -492,6 +492,7 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |Shake_Camera_Y|Scroll the level away from its normal offset|
 |Shake_Sprite_X|Scroll the sprites away from its normal offset|
 |Shake_Sprite_Y|Scroll the sprites away from its normal offset|
+|ShowFireIndicator|Show the fire indicator if this is more than 0|
 |ShowTalkpad|Show or hide the talkpad|
 |SoundVol|For setting sound volume (0-256)|
 |SpawnArea_Height|Bottom of spawn area|
