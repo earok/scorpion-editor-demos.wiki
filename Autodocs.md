@@ -525,7 +525,6 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |atlas_compression|amiga_all|Atlas packing setting, it's difficult to quantify the amount of saving but feel free to experiment with this value to see if memory usage goes up or down. Zero turns atlas packing off.|
 |experiment_allow_any_size_panel_gap|amiga_all|Set true to use a custom panel gap size, overriding Scorpion's bare minimum. If the gap is too low, graphical corruption will result.|
 |experiment_buffer_count|amiga_all|Number of screen buffers the engine allocates, where two means double buffering. Only 1 or 2 buffers currently supported|
-|experiment_disable_double_copperlist|amiga_all|Set true to build without a double buffered copper list. Saves memory at a high risk of graphical corruption when loading or unloading panels.|
 |experiment_exceed_max_map_size|amiga_all|Set true to skip the check on level width and height. Levels past the limit may not display properly.|
 |tightly_pack_graphics|amiga_all|Lets exported graphics overlap bytes that already exist in the bundle, which saves chip memory but makes compiling slower and introduces a slight risk of graphical glitches.|
 |experiment_allow_any_size_panel|megadrive|Set true to skip the panel height checks that normally cap panels at 224 lines on NTSC and 240 on PAL.|
