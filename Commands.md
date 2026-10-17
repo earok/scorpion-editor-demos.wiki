@@ -1892,15 +1892,16 @@ Constant MyVariable=5*5
 LookUpTables from a CSV sharing one Key column. Other columns end in .b/.w/.l/.f/.s and are read as Name_Column[Key]
 ```
 //Syntax
-Database VarName "FileName"
+Database VarName "FileName" Write
 
 //Example
-Database MyVariable "MyFile.txt"
+Database MyVariable "MyFile.txt" Write
 
 ```
 
 * VarName: The variable name
 * FileName: The relative file path
+* Write: Make this writeable
 
 ## Hardware Register / HardwareRegister
 ADVANCED. Peek or poke the bare metal.
@@ -1921,16 +1922,17 @@ HardwareRegister Word MyVariable=5*5
 Hard coded array of values, one per line or Key=Value
 ```
 //Syntax
-LookupTable Size VarName "FileName"
+LookupTable Size VarName "FileName" Write
 
 //Example
-LookupTable Word MyVariable "MyFile.txt"
+LookupTable Word MyVariable "MyFile.txt" Write
 
 ```
 
 * Size: The variable size in Byte/Word/Long/Fraction
 * VarName: The variable name
 * FileName: The relative file path
+* Write: Make this writeable
 
 ## String
 A set of ASCII characters. Value field contains the initial value (length cannot be changed)
