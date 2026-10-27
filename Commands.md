@@ -63,14 +63,14 @@ ActorDirection look_downright
 Freeze or Unfreeze the actor, preventing movement, collision and animations
 ```
 //Syntax
-ActorFreeze True/False
+ActorFreeze FreezeMode
 
 //Example
-ActorFreeze False
+ActorFreeze FreezeMode_Off
 
 ```
 
-* True/False: Only True or False accepted (defaults to True)
+* FreezeMode: eg FreezeMode_Off, FreezeMode_NoMovement, FreezeMode_OnlyTimer, FreezeMode_Total, FreezeMode_Recycle
 
 ## Load From Var / ActorLoadFromVar
 Set this entity from a pointer held in a long sized variable
