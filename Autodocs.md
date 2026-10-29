@@ -141,11 +141,11 @@ wrap_screen_top|Wraps the actor around the top of the screen
 ## vm constants freezemodes
 |Constant|Description|Value|
 |--------|-----------|-----|
-|FreezeMode_NoMovement| Only movement is halted, animation and collision continue|1|
-|FreezeMode_Off| Actor returns to normal functionality|0|
-|FreezeMode_OnlyTimer| Everything except timer halted|2|
-|FreezeMode_Recycle| Recycle this actor per actor settings|8|
-|FreezeMode_Total| Everything including timer halted|4|
+|FreezeMode_NoMovement|Only movement is halted, animation and collision continue|1|
+|FreezeMode_Off|Actor returns to normal functionality|0|
+|FreezeMode_OnlyTimer|Everything except timer halted|2|
+|FreezeMode_Recycle|Recycle this actor per actor settings|8|
+|FreezeMode_Total|Everything including timer halted|4|
 ## vm constants hardware
 |Constant|Description|Value|
 |--------|-----------|-----|
