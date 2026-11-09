@@ -944,6 +944,31 @@ StrafeControls Player1 !1
 
 Commands that affect data, such as loading and saving
 
+## ASM Plugin / ASMPlugin
+Embed 68k code directly into the codeblock.
+```
+//Syntax
+ASMPlugin "FileName" D0=Expression D1=Expression D2=Expression D3=Expression D4=Expression D5=Expression A0=VarName A1=VarName A2=VarName A3=VarName A4=VarName A5=VarName
+
+//Example
+ASMPlugin "MyFile.txt" D0=Expression D1=Expression D2=Expression D3=Expression D4=Expression D5=Expression A0=VariableAddress A1=VariableAddress A2=VariableAddress A3=VariableAddress A4=VariableAddress A5=VariableAddress
+
+```
+
+* FileName: The relative file path
+* D0: Set data register
+* D1: Set data register
+* D2: Set data register
+* D3: Set data register
+* D4: Set data register
+* D5: Set data register
+* A0: Set address register
+* A1: Set address register
+* A2: Set address register
+* A3: Set address register
+* A4: Set address register
+* A5: Set address register
+
 ## Data Load / Load
 Load variables from disk. Check Success variable for result
 ```
