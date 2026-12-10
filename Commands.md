@@ -1529,6 +1529,19 @@ Decal MyAnimation X=1 Y=1 Frame=1
 * Y: The Y coordinate
 * Frame: The first frame
 
+## Level Swap / LevelSwap
+Swap to another level without replacing actors
+```
+//Syntax
+LevelSwap Level
+
+//Example
+LevelSwap MyLevel
+
+```
+
+* Level: The Level to load
+
 ## Level
 Load and run a new level
 ```
