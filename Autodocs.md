@@ -527,6 +527,7 @@ Also valid for playercontrol, projectilecontrol, newcontrol and control0 etc
 |description|all|A longer description of the game. At present only the Neo Geo MAME entry uses it.|
 |experiment_ignore_actor_configuration_errors|all|Set true to skip the sanity checks on actors, such as a platformer actor whose collision box starts below the ground line.|
 |experiment_show_internal_codeblocks|all|Set true to list Scorpion's own standard library codeblocks in the code editor. They are hidden normally because changing them can break the engine.|
+|melee|all|How many melee strikes can be processed per frame.|
 |project_name|all|The name of the game. Written into the Mega Drive ROM header and used as the name of the save file.|
 |project_name_international|all|Overseas title for the Mega Drive ROM header. Leave blank to reuse project_name.|
 |publisher|all|Who published the game. The Mega Drive copyright string only keeps the first four characters.|
